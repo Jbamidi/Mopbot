@@ -1,0 +1,53 @@
+# Local recovery data and credentials
+.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# KiCad 10: keep all design sources and project library tables
+.history/
+*-backups/
+_autosave-*
+~*.lck
+*.kicad_prl
+fp-info-cache
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Build/export directories; release artifacts belong in releases/
+/build/
+/PCB/**/outputs/
+/firmware/**/build/
+/firmware/**/Debug/
+/firmware/**/Release/
+/firmware/**/.pio/
+/firmware/**/.settings/
+/.metadata/
+**/.metadata/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+__pycache__/
+*.pyc
+.venv/
+
+# Existing historical deliveries: preserved locally, not active design sources
+/Handoff1/*.zip
+/Handoff1/cad_v1/output/
+/Handoff1/cad_v1/references/
+/Handoff1/cad_v1/*.log
+
+# OS and IDE local state
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vs/
+*.code-workspace

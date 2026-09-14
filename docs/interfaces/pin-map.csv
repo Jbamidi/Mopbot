@@ -1,0 +1,42 @@
+signal,mcu_pin,peripheral,direction_at_mcu,voltage,active_level,startup_state,connector_pin,status
+LEFT_PWM,TBD,TBD timer PWM,output,3.3V,TBD,off,TBD,unverified
+RIGHT_PWM,TBD,TBD timer PWM,output,3.3V,TBD,off,TBD,unverified
+PUMP_PWM,TBD,TBD timer PWM,output,3.3V,TBD,off,TBD,unverified
+LEFT_DIR,TBD,GPIO,output,3.3V,TBD,defined,TBD,unverified
+RIGHT_DIR,TBD,GPIO,output,3.3V,TBD,defined,TBD,unverified
+LEFT_ENC_A,TBD,TIM2_CH1 proposed,input,3.3V,n/a,input,TBD,unverified
+LEFT_ENC_B,TBD,TIM2_CH2 proposed,input,3.3V,n/a,input,TBD,unverified
+RIGHT_ENC_A,TBD,TIM3_CH1 proposed,input,3.3V,n/a,input,TBD,unverified
+RIGHT_ENC_B,TBD,TIM3_CH2 proposed,input,3.3V,n/a,input,TBD,unverified
+LEFT_CURRENT,TBD,ADC,input,0-3.3V,n/a,analog,TBD,unverified
+RIGHT_CURRENT,TBD,ADC,input,0-3.3V,n/a,analog,TBD,unverified
+PUMP_CURRENT,TBD,ADC,input,0-3.3V,n/a,analog,TBD,unverified
+BATTERY_SENSE,TBD,ADC,input,0-3.3V,n/a,analog,TBD,unverified
+CLIFF_LEFT_ANALOG,TBD,ADC,input,0-3.3V,n/a,analog,TBD,unverified
+CLIFF_RIGHT_ANALOG,TBD,ADC,input,0-3.3V,n/a,analog,TBD,unverified
+IMU_SCL,TBD,I2C,open-drain,3.3V,n/a,released,TBD,unverified
+IMU_SDA,TBD,I2C,bidirectional,3.3V,n/a,released,TBD,unverified
+TOF_SCL,TBD,I2C,open-drain,3.3V,n/a,released,TBD,unverified
+TOF_SDA,TBD,I2C,bidirectional,3.3V,n/a,released,TBD,unverified
+TOF_LEFT_XSHUT,TBD,GPIO,open-drain,carrier pull-up,low,low or released,TBD,unverified
+TOF_CENTER_XSHUT,TBD,GPIO,open-drain,carrier pull-up,low,low or released,TBD,unverified
+TOF_RIGHT_XSHUT,TBD,GPIO,open-drain,carrier pull-up,low,low or released,TBD,unverified
+IMU_INT1,TBD,GPIO interrupt,input,3.3V,TBD,no pull-up at startup,TBD,unverified
+LEFT_FAULT_N,TBD,GPIO,input,3.3V,low,input,TBD,unverified
+RIGHT_FAULT_N,TBD,GPIO,input,3.3V,low,input,TBD,unverified
+PUMP_FAULT_N,TBD,GPIO,input,3.3V,low,input,TBD,unverified
+BUMPER_LEFT_N,TBD,GPIO,input,3.3V,low proposed,input,TBD,unverified
+BUMPER_RIGHT_N,TBD,GPIO,input,3.3V,low proposed,input,TBD,unverified
+CLIFF_LEFT_CTRL,TBD,GPIO,output,3.3V,TBD,TBD,TBD,unverified
+CLIFF_RIGHT_CTRL,TBD,GPIO,output,3.3V,TBD,TBD,TBD,unverified
+START_BUTTON_N,TBD,GPIO,input,3.3V,low proposed,input,TBD,unverified
+STOP_LOOP_OK,TBD,GPIO,input,3.3V,TBD,input,TBD,interface pending
+ARMED_STATUS,TBD,GPIO,input,3.3V,TBD,input,TBD,interface pending
+MCU_RUN_REQUEST,TBD,GPIO,output,3.3V,TBD,disarmed,TBD,interface pending
+SWDIO,TBD,SWD,bidirectional,3.3V,n/a,debug,TBD,unverified
+SWCLK,TBD,SWD,input,3.3V,n/a,debug,TBD,unverified
+NRST,TBD,reset,bidirectional,3.3V,low,TBD,TBD,unverified
+UART_TX,TBD,USART,output,3.3V,n/a,TBD,TBD,unverified
+UART_RX,TBD,USART,input,3.3V,n/a,input,TBD,unverified
+STATUS_LED,TBD,GPIO,output,3.3V,TBD,TBD,TBD,unverified
+FAULT_LED,TBD,GPIO,output,3.3V,TBD,TBD,TBD,unverified

@@ -1,0 +1,36 @@
+# Predictable text across Windows and other development systems
+* text=auto eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.s text eol=lf
+*.S text eol=lf
+*.ld text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.sh text eol=lf
+*.kicad_pro text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_sym text eol=lf
+*.kicad_mod text eol=lf
+*.kicad_dru text eol=lf
+*.kicad_wks text eol=lf
+*.kicad_jobset text eol=lf
+sym-lib-table text eol=lf
+fp-lib-table text eol=lf
+design-block-lib-table text eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.FCStd binary
+*.3mf binary
+*.stl binary
+# Never use a union merge driver for KiCad files: conflicts need review.

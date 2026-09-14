@@ -1,0 +1,26 @@
+import FreeCAD as App, FreeCADGui as Gui, Import
+from pathlib import Path
+from PySide import QtCore, QtWidgets
+import json,traceback
+root=Path(__file__).resolve().parents[1]
+try:
+    doc=App.openDocument(str(root/'output'/'Mopping_Robot_V1.FCStd'))
+    manifest=json.loads((root/'output'/'manifest.json').read_text())
+    for m in manifest:
+        o=doc.getObject(m['name']) or next(o for o in doc.Objects if o.Label==m['name'].replace('_',' '))
+        o.ViewObject.ShapeColor=tuple(m['color'])
+        o.ViewObject.LineColor=(.12,.16,.20)
+        o.ViewObject.DisplayMode='Shaded' if m['name'].startswith('P21') else 'Flat Lines'
+        o.ViewObject.LineWidth=1.0
+        o.ViewObject.Visibility=m['visible']
+    Gui.activeDocument().activeView().viewAxonometric()
+    Gui.activeDocument().activeView().fitAll()
+    doc.recompute();doc.save()
+    Import.export([o for o in doc.Objects if hasattr(o,'Shape') and o.ViewObject.Visibility],str(root/'output'/'Mopping_Robot_V1_Assembly.step'))
+    Gui.activeDocument().activeView().saveImage(str(root/'output'/'renders'/'FreeCAD_native_view.png'),1600,1400,'White')
+    (root/'native_style.log').write_text('SUCCESS: Saved colours, visibility, camera and native screenshot.\n')
+    App.closeDocument(doc.Name)
+except Exception:
+    (root/'native_style.log').write_text(traceback.format_exc())
+    for docname in list(App.listDocuments()):App.closeDocument(docname)
+QtCore.QTimer.singleShot(500,QtWidgets.QApplication.instance().quit)
