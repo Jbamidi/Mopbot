@@ -5,6 +5,48 @@
 	(uuid "fd7a33eb-073c-47fb-aef9-ff9d9c932936")
 	(paper "A4")
 	(lib_symbols)
+	(junction
+		(at 55.245 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5943af2c-a109-4bdb-8b06-2427c4ca0353")
+	)
+	(junction
+		(at 88.265 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3cb6b0e-1305-4ce1-9790-85e4b30b9cf4")
+	)
+	(wire
+		(pts
+			(xy 88.265 44.45) (xy 88.9 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "293327c7-072d-4305-b1b2-f72f92d8369b")
+	)
+	(wire
+		(pts
+			(xy 54.61 44.45) (xy 55.245 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a5eb27c-678f-4b35-8ec6-b3730b4cdfbc")
+	)
+	(wire
+		(pts
+			(xy 55.245 44.45) (xy 88.265 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fc258fd-d1aa-4cfe-b0ca-c632599e527c")
+	)
 	(sheet
 		(at 90.805 67.945)
 		(size 12.7 3.81)
@@ -89,6 +131,16 @@
 				(justify left top)
 			)
 		)
+		(pin "VBAT_PROTECTED" output
+			(at 55.245 44.45 0)
+			(uuid "91db2c36-85a2-4088-9149-99863231a2e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
@@ -99,7 +151,7 @@
 	)
 	(sheet
 		(at 88.265 42.545)
-		(size 12.7 3.81)
+		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -133,6 +185,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VBAT_PROTECTED" input
+			(at 88.265 44.45 180)
+			(uuid "74634b71-3326-490e-8841-36bc7eee4abb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
