@@ -429,13 +429,25 @@
         "uuid": "fd7a33eb-073c-47fb-aef9-ff9d9c932936"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "U1,R1-4,J1-2,D1-2,#PWR1-7,F1,Q1,C1-3",
     "variants": []
   },
   "sheets": [
     [
       "fd7a33eb-073c-47fb-aef9-ff9d9c932936",
       "Root"
+    ],
+    [
+      "7e16ee99-a60d-4540-93ea-d78e8d1fceb0",
+      "Power Input"
+    ],
+    [
+      "dd36d959-80d7-4113-b7f6-7850e5ef7f85",
+      "3V3 Regulator"
+    ],
+    [
+      "45c4e2c5-b9d4-47ea-a9cb-efa488f79d46",
+      "MCU and Debug"
     ]
   ],
   "text_variables": {},
