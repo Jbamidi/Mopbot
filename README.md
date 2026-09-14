@@ -40,4 +40,4 @@ Keep active custom libraries and required model files in `PCB/libraries/`. Do no
 
 ## Sharing
 
-Local commits work immediately. A remote must be configured before either teammate can push/pull. See CONTRIBUTING for initial remote setup. No license is assigned by this setup; retain vendor license notices for any firmware or library code added later.
+Private GitHub repository: [Jbamidi/Mopbot](https://github.com/Jbamidi/Mopbot). The local remote is `origin`. Invite your teammate through repository Settings > Collaborators, then they can clone the whole repository. See CONTRIBUTING for the branch workflow. No license is assigned by this setup; retain vendor license notices for any firmware or library code added later.
