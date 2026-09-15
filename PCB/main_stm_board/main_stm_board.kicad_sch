@@ -137,7 +137,7 @@
 	)
 	(sheet
 		(at 70.866 111.252)
-		(size 84.074 47.244)
+		(size 84.074 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -163,7 +163,7 @@
 			)
 		)
 		(property "Sheetfile" "04_wheel_motor_drivers.kicad_sch"
-			(at 70.866 159.0806 0)
+			(at 70.866 130.8866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -541,6 +541,92 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 141.478)
+		(size 43.18 12.446)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fcba3a97-6350-4290-8d85-62501f81c331")
+		(property "Sheetname" "Pump Driver"
+			(at 78.74 140.7664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_pump_driver.kicad_sch"
+			(at 78.74 154.5086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ACTUATORS_ENABLE" input
+			(at 78.74 143.51 180)
+			(uuid "6886ecd9-c411-497f-9f1e-c10f263a561d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PUMP_PWM" input
+			(at 78.74 146.05 180)
+			(uuid "0ae55aaf-a45d-4687-8f75-6ebb788fd29e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT_PROTECTED" input
+			(at 78.74 148.59 180)
+			(uuid "865222b2-87e9-40b9-8e26-e5461bf5b01a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PUMP_nFAULT" output
+			(at 121.92 143.51 0)
+			(uuid "3d2a0c65-b1a5-4fcc-9c2d-3189bfc31e66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "main_stm_board"
+				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
+					(page "7")
 				)
 			)
 		)

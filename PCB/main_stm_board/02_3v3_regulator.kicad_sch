@@ -942,7 +942,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Proposed regulator UVLO:\nTurn-on approximately 10.4 V.\nTurn-off approximately 9.7 V."
+	(text "Turn-on approximately 10.4 V.\nTurn-off approximately 9.7 V."
 		(exclude_from_sim no)
 		(at 102.616 115.062 0)
 		(effects
@@ -967,7 +967,7 @@
 		(at 128.27 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "042a2073-4cd4-4e51-ba2c-6c54d3e09786")
+		(uuid "2b0c0b34-6d30-4ca4-8c6c-2f27db883b62")
 	)
 	(junction
 		(at 138.43 96.52)
@@ -1030,6 +1030,16 @@
 			(type default)
 		)
 		(uuid "0cb9959c-b353-4460-900b-d1507813f6e2")
+	)
+	(wire
+		(pts
+			(xy 78.74 96.52) (xy 85.09 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "188a9947-0805-4c57-a971-ef10b7612568")
 	)
 	(wire
 		(pts
@@ -1153,13 +1163,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 96.52) (xy 128.27 96.52)
+			(xy 123.19 96.52) (xy 128.27 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e40a25eb-f3ee-4e9e-8ca6-b2143e647ad4")
+		(uuid "e5cbc845-95ec-4f57-befe-3b4861b60f1c")
 	)
 	(wire
 		(pts
@@ -1191,14 +1201,34 @@
 		)
 		(uuid "fed20d5b-f0ea-4272-bf19-0c6975a330e0")
 	)
-	(hierarchical_label "VBAT_PROTECTED"
-		(shape input)
-		(at 127 96.52 180)
+	(label "VBAT_PROTECTED"
+		(at 78.74 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
+		)
+		(uuid "13f4d4aa-6d55-449a-82fa-4d8639ee0a1b")
+	)
+	(label "VBAT_PROTECTED"
+		(at 123.19 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3af1b510-3f33-43eb-9ff8-1d21dbcc5cc7")
+	)
+	(hierarchical_label "VBAT_PROTECTED"
+		(shape input)
+		(at 85.09 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
 		(uuid "da27f7fd-c0c0-49a5-86f2-c891efef9d59")
 	)
