@@ -136,6 +136,132 @@
 		(uuid "ff03566e-8286-4a73-bf4e-c6c8d409304c")
 	)
 	(sheet
+		(at 70.866 111.252)
+		(size 84.074 47.244)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4307bb5c-25f0-4673-8f85-08b1f796b21a")
+		(property "Sheetname" "Wheel Motor Drivers"
+			(at 70.866 110.5404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_wheel_motor_drivers.kicad_sch"
+			(at 70.866 159.0806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ACTUATORS_ENABLE" input
+			(at 70.866 114.3 180)
+			(uuid "35f168cd-70be-40ee-91f4-d28ab10eb9c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEFT_MOTOR_DIR" input
+			(at 70.866 119.38 180)
+			(uuid "25f98185-5598-4ffe-914f-5cd9cf025af9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEFT_MOTOR_PWM" input
+			(at 70.866 121.92 180)
+			(uuid "270d4f2b-ff42-4b14-a169-60a97b51cc22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RIGHT_MOTOR_DIR" input
+			(at 154.94 114.3 0)
+			(uuid "06532e62-aacb-41fb-a191-4a818913aa02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RIGHT_MOTOR_PWM" input
+			(at 154.94 116.84 0)
+			(uuid "3a69e9c3-11e7-439f-83a3-a5923b2279da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBAT_PROTECTED" input
+			(at 70.866 116.84 180)
+			(uuid "524b6349-1f9f-41fa-a8bc-d9df538a32a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEFT_MOTOR_nFAULT" output
+			(at 70.866 124.46 180)
+			(uuid "3a0d6cab-0ea0-4939-9460-8f63ff122800")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RIGHT_MOTOR_nFAULT" output
+			(at 154.94 119.38 0)
+			(uuid "20ea7ae8-b275-4b79-84b4-6ebdf82f3f3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "main_stm_board"
+				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 90.805 59.69)
 		(size 28.575 12.7)
 		(exclude_from_sim no)

@@ -429,7 +429,7 @@
         "uuid": "fd7a33eb-073c-47fb-aef9-ff9d9c932936"
       }
     ],
-    "used_designators": "U1-4,J1-4,R1-11,#PWR1-51,D1-3,F1,Q1,C1-19,L1,SW1",
+    "used_designators": "U1-6,J1-6,R1-25,#PWR1-79,D1-3,F1,Q1,C1-29,L1,SW1",
     "variants": []
   },
   "sheets": [
@@ -452,6 +452,10 @@
     [
       "f35baf81-74ae-4b98-a1d9-834a77cbbf04",
       "IMU"
+    ],
+    [
+      "4307bb5c-25f0-4673-8f85-08b1f796b21a",
+      "Wheel Motor Drivers"
     ]
   ],
   "text_variables": {},
