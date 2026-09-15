@@ -5,51 +5,139 @@
 	(uuid "fd7a33eb-073c-47fb-aef9-ff9d9c932936")
 	(paper "A4")
 	(lib_symbols)
-	(junction
-		(at 55.245 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5943af2c-a109-4bdb-8b06-2427c4ca0353")
-	)
-	(junction
-		(at 88.265 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3cb6b0e-1305-4ce1-9790-85e4b30b9cf4")
-	)
 	(wire
 		(pts
-			(xy 88.265 44.45) (xy 88.9 44.45)
+			(xy 78.74 93.98) (xy 96.52 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "293327c7-072d-4305-b1b2-f72f92d8369b")
+		(uuid "26a7f382-fa26-417c-94db-3a0f926ea36c")
 	)
 	(wire
 		(pts
-			(xy 54.61 44.45) (xy 55.245 44.45)
+			(xy 90.805 64.77) (xy 82.55 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7a5eb27c-678f-4b35-8ec6-b3730b4cdfbc")
+		(uuid "2937fac5-7870-4a91-ae63-474481a187d5")
 	)
 	(wire
 		(pts
-			(xy 55.245 44.45) (xy 88.265 44.45)
+			(xy 66.04 44.45) (xy 87.63 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8fc258fd-d1aa-4cfe-b0ca-c632599e527c")
+		(uuid "51036f89-8bf0-4468-b61d-27cda656ed58")
+	)
+	(wire
+		(pts
+			(xy 91.44 86.36) (xy 96.52 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ca91370-f125-4594-93b7-b8120246849a")
+	)
+	(wire
+		(pts
+			(xy 86.36 67.31) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67c0d21e-ff5e-4f42-9647-c31c6e134470")
+	)
+	(wire
+		(pts
+			(xy 78.74 62.23) (xy 78.74 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "838b1166-e75f-4f13-84ac-53e8c7910314")
+	)
+	(wire
+		(pts
+			(xy 91.44 69.85) (xy 91.44 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a253cd06-d2cb-4af2-9cfa-e80547d4d595")
+	)
+	(wire
+		(pts
+			(xy 90.805 62.23) (xy 78.74 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8e1fab0-0d11-416c-ae16-6f238ce4d04e")
+	)
+	(wire
+		(pts
+			(xy 82.55 64.77) (xy 82.55 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcd401f6-1dde-48c2-b6d4-00d1a4440902")
+	)
+	(wire
+		(pts
+			(xy 90.805 69.85) (xy 91.44 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9beef69-5e5c-408d-885f-637f25aeb01a")
+	)
+	(wire
+		(pts
+			(xy 90.805 67.31) (xy 86.36 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11f5d63-6d0a-47ab-abe0-7351828fee4d")
+	)
+	(wire
+		(pts
+			(xy 82.55 91.44) (xy 96.52 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da45cf5d-01f2-49ca-aa9d-6575ec1b2fd7")
+	)
+	(wire
+		(pts
+			(xy 86.36 88.9) (xy 96.52 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff03566e-8286-4a73-bf4e-c6c8d409304c")
 	)
 	(sheet
-		(at 90.805 67.945)
-		(size 12.7 3.81)
+		(at 90.805 59.69)
+		(size 28.575 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -64,7 +152,7 @@
 		)
 		(uuid "45c4e2c5-b9d4-47ea-a9cb-efa488f79d46")
 		(property "Sheetname" "MCU and Debug"
-			(at 90.805 67.2334 0)
+			(at 90.805 58.9784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85,6 +173,46 @@
 				(justify left top)
 			)
 		)
+		(pin "IMU_INT1" input
+			(at 90.805 62.23 180)
+			(uuid "fa9b6074-2a4b-4181-abde-7c9dca3356cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IMU_SCL" output
+			(at 90.805 64.77 180)
+			(uuid "9599e38a-ac91-4ea0-88c2-9a04d4924abe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IMU_SDA" bidirectional
+			(at 90.805 67.31 180)
+			(uuid "6629ec96-4bd3-44a4-8fe3-9e77545098a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAG_DRDY" input
+			(at 90.805 69.85 180)
+			(uuid "6a24c4d7-389b-4410-97e4-12de2e583290")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
@@ -94,8 +222,8 @@
 		)
 	)
 	(sheet
-		(at 36.195 41.91)
-		(size 19.05 5.715)
+		(at 36.195 39.37)
+		(size 29.845 8.255)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -110,7 +238,7 @@
 		)
 		(uuid "7e16ee99-a60d-4540-93ea-d78e8d1fceb0")
 		(property "Sheetname" "Power Input"
-			(at 36.195 41.1984 0)
+			(at 36.195 38.6584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -132,7 +260,7 @@
 			)
 		)
 		(pin "VBAT_PROTECTED" output
-			(at 55.245 44.45 0)
+			(at 66.04 44.45 0)
 			(uuid "91db2c36-85a2-4088-9149-99863231a2e9")
 			(effects
 				(font
@@ -150,8 +278,8 @@
 		)
 	)
 	(sheet
-		(at 88.265 42.545)
-		(size 27.94 3.81)
+		(at 87.63 38.1)
+		(size 29.845 8.255)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -166,7 +294,7 @@
 		)
 		(uuid "dd36d959-80d7-4113-b7f6-7850e5ef7f85")
 		(property "Sheetname" "3V3 Regulator"
-			(at 88.265 41.8334 0)
+			(at 87.63 37.3884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -177,7 +305,7 @@
 			)
 		)
 		(property "Sheetfile" "02_3v3_regulator.kicad_sch"
-			(at 88.265 46.9396 0)
+			(at 87.63 46.9396 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -188,7 +316,7 @@
 			)
 		)
 		(pin "VBAT_PROTECTED" input
-			(at 88.265 44.45 180)
+			(at 87.63 44.45 180)
 			(uuid "74634b71-3326-490e-8841-36bc7eee4abb")
 			(effects
 				(font
@@ -201,6 +329,92 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 84.455)
+		(size 26.035 13.335)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f35baf81-74ae-4b98-a1d9-834a77cbbf04")
+		(property "Sheetname" "IMU"
+			(at 96.52 83.7434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_imu.kicad_sch"
+			(at 96.52 98.3746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IMU_SCL" input
+			(at 96.52 91.44 180)
+			(uuid "f97ea7f3-0706-481c-9f96-09777a2b6389")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IMU_SDA" bidirectional
+			(at 96.52 88.9 180)
+			(uuid "5d67c121-94f5-42d4-9128-8727adad34c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IMU_INT1" output
+			(at 96.52 93.98 180)
+			(uuid "d6413c1b-1b79-48ae-99ae-ad63259ceedb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAG_DRDY" output
+			(at 96.52 86.36 180)
+			(uuid "37d13553-d644-414a-8af9-8cbd91ebe20f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "main_stm_board"
+				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
+					(page "5")
 				)
 			)
 		)
