@@ -404,6 +404,62 @@
 		)
 	)
 	(sheet
+		(at 194.31 69.596)
+		(size 47.244 14.732)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bd58743d-53ab-4214-856e-e7770014bce0")
+		(property "Sheetname" "Safety and Enable"
+			(at 194.31 68.8844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_safety_enable.kicad_sch"
+			(at 194.31 84.9126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ACTUATORS_ENABLE" output
+			(at 194.31 77.47 180)
+			(uuid "a498de71-9031-45aa-bd9a-b552773a8cf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "main_stm_board"
+				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 87.63 38.1)
 		(size 29.845 8.255)
 		(exclude_from_sim no)

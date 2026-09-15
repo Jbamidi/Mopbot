@@ -1359,7 +1359,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 48.26) (xy 78.74 48.26)
+			(xy 173.99 123.19) (xy 177.8 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1439,7 +1439,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 44.45) (xy 120.65 44.45)
+			(xy 170.18 134.62) (xy 176.53 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1489,7 +1489,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 46.99) (xy 120.65 46.99)
+			(xy 170.18 137.16) (xy 176.53 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1539,7 +1539,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 45.72) (xy 78.74 45.72)
+			(xy 173.99 120.65) (xy 177.8 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1629,7 +1629,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 40.64) (xy 78.74 40.64)
+			(xy 173.99 115.57) (xy 177.8 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1679,7 +1679,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 43.18) (xy 78.74 43.18)
+			(xy 173.99 118.11) (xy 177.8 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1738,7 +1738,7 @@
 		(uuid "3bf099ec-2183-4e48-b2fe-879db9d9124b")
 	)
 	(label "PUMP_OUT1"
-		(at 114.3 44.45 180)
+		(at 170.18 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1748,7 +1748,7 @@
 		(uuid "420b3d06-0cf7-4a06-aeff-60c920809642")
 	)
 	(label "PUMP_PWM"
-		(at 74.93 43.18 180)
+		(at 173.99 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1768,7 +1768,7 @@
 		(uuid "5d7cf15e-22d6-4331-a166-107651a8dc50")
 	)
 	(label "PUMP_OUT2"
-		(at 114.3 46.99 180)
+		(at 170.18 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1778,7 +1778,7 @@
 		(uuid "6d4982f8-d321-49c1-bae4-372e02063159")
 	)
 	(label "ACTUATORS_ENABLE"
-		(at 74.93 45.72 180)
+		(at 173.99 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1798,7 +1798,7 @@
 		(uuid "82acc6e2-129c-400b-8e16-720be2f3774a")
 	)
 	(label "VBAT_PROTECTED"
-		(at 74.93 40.64 180)
+		(at 173.99 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1818,7 +1818,7 @@
 		(uuid "abedef80-cdff-464c-bdf3-70ad429df346")
 	)
 	(label "PUMP_nFAULT"
-		(at 74.93 48.26 180)
+		(at 173.99 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1829,7 +1829,7 @@
 	)
 	(hierarchical_label "VBAT_PROTECTED"
 		(shape input)
-		(at 78.74 40.64 0)
+		(at 177.8 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1840,7 +1840,7 @@
 	)
 	(hierarchical_label "PUMP_PWM"
 		(shape input)
-		(at 78.74 43.18 0)
+		(at 177.8 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1851,7 +1851,7 @@
 	)
 	(hierarchical_label "PUMP_nFAULT"
 		(shape output)
-		(at 78.74 48.26 0)
+		(at 177.8 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1862,7 +1862,7 @@
 	)
 	(hierarchical_label "ACTUATORS_ENABLE"
 		(shape input)
-		(at 78.74 45.72 0)
+		(at 177.8 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3123,7 +3123,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 125.73 44.45 0)
+		(at 181.61 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3134,7 +3134,7 @@
 		(fields_autoplaced yes)
 		(uuid "975d59e7-41e2-4378-b664-314dd257802e")
 		(property "Reference" "J7"
-			(at 128.27 44.4499 0)
+			(at 184.15 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3145,7 +3145,7 @@
 			)
 		)
 		(property "Value" "PUMP"
-			(at 128.27 46.9899 0)
+			(at 184.15 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3156,7 +3156,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 44.45 0)
+			(at 181.61 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3167,7 +3167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 44.45 0)
+			(at 181.61 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3178,7 +3178,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 125.73 44.45 0)
+			(at 181.61 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
