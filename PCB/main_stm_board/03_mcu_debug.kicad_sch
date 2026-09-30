@@ -3095,6 +3095,26 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 114.3) (xy 157.48 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26eb1d03-dbe7-468a-b633-38940a037b4e")
+	)
+	(wire
+		(pts
+			(xy 160.02 116.84) (xy 157.48 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "283ed7ca-1fa9-4209-8b7b-e1fd2ab53b92")
+	)
+	(wire
+		(pts
 			(xy 99.06 60.96) (xy 101.6 60.96)
 		)
 		(stroke
@@ -3112,6 +3132,26 @@
 			(type default)
 		)
 		(uuid "288e9cc7-8a9d-4625-a7f9-aca9ae6e379d")
+	)
+	(wire
+		(pts
+			(xy 95.25 111.76) (xy 101.6 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef5027f-4623-4e3e-a361-efe59aa6b8f7")
+	)
+	(wire
+		(pts
+			(xy 163.83 91.44) (xy 157.48 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d9672f-f5d6-44fa-b4fa-890ae621b9cf")
 	)
 	(wire
 		(pts
@@ -3265,6 +3305,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 114.3) (xy 101.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba38964f-5843-4430-8ff3-9b0d82cce4f3")
+	)
+	(wire
+		(pts
 			(xy 96.52 76.2) (xy 101.6 76.2)
 		)
 		(stroke
@@ -3305,6 +3355,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 88.9) (xy 157.48 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7256047-cd9c-4280-90db-20dfe5a913c0")
+	)
+	(wire
+		(pts
 			(xy 137.16 25.4) (xy 137.16 36.83)
 		)
 		(stroke
@@ -3312,6 +3372,16 @@
 			(type default)
 		)
 		(uuid "e25853aa-1b17-470a-a2bc-475d4206cd93")
+	)
+	(wire
+		(pts
+			(xy 163.83 93.98) (xy 157.48 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e356d74a-5fac-411c-b5a2-af612716f908")
 	)
 	(wire
 		(pts
@@ -3352,6 +3422,16 @@
 			(type default)
 		)
 		(uuid "f00b0013-aa43-463d-8177-87c0f8da57b5")
+	)
+	(wire
+		(pts
+			(xy 95.25 109.22) (xy 101.6 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f78aad5e-2171-461b-9ac7-ffbe061f694a")
 	)
 	(wire
 		(pts
@@ -3483,6 +3563,17 @@
 		)
 		(uuid "d65b3e43-f7c1-4d65-a042-c37dbffe0bb0")
 	)
+	(hierarchical_label "TOF_CENTER_XSHUT"
+		(shape output)
+		(at 95.25 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0577b6fb-d079-4397-be47-bf4ca95a1ff3")
+	)
 	(hierarchical_label "LEFT_MOTOR_PWM"
 		(shape output)
 		(at 160.02 66.04 0)
@@ -3505,6 +3596,17 @@
 		)
 		(uuid "3b350588-2cac-4120-adbf-53d821ed1575")
 	)
+	(hierarchical_label "TOF_CENTER_INT"
+		(shape input)
+		(at 163.83 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4992e73a-30ee-4362-89e0-058b32455246")
+	)
 	(hierarchical_label "MAG_DRDY"
 		(shape input)
 		(at 97.79 104.14 180)
@@ -3526,6 +3628,17 @@
 			(justify left)
 		)
 		(uuid "56bb43b6-e9a4-46fd-9d19-5cb3b12eadfe")
+	)
+	(hierarchical_label "TOF_RIGHT_XSHUT"
+		(shape output)
+		(at 95.25 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "58d7b948-0149-44da-a7d4-f6c011f2b809")
 	)
 	(hierarchical_label "IMU_INT1"
 		(shape input)
@@ -3571,6 +3684,17 @@
 		)
 		(uuid "807bd669-0e07-48a8-b195-30e04509facc")
 	)
+	(hierarchical_label "TOF_RIGHT_INT"
+		(shape input)
+		(at 163.83 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84979d8b-8eba-4412-86da-f3225227ad45")
+	)
 	(hierarchical_label "PUMP_PWM"
 		(shape output)
 		(at 160.02 76.2 0)
@@ -3604,6 +3728,28 @@
 		)
 		(uuid "a749d511-69c7-4fc9-bcce-20b22ced94f5")
 	)
+	(hierarchical_label "TOF_SCL"
+		(shape bidirectional)
+		(at 160.02 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a7e1003a-f160-4247-9625-399643c0ea4d")
+	)
+	(hierarchical_label "TOF_LEFT_INT"
+		(shape input)
+		(at 163.83 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc6a80e1-e16f-4a12-94ea-980c5eda953c")
+	)
 	(hierarchical_label "RIGHT_MOTOR_nFAULT"
 		(shape input)
 		(at 99.06 71.12 180)
@@ -3615,6 +3761,17 @@
 		)
 		(uuid "bcd0917e-2cd4-496e-a1da-afd13a3dcff8")
 	)
+	(hierarchical_label "TOF_SDA"
+		(shape bidirectional)
+		(at 160.02 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3801cd7-1bb3-4bf3-b0a3-490edc447687")
+	)
 	(hierarchical_label "ACTUATORS_ENABLE"
 		(shape output)
 		(at 97.79 106.68 180)
@@ -3625,6 +3782,17 @@
 			(justify right)
 		)
 		(uuid "dc680c34-bfdd-421c-a817-023da868c9d5")
+	)
+	(hierarchical_label "TOF_LEFT_XSHUT"
+		(shape output)
+		(at 95.25 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fcfaf742-7419-4198-b57f-6e4963b5638d")
 	)
 	(symbol
 		(lib_id "Device:C")
