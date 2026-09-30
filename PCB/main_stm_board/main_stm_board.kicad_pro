@@ -429,7 +429,7 @@
         "uuid": "fd7a33eb-073c-47fb-aef9-ff9d9c932936"
       }
     ],
-    "used_designators": "U1-12,J1-12,R1-37,#PWR1-127,D1-3,F1,Q1,C1-39,L1,SW1",
+    "used_designators": "U1-12,J1-16,#FLG1-3,R1-37,#PWR1-127,D1-3,F1,Q1,C1-39,L1,SW1",
     "variants": []
   },
   "sheets": [
@@ -464,6 +464,14 @@
     [
       "031e8798-c040-4014-ac2b-456d2e098360",
       "ToF Interfaces"
+    ],
+    [
+      "64d6670f-ce5c-4927-8337-f2cb25148a21",
+      "Cliff Sensors"
+    ],
+    [
+      "f0befa8c-7f3c-4681-8b57-4b3c11de7a72",
+      "Bumper Inputs"
     ]
   ],
   "text_variables": {},
