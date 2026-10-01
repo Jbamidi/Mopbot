@@ -17,7 +17,17 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 143.51) (xy 121.92 143.51)
+			(xy 124.46 132.08) (xy 120.65 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02d5b2a7-d114-4d28-baf9-cd2b0bec2f6b")
+	)
+	(wire
+		(pts
+			(xy 114.3 171.45) (xy 111.76 171.45)
 		)
 		(stroke
 			(width 0)
@@ -27,7 +37,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.888 124.46) (xy 124.46 124.46)
+			(xy 120.65 124.46) (xy 124.46 124.46)
 		)
 		(stroke
 			(width 0)
@@ -167,6 +177,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 129.54) (xy 120.65 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3abca267-7ee7-4b4a-9e61-f08273f03abb")
+	)
+	(wire
+		(pts
 			(xy 93.98 46.99) (xy 97.79 46.99)
 		)
 		(stroke
@@ -207,7 +227,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 148.59) (xy 78.74 148.59)
+			(xy 64.77 176.53) (xy 68.58 176.53)
 		)
 		(stroke
 			(width 0)
@@ -287,7 +307,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 116.84) (xy 119.888 116.84)
+			(xy 124.46 116.84) (xy 120.65 116.84)
 		)
 		(stroke
 			(width 0)
@@ -324,6 +344,16 @@
 			(type default)
 		)
 		(uuid "615a5a32-62e3-492b-ad2a-96b687a07027")
+	)
+	(wire
+		(pts
+			(xy 124.46 134.62) (xy 120.65 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6405aafb-d3a4-4fdc-876b-0f0681bbed15")
 	)
 	(wire
 		(pts
@@ -387,6 +417,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 82.55) (xy 97.79 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "735cb5b5-b4ec-4093-af64-5a7fca6bf922")
+	)
+	(wire
+		(pts
 			(xy 93.98 49.53) (xy 97.79 49.53)
 		)
 		(stroke
@@ -447,6 +487,26 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 80.01) (xy 97.79 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2085521-ca62-4407-a675-e1d0f89c10d5")
+	)
+	(wire
+		(pts
+			(xy 93.98 77.47) (xy 97.79 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b65c7a9d-b03b-4942-b913-e6b18eab1191")
+	)
+	(wire
+		(pts
 			(xy 152.4 52.07) (xy 148.59 52.07)
 		)
 		(stroke
@@ -477,13 +537,23 @@
 	)
 	(wire
 		(pts
-			(xy 127 114.3) (xy 119.888 114.3)
+			(xy 127 114.3) (xy 120.65 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cccb3713-6a9d-4d2e-b419-96ec85e957ff")
+	)
+	(wire
+		(pts
+			(xy 93.98 85.09) (xy 97.79 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f19dde-5944-45ef-953a-9ef8e2b70bbd")
 	)
 	(wire
 		(pts
@@ -504,6 +574,16 @@
 			(type default)
 		)
 		(uuid "d6fbfdd3-42cf-4296-833e-9b1004a1e97b")
+	)
+	(wire
+		(pts
+			(xy 124.46 127) (xy 120.65 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1e4d2fd-d924-4b4f-a503-ad6186f94a2f")
 	)
 	(wire
 		(pts
@@ -567,7 +647,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 119.38) (xy 119.888 119.38)
+			(xy 124.46 119.38) (xy 120.65 119.38)
 		)
 		(stroke
 			(width 0)
@@ -577,7 +657,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 146.05) (xy 78.74 146.05)
+			(xy 66.04 173.99) (xy 68.58 173.99)
 		)
 		(stroke
 			(width 0)
@@ -587,7 +667,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 149.86) (xy 121.92 149.86)
+			(xy 116.84 177.8) (xy 111.76 177.8)
 		)
 		(stroke
 			(width 0)
@@ -655,6 +735,16 @@
 		)
 		(uuid "0d7f7958-3c2d-4261-acfa-74ef6fb479e3")
 	)
+	(label "RIGHT_ENCODER_A"
+		(at 93.98 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10b12c7c-b8af-43ca-8f2e-c77e24425db7")
+	)
 	(label "IMU_SDA"
 		(at 93.98 41.91 180)
 		(effects
@@ -674,6 +764,16 @@
 			(justify right bottom)
 		)
 		(uuid "1bcd504c-b016-46ea-8562-5c7a8d85e8d6")
+	)
+	(label "LEFT_ENCODER_A"
+		(at 93.98 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "23bfa039-086e-4b8a-aced-b0d008c6c353")
 	)
 	(label "RIGHT_MOTOR_PWM"
 		(at 124.46 116.84 0)
@@ -695,6 +795,16 @@
 		)
 		(uuid "2ecd42f9-c391-4c53-979d-861e49472134")
 	)
+	(label "LEFT_ENCODER_B"
+		(at 124.46 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "303b7508-5f66-4f98-bcc2-88c4f5f252f0")
+	)
 	(label "BUMPER_RIGHT"
 		(at 234.95 128.27 180)
 		(effects
@@ -715,6 +825,16 @@
 		)
 		(uuid "34693808-057f-44d1-8837-4ce1821c495b")
 	)
+	(label "RIGHT_ENCODER_B"
+		(at 124.46 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "353906fe-9497-44b6-9f0e-28effc8f890a")
+	)
 	(label "TOF_LEFT_XSHUT"
 		(at 231.14 38.1 180)
 		(effects
@@ -724,6 +844,16 @@
 			(justify right bottom)
 		)
 		(uuid "35ca7a27-8e3c-4384-8e5a-556345ed4488")
+	)
+	(label "LEFT_ENCODER_A"
+		(at 124.46 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "393d1dee-7f86-40ec-ab95-7c4ea14a304e")
 	)
 	(label "TOF_SDA"
 		(at 231.14 43.18 180)
@@ -835,6 +965,16 @@
 		)
 		(uuid "6039c9be-6208-411f-9e99-84785bc0dff5")
 	)
+	(label "LEFT_ENCODER_B"
+		(at 93.98 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6059b929-df78-4d2f-8ef7-6fa7e821e642")
+	)
 	(label "RIGHT_MOTOR_nFAULT"
 		(at 124.46 119.38 0)
 		(effects
@@ -845,6 +985,16 @@
 		)
 		(uuid "63d50587-48a4-438d-8446-ba7b19b62fc3")
 	)
+	(label "RIGHT_ENCODER_A"
+		(at 124.46 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63d5435d-5a07-441f-aade-01997a7ebc5b")
+	)
 	(label "IMU_INT1"
 		(at 93.98 46.99 180)
 		(effects
@@ -854,6 +1004,16 @@
 			(justify right bottom)
 		)
 		(uuid "67ee06cd-573b-4057-935c-58d57a1db7eb")
+	)
+	(label "RIGHT_ENCODER_B"
+		(at 93.98 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6dcd05aa-c055-4b49-be45-50d9e4dbaf47")
 	)
 	(label "PUMP_PWM"
 		(at 151.13 49.53 0)
@@ -1016,7 +1176,7 @@
 		(uuid "a639109d-430e-423d-a7d1-07bd6b5a7889")
 	)
 	(label "VBAT_PROTECTED"
-		(at 74.93 148.59 180)
+		(at 64.77 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1026,7 +1186,7 @@
 		(uuid "a7fd3f82-f4d1-4b21-a7d4-54d5b0493e48")
 	)
 	(label "PUMP_PWM"
-		(at 76.2 146.05 180)
+		(at 66.04 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1046,7 +1206,7 @@
 		(uuid "b0249f5a-deba-4217-a34e-b8999808c0d8")
 	)
 	(label "ACTUATORS_ENABLE"
-		(at 127 149.86 0)
+		(at 116.84 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1096,7 +1256,7 @@
 		(uuid "c5a16e19-5207-4287-8303-a5961b72023b")
 	)
 	(label "PUMP_nFAULT"
-		(at 124.46 143.51 0)
+		(at 114.3 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1343,7 +1503,7 @@
 	)
 	(sheet
 		(at 68.58 111.252)
-		(size 51.308 20.574)
+		(size 52.07 34.798)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1369,7 +1529,7 @@
 			)
 		)
 		(property "Sheetfile" "04_wheel_motor_drivers.kicad_sch"
-			(at 68.58 132.4106 0)
+			(at 68.58 146.6346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1380,7 +1540,7 @@
 			)
 		)
 		(pin "ACTUATORS_ENABLE" input
-			(at 119.888 124.46 0)
+			(at 120.65 124.46 0)
 			(uuid "35f168cd-70be-40ee-91f4-d28ab10eb9c7")
 			(effects
 				(font
@@ -1410,7 +1570,7 @@
 			)
 		)
 		(pin "RIGHT_MOTOR_DIR" input
-			(at 119.888 114.3 0)
+			(at 120.65 114.3 0)
 			(uuid "06532e62-aacb-41fb-a191-4a818913aa02")
 			(effects
 				(font
@@ -1420,7 +1580,7 @@
 			)
 		)
 		(pin "RIGHT_MOTOR_PWM" input
-			(at 119.888 116.84 0)
+			(at 120.65 116.84 0)
 			(uuid "3a69e9c3-11e7-439f-83a3-a5923b2279da")
 			(effects
 				(font
@@ -1450,8 +1610,48 @@
 			)
 		)
 		(pin "RIGHT_MOTOR_nFAULT" output
-			(at 119.888 119.38 0)
+			(at 120.65 119.38 0)
 			(uuid "20ea7ae8-b275-4b79-84b4-6ebdf82f3f3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LEFT_ENCODER_A" output
+			(at 120.65 127 0)
+			(uuid "7f374053-ee95-4873-8f9f-a42f2fd254e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LEFT_ENCODER_B" output
+			(at 120.65 129.54 0)
+			(uuid "8a7576cd-fcc3-480c-999f-6aad00f2adf2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RIGHT_ENCODER_A" output
+			(at 120.65 132.08 0)
+			(uuid "56b1870d-bb9a-4b25-85b3-30d492afcf82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RIGHT_ENCODER_B" output
+			(at 120.65 134.62 0)
+			(uuid "25d46a6c-0d16-4165-ac0f-215bf95c58c9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1469,7 +1669,7 @@
 	)
 	(sheet
 		(at 97.79 29.21)
-		(size 50.8 52.324)
+		(size 50.8 63.754)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1495,7 +1695,7 @@
 			)
 		)
 		(property "Sheetfile" "03_mcu_debug.kicad_sch"
-			(at 97.79 82.1186 0)
+			(at 97.79 93.5486 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1778,6 +1978,46 @@
 		(pin "BUMPER_RIGHT" input
 			(at 97.79 74.93 180)
 			(uuid "f766dfa0-af52-4e2f-a8c3-e6f238d47abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEFT_ENCODER_A" input
+			(at 97.79 77.47 180)
+			(uuid "8491538c-7a11-4c66-932f-52bb5252f20f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEFT_ENCODER_B" input
+			(at 97.79 80.01 180)
+			(uuid "7d89f93e-de72-4bc7-87fa-c6f48b64ac59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RIGHT_ENCODER_A" input
+			(at 97.79 82.55 180)
+			(uuid "303e4ba8-3c69-45c5-8faf-2362bc83f605")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RIGHT_ENCODER_B" input
+			(at 97.79 85.09 180)
+			(uuid "94f0de62-63a2-4f9d-860e-92f51633d2d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2153,7 +2393,7 @@
 		)
 	)
 	(sheet
-		(at 78.74 141.478)
+		(at 68.58 169.418)
 		(size 43.18 12.446)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2169,7 +2409,7 @@
 		)
 		(uuid "fcba3a97-6350-4290-8d85-62501f81c331")
 		(property "Sheetname" "Pump Driver"
-			(at 78.74 140.7664 0)
+			(at 68.58 168.7064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2180,7 +2420,7 @@
 			)
 		)
 		(property "Sheetfile" "05_pump_driver.kicad_sch"
-			(at 78.74 154.5086 0)
+			(at 68.58 182.4486 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2191,7 +2431,7 @@
 			)
 		)
 		(pin "ACTUATORS_ENABLE" input
-			(at 121.92 149.86 0)
+			(at 111.76 177.8 0)
 			(uuid "6886ecd9-c411-497f-9f1e-c10f263a561d")
 			(effects
 				(font
@@ -2201,7 +2441,7 @@
 			)
 		)
 		(pin "PUMP_PWM" input
-			(at 78.74 146.05 180)
+			(at 68.58 173.99 180)
 			(uuid "0ae55aaf-a45d-4687-8f75-6ebb788fd29e")
 			(effects
 				(font
@@ -2211,7 +2451,7 @@
 			)
 		)
 		(pin "VBAT_PROTECTED" input
-			(at 78.74 148.59 180)
+			(at 68.58 176.53 180)
 			(uuid "865222b2-87e9-40b9-8e26-e5461bf5b01a")
 			(effects
 				(font
@@ -2221,7 +2461,7 @@
 			)
 		)
 		(pin "PUMP_nFAULT" output
-			(at 121.92 143.51 0)
+			(at 111.76 171.45 0)
 			(uuid "3d2a0c65-b1a5-4fcc-9c2d-3189bfc31e66")
 			(effects
 				(font
