@@ -1592,7 +1592,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 92.71) (xy 80.01 96.52)
+			(xy 115.57 92.71) (xy 115.57 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1841,7 +1841,7 @@
 		(uuid "97a56791-0315-4940-879c-fa36d2c98e7c")
 	)
 	(label "VBAT_PROTECTED"
-		(at 80.01 92.71 0)
+		(at 115.57 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1935,7 +1935,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12V_ZENER_TBD"
+		(property "Value" "BZT52H-C12,115"
 			(at 49.53 71.1199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2087,7 +2087,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "110cf5cb-9bef-43ad-80ac-bab5ac0a2448")
 		(property "Reference" "F1"
 			(at 34.29 31.75 90)
@@ -2099,8 +2098,8 @@
 				)
 			)
 		)
-		(property "Value" "Fuse"
-			(at 34.29 34.29 90)
+		(property "Value" "3 A, 32 VDC, MINI blade - 0297003.WXNV"
+			(at 42.164 34.036 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2237,7 +2236,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 80.01 100.33 270)
+		(at 115.57 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2248,7 +2247,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a6a1a2c-d7af-4a94-8c06-9db791b3e862")
 		(property "Reference" "D2"
-			(at 82.55 99.0599 90)
+			(at 118.11 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2259,7 +2258,7 @@
 			)
 		)
 		(property "Value" "SMBJ15A"
-			(at 82.55 101.5999 90)
+			(at 118.11 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2270,7 +2269,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 100.33 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2281,7 +2280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 100.33 0)
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2291,8 +2290,8 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
-			(at 80.01 100.33 0)
+		(property "Description" "Zener diode, Littelfuse"
+			(at 115.57 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2405,7 +2404,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "518d37eb-f303-4ab2-9c02-50b03ad95763")
 		(property "Reference" "C2"
 			(at 57.15 98.1709 0)
@@ -2418,8 +2416,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BULK_TBD"
-			(at 57.15 100.7109 0)
+		(property "Value" "470µF, 35 V, low-ESR aluminum electrolytic, 105°C"
+			(at 56.642 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2559,7 +2557,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 104.14 0)
+		(at 115.57 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2570,7 +2568,7 @@
 		(fields_autoplaced yes)
 		(uuid "6230f973-6f72-4b29-838a-4cebe67109b5")
 		(property "Reference" "#PWR05"
-			(at 80.01 110.49 0)
+			(at 115.57 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2581,7 +2579,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 109.22 0)
+			(at 115.57 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2591,7 +2589,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 104.14 0)
+			(at 115.57 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2602,7 +2600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 104.14 0)
+			(at 115.57 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2613,7 +2611,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 104.14 0)
+			(at 115.57 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3142,7 +3140,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10K. 1%"
 			(at 41.91 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)

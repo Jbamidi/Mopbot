@@ -1091,6 +1091,12 @@
 		(uuid "6b85022a-9fc7-42f7-bab1-cd0358354817")
 	)
 	(junction
+		(at 153.67 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e01219c-4a4b-4841-b807-ccea9347c3bf")
+	)
+	(junction
 		(at 172.72 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1101,6 +1107,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88194ce5-b702-4030-8a54-f7bc6f0ffaa5")
+	)
+	(junction
+		(at 161.29 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f4ad25a-8902-462a-96d5-84ae8e0d4366")
 	)
 	(junction
 		(at 129.54 96.52)
@@ -1125,6 +1137,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4af5d5e-2c26-4f79-82b2-7e74cfff90d3")
+	)
+	(wire
+		(pts
+			(xy 161.29 115.57) (xy 163.83 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04205f2f-338f-4c3e-af80-2017fac0530f")
 	)
 	(wire
 		(pts
@@ -1298,6 +1320,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 115.57) (xy 153.67 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e86c0e35-2841-4252-83a4-d3fc3dd3a3c1")
+	)
+	(wire
+		(pts
 			(xy 177.8 121.92) (xy 177.8 127)
 		)
 		(stroke
@@ -1305,6 +1337,26 @@
 			(type default)
 		)
 		(uuid "ef689387-abf9-4a9a-bd22-1fbebeee5685")
+	)
+	(wire
+		(pts
+			(xy 161.29 115.57) (xy 161.29 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc087d16-51d0-460f-a59a-99df8d8c087b")
+	)
+	(wire
+		(pts
+			(xy 151.13 115.57) (xy 153.67 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd051c37-0d1c-4964-9bfe-6ccf952dd3c2")
 	)
 	(wire
 		(pts
@@ -1588,7 +1640,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 156.21 115.57 90)
+		(at 151.13 115.57 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1599,7 +1651,7 @@
 		(fields_autoplaced yes)
 		(uuid "18ca31a5-7706-4b65-91c8-1d20cde240e9")
 		(property "Reference" "#PWR014"
-			(at 160.02 115.57 0)
+			(at 154.94 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1610,7 +1662,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 152.4 115.5699 90)
+			(at 147.32 115.5699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1621,7 +1673,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1632,7 +1684,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1643,7 +1695,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 156.21 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1667,7 +1719,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 115.57 90)
+		(at 157.48 115.57 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1677,7 +1729,7 @@
 		(dnp no)
 		(uuid "22419bc7-414a-4c46-a77b-41758ab026c9")
 		(property "Reference" "R4"
-			(at 160.02 111.252 90)
+			(at 157.48 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1687,7 +1739,7 @@
 			)
 		)
 		(property "Value" "45.3k, 1%"
-			(at 158.496 113.284 90)
+			(at 155.956 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1697,7 +1749,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 117.348 90)
+			(at 157.48 117.348 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1708,7 +1760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 115.57 0)
+			(at 157.48 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1719,7 +1771,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 115.57 0)
+			(at 157.48 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1845,7 +1897,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 10V X7R"
+		(property "Value" "22µF, 25 V, X7R, ±10%."
 			(at 178.308 112.268 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2776,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 10V X7R"
+		(property "Value" "22µF, 25 V, X7R, ±10%."
 			(at 178.562 126.238 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2931,6 +2983,28 @@
 				)
 			)
 		)
+		(property "Manufaturer" "Coilcraft"
+			(at 177.8 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XGL6060-103MEC"
+			(at 177.8 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "66d9303b-a228-4386-8fe1-140f0494e421")
 		)
@@ -2941,6 +3015,85 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/dd36d959-80d7-4113-b7f6-7850e5ef7f85"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 157.48 119.38 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5e003d7-06b7-4c9f-830f-36febb0148b7")
+		(property "Reference" "C40"
+			(at 158.496 123.698 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 pF, 25 V, C0G/NP0, ±5%"
+			(at 148.59 125.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 120.3452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "589cba44-4cb5-4376-996d-ca4c1ece4be3")
+		)
+		(pin "1"
+			(uuid "41b72196-fcea-4344-8cff-45353f529379")
+		)
+		(instances
+			(project "main_stm_board"
+				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/dd36d959-80d7-4113-b7f6-7850e5ef7f85"
+					(reference "C40")
 					(unit 1)
 				)
 			)
