@@ -2796,16 +2796,6 @@
 		)
 		(uuid "0d814f49-4714-4dcb-9d43-5b0cd8bde7b1")
 	)
-	(label "RIGHT_ENCODER_B_RAW"
-		(at 207.01 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12b4bf31-8d2a-4775-8cdf-8d266e01d0e1")
-	)
 	(label "ACTUATORS_ENABLE"
 		(at 38.1 25.4 180)
 		(effects
@@ -2865,16 +2855,6 @@
 			(justify right bottom)
 		)
 		(uuid "2a88557a-8e9e-4472-a54b-dffacc9c04a0")
-	)
-	(label "LEFT_ENCODER_B_RAW"
-		(at 207.01 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2f973aac-94fa-41ae-9312-dd83a40da006")
 	)
 	(label "RIGHT_CURRENT_RAW"
 		(at 105.41 177.8 180)
@@ -2936,16 +2916,6 @@
 		)
 		(uuid "4730f154-9e64-4c2d-a42e-f8539b4b237d")
 	)
-	(label "RIGHT_OUT2"
-		(at 273.05 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "47a9ce8a-7dbc-4228-8d7b-f81b4ece6947")
-	)
 	(label "LEFT_ENCODER_B_RAW"
 		(at 189.23 38.1 180)
 		(effects
@@ -2976,16 +2946,6 @@
 		)
 		(uuid "5c748d89-b9ec-4b04-9f5f-8ba61db820e3")
 	)
-	(label "LEFT_OUT2"
-		(at 237.49 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "63e9f2ec-565d-4205-b354-87ffc9421699")
-	)
 	(label "LEFT_OUT1"
 		(at 259.08 25.4 180)
 		(effects
@@ -3005,16 +2965,6 @@
 			(justify right bottom)
 		)
 		(uuid "713d80b0-8372-406a-950e-7ace2f5f7e9b")
-	)
-	(label "RIGHT_ENCODER_A_RAW"
-		(at 207.01 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "773d7606-db2d-49bf-bfdb-5b8e4863315f")
 	)
 	(label "LEFT_MOTOR_PWM"
 		(at 30.48 35.56 180)
@@ -3126,16 +3076,6 @@
 		)
 		(uuid "b4a88322-f1f4-4096-8754-2df561475805")
 	)
-	(label "LEFT_OUT1"
-		(at 237.49 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b695ac67-6477-4ac6-8c8b-e72164295807")
-	)
 	(label "RIGHT_CURRENT_RAW"
 		(at 273.05 130.81 180)
 		(effects
@@ -3145,16 +3085,6 @@
 			(justify right bottom)
 		)
 		(uuid "b7b5241f-a06a-4518-b039-902c60824046")
-	)
-	(label "LEFT_ENCODER_A_RAW"
-		(at 207.01 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "be8ecce8-02c3-4093-a3bb-0f94945d798a")
 	)
 	(label "LEFT_MOTOR_DIR"
 		(at 38.1 22.86 180)
@@ -3215,16 +3145,6 @@
 			(justify left bottom)
 		)
 		(uuid "da64d1cb-1efe-4792-89a8-234bc73d4945")
-	)
-	(label "RIGHT_OUT1"
-		(at 273.05 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dc72c63c-7d59-46e7-9012-3ca60e6673e1")
 	)
 	(label "LEFT_ENCODER_A_RAW"
 		(at 259.08 35.56 180)
@@ -4149,86 +4069,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 207.01 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "191c6376-8639-40c2-96f3-eb0acc677053")
-		(property "Reference" "TP39"
-			(at 208.28 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 208.28 116.8399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 212.09 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 207.01 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b3602b37-ab47-4b3e-bd6d-bae0e2ea9e8e")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 107.95 182.88 0)
 		(unit 1)
@@ -4617,86 +4457,6 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
 					(reference "#PWR052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 237.49 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f22c061-ac33-4cd2-a619-c571c646c88c")
-		(property "Reference" "TP24"
-			(at 238.76 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 238.76 120.6499 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 242.57 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 237.49 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fbb998a9-83d1-4e5c-931f-25749687a599")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP24")
 					(unit 1)
 				)
 			)
@@ -5694,86 +5454,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 273.05 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4089a97b-2070-4d62-aea7-dcec14b6650a")
-		(property "Reference" "TP32"
-			(at 274.32 119.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 274.32 121.9199 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 278.13 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 273.05 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e510c2f3-0b51-4e91-8757-fb483e529b62")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 92.71 95.25 0)
 		(unit 1)
@@ -5924,86 +5604,6 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
 					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 207.01 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5569581e-e677-4b16-9dfd-f348e28a4dff")
-		(property "Reference" "TP36"
-			(at 208.28 99.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 208.28 101.5999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 212.09 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 207.01 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "642167b8-975b-4d1f-af16-01b897c53398")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP36")
 					(unit 1)
 				)
 			)
@@ -6310,86 +5910,6 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
 					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 207.01 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5b1486fb-04b4-45c8-9ba2-22091da02187")
-		(property "Reference" "TP38"
-			(at 208.28 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 208.28 111.7599 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 212.09 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 207.01 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "216abeea-fd5b-4a93-b173-d76f4a0377f9")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP38")
 					(unit 1)
 				)
 			)
@@ -7262,166 +6782,6 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
 					(reference "#PWR076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 237.49 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "73305e43-0a84-4240-b8cd-448b3bc1b5cc")
-		(property "Reference" "TP25"
-			(at 238.76 123.1899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 238.76 125.7299 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 242.57 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 237.49 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa8e1b7f-f513-4373-9c6c-9607e5392c3a")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 207.01 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "769bc249-2cca-4f14-af59-262ccf2f22d3")
-		(property "Reference" "TP37"
-			(at 208.28 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 208.28 106.6799 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 212.09 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 207.01 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da017b2e-624f-4af3-9476-a02c85046523")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP37")
 					(unit 1)
 				)
 			)
@@ -10784,86 +10144,6 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
 					(reference "#PWR078")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 273.05 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dfc92207-e766-4479-ba06-2ba9a6aa1ca6")
-		(property "Reference" "TP31"
-			(at 274.32 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 274.32 116.8399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 278.13 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 273.05 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4cbb7b86-4f1e-4e6e-8a02-96273559bdbc")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a"
-					(reference "TP31")
 					(unit 1)
 				)
 			)

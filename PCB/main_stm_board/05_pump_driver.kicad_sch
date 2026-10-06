@@ -1857,16 +1857,6 @@
 		(uuid "00df37b7-de68-4415-9190-db8a4e90e12d")
 	)
 	(label "PUMP_OUT2"
-		(at 241.3 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "02c509fc-3397-4e1a-bd9a-2d84950856cd")
-	)
-	(label "PUMP_OUT2"
 		(at 172.72 86.36 0)
 		(effects
 			(font
@@ -1995,16 +1985,6 @@
 			(justify right bottom)
 		)
 		(uuid "ae09014b-4695-44c1-b066-1a21a78d981b")
-	)
-	(label "PUMP_OUT1"
-		(at 241.3 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "af5775c2-b761-47c3-8923-08604cc01f65")
 	)
 	(label "PUMP_CURRENT_RAW"
 		(at 241.3 60.96 180)
@@ -3369,86 +3349,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 241.3 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f495707-ba37-47fb-b409-e4096994226e")
-		(property "Reference" "TP48"
-			(at 242.57 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 242.57 77.4699 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 246.38 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 241.3 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e3201f3-40fc-45ff-9d46-c00e3e895614")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/fcba3a97-6350-4290-8d85-62501f81c331"
-					(reference "TP48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 109.22 88.9 90)
 		(unit 1)
@@ -4801,86 +4701,6 @@
 			(project "main_stm_board"
 				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/fcba3a97-6350-4290-8d85-62501f81c331"
 					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 241.3 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5f40ea3-e54e-4e62-9c82-cec3c75272b0")
-		(property "Reference" "TP47"
-			(at 242.57 69.8499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 242.57 72.3899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 246.38 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 241.3 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c275b0c1-31ba-460c-81ad-9217f123812f")
-		)
-		(instances
-			(project "main_stm_board"
-				(path "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/fcba3a97-6350-4290-8d85-62501f81c331"
-					(reference "TP47")
 					(unit 1)
 				)
 			)
