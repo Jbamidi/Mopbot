@@ -601,7 +601,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TPS54302"
+		(symbol "Regulator_Switching:LMR51430"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -618,7 +618,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TPS54302"
+			(property "Value" "LMR51430"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -641,8 +641,8 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54302.pdf"
-				(at -7.62 8.89 0)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51430.pdf"
+				(at 1.27 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -650,9 +650,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Description" "3A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+			(property "Description" "4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -663,7 +664,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switching buck converter power-supply voltage regulator emi spread spectrum"
+			(property "ki_keywords" "switching buck converter power-supply voltage regulator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -685,7 +686,7 @@
 					)
 				)
 			)
-			(symbol "TPS54302_0_1"
+			(symbol "LMR51430_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -698,7 +699,7 @@
 					)
 				)
 			)
-			(symbol "TPS54302_1_1"
+			(symbol "LMR51430_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -792,7 +793,7 @@
 				(pin passive line
 					(at 10.16 2.54 180)
 					(length 2.54)
-					(name "BOOT"
+					(name "CB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1180,9 +1181,19 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Turn-on approximately 10.4 V.\nTurn-off approximately 9.7 V."
+	(text "Typical regulator enable:\n10.45 V rising / 9.20 V falling.\nNot battery-cell protection."
 		(exclude_from_sim no)
-		(at 102.616 115.062 0)
+		(at 103.886 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0f315668-f135-4e8b-81e2-1f34b1c58aef")
+	)
+	(text "Logic rail nominal setpoint: 3.394 V.\n+3.3V net name retained."
+		(exclude_from_sim no)
+		(at 100.838 115.062 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1191,7 +1202,7 @@
 		)
 		(uuid "76af149f-9ecc-4015-9e02-6c733d6d0f31")
 	)
-	(text "VOUT = 0.596 × (1 + 45.3k / 10k) = 3.296 V"
+	(text "VOUT = 0.600 × (1 + 47.5k / 10.2k) = 3.394 V"
 		(exclude_from_sim no)
 		(at 149.606 131.318 0)
 		(effects
@@ -1654,7 +1665,7 @@
 				)
 			)
 		)
-		(property "Value" "10k, 1%"
+		(property "Value" "10.2 kΩ, ±0.1%"
 			(at 169.672 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1687,6 +1698,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 163.83 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERA6ARB1022V"
+			(at 163.83 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -1915,7 +1948,7 @@
 				)
 			)
 		)
-		(property "Value" "45.3k, 1%"
+		(property "Value" "47.5 kΩ, ±0.1%"
 			(at 155.956 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1949,6 +1982,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 157.48 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERA6ARB4752V"
+			(at 157.48 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 157.48 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2677,7 +2732,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54302")
+		(lib_id "Regulator_Switching:LMR51430")
 		(at 152.4 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -2697,7 +2752,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54302"
+		(property "Value" "LMR51430"
 			(at 151.384 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2719,8 +2774,8 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54302.pdf"
-			(at 144.78 90.17 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51430.pdf"
+			(at 153.67 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2728,9 +2783,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Description" "3A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6"
 			(at 152.4 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2741,7 +2797,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS54302DDCR"
+		(property "MPN" "LMR51430XFDDCR"
 			(at 152.4 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3625,7 +3681,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10 µH, ±20%, shielded"
+		(property "Value" "6.8 µH, ±20%, shielded"
 			(at 179.07 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3669,7 +3725,7 @@
 				)
 			)
 		)
-		(property "MPN" "SRP7050WA-100M"
+		(property "MPN" "SRP7050WA-6R8M"
 			(at 177.8 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3715,7 +3771,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e5e003d7-06b7-4c9f-830f-36febb0148b7")
 		(property "Reference" "C40"
 			(at 158.496 123.698 90)
