@@ -7,7 +7,7 @@ set(CMAKE_C_COMPILER arm-none-eabi-gcc)
 set(CMAKE_ASM_COMPILER arm-none-eabi-gcc)
 project(mopbot_refill LANGUAGES C ASM)
 
-set(MOPBOT_PUMP_DUTY_PERCENT 30 CACHE STRING "Pump PWM duty cycle (1 to 100)")
+set(MOPBOT_PUMP_DUTY_PERCENT 50 CACHE STRING "Pump PWM duty cycle (1 to 100)")
 if(NOT MOPBOT_PUMP_DUTY_PERCENT MATCHES "^([1-9][0-9]?|100)$")
     message(FATAL_ERROR "MOPBOT_PUMP_DUTY_PERCENT must be an integer from 1 to 100")
 endif()

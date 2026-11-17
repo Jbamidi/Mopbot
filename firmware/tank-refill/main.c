@@ -102,22 +102,23 @@ int main(void)
         const bool settled = (uint32_t)(now - changed_ms) >= SWITCH_DEBOUNCE_MS;
         const bool driver_ok = LL_GPIO_IsInputPinSet(GPIOD, PUMP_FAULT) != 0U;
 
-        if ((state == WAKING || state == PUMPING) && (!held || !driver_ok)) {
+        if (((state == WAKING || state == PUMPING) && !held) || (state == PUMPING && !driver_ok)) {
             stop_pump();
             state = WAIT_RELEASE;
         } else if (state == WAIT_RELEASE && !held && settled) {
             state = READY;
         } else if (state == READY && held && settled) {
+            LL_GPIO_SetOutputPin(GPIOC, ACTUATOR_ENABLE);
+            wake_ms = now;
+            state = WAKING;
+        } else if (state == WAKING && (uint32_t)(now - wake_ms) >= DRIVER_WAKE_MS) {
             if (driver_ok) {
-                LL_GPIO_SetOutputPin(GPIOC, ACTUATOR_ENABLE);
-                wake_ms = now;
-                state = WAKING;
+                TIM1->CCR3 = TIMER_PERIOD * MOPBOT_PUMP_DUTY_PERCENT / 100U;
+                state = PUMPING;
             } else {
+                stop_pump();
                 state = WAIT_RELEASE;
             }
-        } else if (state == WAKING && (uint32_t)(now - wake_ms) >= DRIVER_WAKE_MS) {
-            TIM1->CCR3 = TIMER_PERIOD * MOPBOT_PUMP_DUTY_PERCENT / 100U;
-            state = PUMPING;
         }
 
         if (now != last_tick) {
