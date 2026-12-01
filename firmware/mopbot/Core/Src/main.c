@@ -103,13 +103,19 @@ int main(void)
 
   /* USER CODE BEGIN SysInit */
 #if defined(MOPBOT_NUCLEO_G071RB)
-  if (!motor_output_init()) { Error_Handler(); }
+  if (!motor_output_init())
+  {
+    Error_Handler();
+  }
   LL_SYSTICK_EnableIT();
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   nucleo_app_run();
 #else
-  if (!motor_output_init()) { Error_Handler(); }
+  if (!motor_output_init())
+  {
+    Error_Handler();
+  }
   robot_control_init();
   operator_input_init();
   LL_SYSTICK_EnableIT();
@@ -120,14 +126,35 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  if (!wheel_encoders_init()) { Error_Handler(); }
+  if (!wheel_encoders_init())
+  {
+    Error_Handler();
+  }
   wheel_encoders_sample(uptime_ms());
-  if (!power_sensors_init()) { (void)debug_uart_write("POWER ADC INIT FAILED; MOTION BLOCKED\r\n"); }
-  if (!cliff_sensors_init()) { (void)debug_uart_write("CLIFF ADC INIT FAILED; MOTION BLOCKED\r\n"); }
-  if (!proximity_sensors_init()) { (void)debug_uart_write("TOF INITIALIZATION FAILED; MOTION BLOCKED\r\n"); }
-  if (!inertial_sensors_init()) { (void)debug_uart_write("INERTIAL SENSOR INIT INCOMPLETE; Y RETRY, N DIAGNOSTICS\r\n"); }
-  if (!watchdog_start()) { Error_Handler(); }
-  if (watchdog_was_reset()) { (void)debug_uart_write("WATCHDOG RESET; FAULT LATCHED; X REQUIRED\r\n"); }
+  if (!power_sensors_init())
+  {
+    (void)debug_uart_write("POWER ADC INIT FAILED; MOTION BLOCKED\r\n");
+  }
+  if (!cliff_sensors_init())
+  {
+    (void)debug_uart_write("CLIFF ADC INIT FAILED; MOTION BLOCKED\r\n");
+  }
+  if (!proximity_sensors_init())
+  {
+    (void)debug_uart_write("TOF INITIALIZATION FAILED; MOTION BLOCKED\r\n");
+  }
+  if (!inertial_sensors_init())
+  {
+    (void)debug_uart_write("INERTIAL SENSOR INIT INCOMPLETE; Y RETRY, N DIAGNOSTICS\r\n");
+  }
+  if (!watchdog_start())
+  {
+    Error_Handler();
+  }
+  if (watchdog_was_reset())
+  {
+    (void)debug_uart_write("WATCHDOG RESET; FAULT LATCHED; X REQUIRED\r\n");
+  }
 #if defined(MOPBOT_NUCLEO_HARDWARE)
   (void)debug_uart_write("Mopbot Nucleo HARDWARE; REAL ACTUATORS; ? help; F readiness; DISARMED\r\n");
 #else

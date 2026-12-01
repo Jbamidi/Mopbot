@@ -9,15 +9,27 @@ static bool ready;
 static bool wait_bits(volatile uint32_t *reg, uint32_t mask, bool set)
 {
   const uint32_t start = uptime_ms();
-  while (((*reg & mask) != 0U) != set) {
-    if ((uint32_t)(uptime_ms() - start) >= 2U) { ready = false; motor_output_stop(); return false; }
+  while (((*reg & mask) != 0U) != set)
+  {
+    if ((uint32_t)(uptime_ms() - start) >= 2U)
+    {
+      ready = false;
+      motor_output_stop();
+      return false;
+    }
   }
   return true;
 }
 bool board_adc_init(void)
 {
-  if (ready) { return true; }
-  if (motor_output_is_armed()) { return false; }
+  if (ready)
+  {
+    return true;
+  }
+  if (motor_output_is_armed())
+  {
+    return false;
+  }
   ready = false;
 #if defined(MOPBOT_NUCLEO_HARDWARE)
   LL_IOP_GRP1_EnableClock(LL_IOP_GRP1_PERIPH_GPIOA | LL_IOP_GRP1_PERIPH_GPIOB);
@@ -46,25 +58,50 @@ bool board_adc_init(void)
   ADC1->CR = ADC_CR_ADVREGEN;
   sensor_delay_ms(1U);
   ADC1->CR |= ADC_CR_ADCAL;
-  if (!wait_bits(&ADC1->CR, ADC_CR_ADCAL, false)) { return false; }
+  if (!wait_bits(&ADC1->CR, ADC_CR_ADCAL, false))
+  {
+    return false;
+  }
   sensor_delay_ms(1U);
   ADC1->ISR = ADC_ISR_ADRDY;
   ADC1->CR |= ADC_CR_ADEN;
-  if (!wait_bits(&ADC1->ISR, ADC_ISR_ADRDY, true)) { return false; }
+  if (!wait_bits(&ADC1->ISR, ADC_ISR_ADRDY, true))
+  {
+    return false;
+  }
   ready = true;
   return true;
 }
 bool board_adc_read(uint32_t channel, uint16_t *value)
 {
-  if (!ready || value == NULL || (channel != BOARD_CLIFF_LEFT_CHANNEL && channel != BOARD_CLIFF_RIGHT_CHANNEL && channel != BOARD_LEFT_CURRENT_CHANNEL && channel != 16U && channel != 17U && channel != 18U)) { return false; }
-  if ((ADC1->CR & ADC_CR_ADEN) == 0U || (ADC1->CR & ADC_CR_ADSTART) != 0U) { ready = false; motor_output_stop(); return false; }
+  if (!ready || value == NULL || (channel != BOARD_CLIFF_LEFT_CHANNEL && channel != BOARD_CLIFF_RIGHT_CHANNEL && channel != BOARD_LEFT_CURRENT_CHANNEL && channel != 16U && channel != 17U && channel != 18U))
+  {
+    return false;
+  }
+  if ((ADC1->CR & ADC_CR_ADEN) == 0U || (ADC1->CR & ADC_CR_ADSTART) != 0U)
+  {
+    ready = false;
+    motor_output_stop();
+    return false;
+  }
   ADC1->ISR = ADC_ISR_CCRDY;
   ADC1->CHSELR = 1UL << channel;
-  if (!wait_bits(&ADC1->ISR, ADC_ISR_CCRDY, true)) { return false; }
+  if (!wait_bits(&ADC1->ISR, ADC_ISR_CCRDY, true))
+  {
+    return false;
+  }
   ADC1->ISR = ADC_ISR_EOC | ADC_ISR_EOS | ADC_ISR_OVR;
   ADC1->CR |= ADC_CR_ADSTART;
-  if (!wait_bits(&ADC1->ISR, ADC_ISR_EOC, true) || !wait_bits(&ADC1->CR, ADC_CR_ADSTART, false)) { return false; }
-  if ((ADC1->ISR & ADC_ISR_OVR) != 0U) { ready = false; motor_output_stop(); return false; }
+  if (!wait_bits(&ADC1->ISR, ADC_ISR_EOC, true) || !wait_bits(&ADC1->CR, ADC_CR_ADSTART, false))
+  {
+    return false;
+  }
+  if ((ADC1->ISR & ADC_ISR_OVR) != 0U)
+  {
+    ready = false;
+    motor_output_stop();
+    return false;
+  }
   *value = (uint16_t)ADC1->DR;
   return true;
 }

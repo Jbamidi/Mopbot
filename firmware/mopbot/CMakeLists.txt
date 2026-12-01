@@ -65,48 +65,47 @@ else()
     else()
         set(MOPBOT_IMAGE_NAME mopbot)
     endif()
-# Add sources to executable
-target_sources(${CMAKE_PROJECT_NAME} PRIVATE
-    Core/Src/imu_i2c.c
-    Core/Src/inertial_sensors.c
-    Drivers/BMI270/bmi2.c
-    Drivers/BMI270/bmi270_maximum_fifo.c
-    Core/Src/operator_input.c
-    Core/Src/power_monitor.c
-    Core/Src/power_sensors.c
-    Core/Src/bringup_command.c
-    Core/Src/wheel_odometry.c
-    Core/Src/board_config.c
-    Core/Src/encoder.c
-    Core/Src/wheel_encoders.c
-    Core/Src/motor_output.c
-    Core/Src/motor_test.c
-    Core/Src/motor_command.c
-    Core/Src/speed_controller.c
-    Core/Src/robot_state.c
-    Core/Src/robot_control.c
-    Core/Src/differential_drive.c
-    Core/Src/odometry.c
-    Core/Src/navigation.c
-    Core/Src/drive_controller.c
-    Core/Src/drive_test.c
-    Core/Src/pump_controller.c
-    Core/Src/cliff.c
-    Core/Src/cliff_sensors.c
-    Core/Src/board_adc.c
-    Core/Src/watchdog.c
-    Core/Src/proximity.c
-    Core/Src/proximity_sensors.c
-    Core/Src/sensor_i2c.c
-    Core/Src/vl53l0x_platform.c
-    Drivers/VL53L0X/vl53l0x_api.c
-    Drivers/VL53L0X/vl53l0x_api_core.c
-    Drivers/VL53L0X/vl53l0x_api_calibration.c
-    Drivers/VL53L0X/vl53l0x_api_ranging.c
-    Drivers/VL53L0X/vl53l0x_api_strings.c
-    # Add user sources here
-)
-
+    # Add sources to executable
+    target_sources(${CMAKE_PROJECT_NAME} PRIVATE
+        Core/Src/imu_i2c.c
+        Core/Src/inertial_sensors.c
+        Drivers/BMI270/bmi2.c
+        Drivers/BMI270/bmi270_maximum_fifo.c
+        Core/Src/operator_input.c
+        Core/Src/power_monitor.c
+        Core/Src/power_sensors.c
+        Core/Src/bringup_command.c
+        Core/Src/wheel_odometry.c
+        Core/Src/board_config.c
+        Core/Src/encoder.c
+        Core/Src/wheel_encoders.c
+        Core/Src/motor_output.c
+        Core/Src/motor_test.c
+        Core/Src/motor_command.c
+        Core/Src/speed_controller.c
+        Core/Src/robot_state.c
+        Core/Src/robot_control.c
+        Core/Src/differential_drive.c
+        Core/Src/odometry.c
+        Core/Src/navigation.c
+        Core/Src/drive_controller.c
+        Core/Src/drive_test.c
+        Core/Src/pump_controller.c
+        Core/Src/cliff.c
+        Core/Src/cliff_sensors.c
+        Core/Src/board_adc.c
+        Core/Src/watchdog.c
+        Core/Src/proximity.c
+        Core/Src/proximity_sensors.c
+        Core/Src/sensor_i2c.c
+        Core/Src/vl53l0x_platform.c
+        Drivers/VL53L0X/vl53l0x_api.c
+        Drivers/VL53L0X/vl53l0x_api_core.c
+        Drivers/VL53L0X/vl53l0x_api_calibration.c
+        Drivers/VL53L0X/vl53l0x_api_ranging.c
+        Drivers/VL53L0X/vl53l0x_api_strings.c
+        # Add user sources here
+    )
 endif()
 set_target_properties(${CMAKE_PROJECT_NAME} PROPERTIES OUTPUT_NAME ${MOPBOT_IMAGE_NAME})
 

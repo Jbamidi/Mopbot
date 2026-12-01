@@ -18,7 +18,10 @@ static bool feedback_valid(const wheel_encoder_snapshot_t *feedback, uint32_t no
 
 void drive_test_cancel(void)
 {
-  if (active) { robot_control_stop(); }
+  if (active)
+  {
+    robot_control_stop();
+  }
   active = false;
   started_ms = 0U;
   last_update_ms = 0U;
@@ -38,7 +41,10 @@ bool drive_test_is_active(void)
 
 bool drive_test_configure_gains(float kp, float ki)
 {
-  if (active || robot_control_is_armed() || !isfinite(kp) || !isfinite(ki) || kp <= 0.0f || kp > 10.0f || ki < 0.0f || ki > 10.0f) { return false; }
+  if (active || robot_control_is_armed() || !isfinite(kp) || !isfinite(ki) || kp <= 0.0f || kp > 10.0f || ki < 0.0f || ki > 10.0f)
+  {
+    return false;
+  }
   configured_kp = kp;
   configured_ki = ki;
   return true;
@@ -46,10 +52,23 @@ bool drive_test_configure_gains(float kp, float ki)
 
 bool drive_test_start(float left_rpm, float right_rpm, uint32_t duration_ms, const wheel_encoder_snapshot_t *feedback, uint32_t now_ms)
 {
-  if (active || !isfinite(left_rpm) || !isfinite(right_rpm) || fabsf(left_rpm) > ROBOT_MAX_REQUEST_RPM || fabsf(right_rpm) > ROBOT_MAX_REQUEST_RPM || (left_rpm == 0.0f && right_rpm == 0.0f) || duration_ms == 0U || duration_ms > 1000U || !feedback_valid(feedback, now_ms)) { return false; }
-  if (!drive_controller_init(&controller, configured_kp, configured_ki, 30.0f)) { return false; }
-  if (!robot_control_begin_drive_test(0, 0, duration_ms, now_ms)) { return false; }
-  if (!robot_control_request_drive_speed(left_rpm, right_rpm)) { fail_test(ROBOT_FAULT_CONTROL); return false; }
+  if (active || !isfinite(left_rpm) || !isfinite(right_rpm) || fabsf(left_rpm) > ROBOT_MAX_REQUEST_RPM || fabsf(right_rpm) > ROBOT_MAX_REQUEST_RPM || (left_rpm == 0.0f && right_rpm == 0.0f) || duration_ms == 0U || duration_ms > 1000U || !feedback_valid(feedback, now_ms))
+  {
+    return false;
+  }
+  if (!drive_controller_init(&controller, configured_kp, configured_ki, 30.0f))
+  {
+    return false;
+  }
+  if (!robot_control_begin_drive_test(0, 0, duration_ms, now_ms))
+  {
+    return false;
+  }
+  if (!robot_control_request_drive_speed(left_rpm, right_rpm))
+  {
+    fail_test(ROBOT_FAULT_CONTROL);
+    return false;
+  }
   started_ms = now_ms;
   last_update_ms = now_ms;
   active = true;
@@ -58,36 +77,89 @@ bool drive_test_start(float left_rpm, float right_rpm, uint32_t duration_ms, con
 
 void drive_test_poll(uint32_t now_ms)
 {
-  if (!active) { return; }
+  if (!active)
+  {
+    return;
+  }
   robot_control_poll(now_ms);
   const robot_state_t robot = robot_control_snapshot();
-  if (!robot_state_motion_allowed(&robot) || !robot_control_is_armed()) { drive_test_cancel(); return; }
-  if ((uint32_t)(now_ms - last_update_ms) > 250U) { fail_test(ROBOT_FAULT_ENCODER); }
+  if (!robot_state_motion_allowed(&robot) || !robot_control_is_armed())
+  {
+    drive_test_cancel();
+    return;
+  }
+  if ((uint32_t)(now_ms - last_update_ms) > 250U)
+  {
+    fail_test(ROBOT_FAULT_ENCODER);
+  }
 }
 
 static int32_t rounded_percent(float percent)
 {
-  if (percent >= 0.0f) { return (int32_t)(percent + 0.5f); }
-  else { return (int32_t)(percent - 0.5f); }
+  if (percent >= 0.0f)
+  {
+    return (int32_t)(percent + 0.5f);
+  }
+  else
+  {
+    return (int32_t)(percent - 0.5f);
+  }
 }
 
 void drive_test_update(const wheel_encoder_snapshot_t *feedback, uint32_t now_ms)
 {
   drive_test_poll(now_ms);
-  if (!active) { return; }
-  if (!feedback_valid(feedback, now_ms)) { fail_test(ROBOT_FAULT_ENCODER); return; }
-  if ((uint32_t)(feedback->sample_ms - started_ms) > INT32_MAX) { return; }
-  if ((uint32_t)(feedback->sample_ms - started_ms) < feedback->left.elapsed_ms) { return; }
-  robot_state_t robot = robot_control_snapshot();
-  if ((robot.left_rpm > 0.0f && feedback->left.rpm < -1.0f) || (robot.left_rpm < 0.0f && feedback->left.rpm > 1.0f) || (robot.right_rpm > 0.0f && feedback->right.rpm < -1.0f) || (robot.right_rpm < 0.0f && feedback->right.rpm > 1.0f)) { fail_test(ROBOT_FAULT_ENCODER); return; }
-  const drive_feedback_t measurement = {.left_rpm = feedback->left.rpm, .right_rpm = feedback->right.rpm, .sample_ms = feedback->sample_ms, .elapsed_ms = feedback->left.elapsed_ms, .valid = true};
-  drive_output_t output;
-  if (!drive_controller_update(&controller, &robot, &measurement, now_ms, &output)) {
-    if ((robot.faults & ROBOT_FAULT_ENCODER) != 0U) { fail_test(ROBOT_FAULT_ENCODER); }
-    else { fail_test(ROBOT_FAULT_CONTROL); }
+  if (!active)
+  {
     return;
   }
-  if (!output.enabled) { robot_control_stop(); drive_test_cancel(); return; }
-  if (!robot_control_set_drive_percent(rounded_percent(output.left_percent), rounded_percent(output.right_percent), now_ms)) { fail_test(ROBOT_FAULT_CONTROL); return; }
+  if (!feedback_valid(feedback, now_ms))
+  {
+    fail_test(ROBOT_FAULT_ENCODER);
+    return;
+  }
+  if ((uint32_t)(feedback->sample_ms - started_ms) > INT32_MAX)
+  {
+    return;
+  }
+  if ((uint32_t)(feedback->sample_ms - started_ms) < feedback->left.elapsed_ms)
+  {
+    return;
+  }
+  robot_state_t robot = robot_control_snapshot();
+  if ((robot.left_rpm > 0.0f && feedback->left.rpm < -1.0f) || (robot.left_rpm < 0.0f && feedback->left.rpm > 1.0f) || (robot.right_rpm > 0.0f && feedback->right.rpm < -1.0f) || (robot.right_rpm < 0.0f && feedback->right.rpm > 1.0f))
+  {
+    fail_test(ROBOT_FAULT_ENCODER);
+    return;
+  }
+  const drive_feedback_t measurement = {.left_rpm = feedback->left.rpm,
+                                        .right_rpm = feedback->right.rpm,
+                                        .sample_ms = feedback->sample_ms,
+                                        .elapsed_ms = feedback->left.elapsed_ms,
+                                        .valid = true};
+  drive_output_t output;
+  if (!drive_controller_update(&controller, &robot, &measurement, now_ms, &output))
+  {
+    if ((robot.faults & ROBOT_FAULT_ENCODER) != 0U)
+    {
+      fail_test(ROBOT_FAULT_ENCODER);
+    }
+    else
+    {
+      fail_test(ROBOT_FAULT_CONTROL);
+    }
+    return;
+  }
+  if (!output.enabled)
+  {
+    robot_control_stop();
+    drive_test_cancel();
+    return;
+  }
+  if (!robot_control_set_drive_percent(rounded_percent(output.left_percent), rounded_percent(output.right_percent), now_ms))
+  {
+    fail_test(ROBOT_FAULT_CONTROL);
+    return;
+  }
   last_update_ms = feedback->sample_ms;
 }

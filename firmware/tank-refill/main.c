@@ -10,7 +10,13 @@
 #define DRIVER_WAKE_MS 5U
 #define TIMER_PERIOD 800U
 
-typedef enum { WAIT_RELEASE, READY, WAKING, PUMPING } refill_state_t;
+typedef enum
+{
+    WAIT_RELEASE,
+    READY,
+    WAKING,
+    PUMPING
+} refill_state_t;
 
 static volatile uint32_t milliseconds;
 
@@ -72,7 +78,9 @@ static void start_watchdog(void)
     IWDG->KR = 0x5555U;
     IWDG->PR = 3U;
     IWDG->RLR = 499U;
-    while (IWDG->SR != 0U) {}
+    while (IWDG->SR != 0U)
+    {
+    }
     IWDG->KR = 0xAAAAU;
 }
 
@@ -80,8 +88,11 @@ int main(void)
 {
     configure_pins();
     SystemCoreClockUpdate();
-    if (SystemCoreClock != 16000000U || (RCC->CFGR & RCC_CFGR_PPRE) != 0U || SysTick_Config(SystemCoreClock / 1000U) != 0U) {
-        for (;;) {}
+    if (SystemCoreClock != 16000000U || (RCC->CFGR & RCC_CFGR_PPRE) != 0U || SysTick_Config(SystemCoreClock / 1000U) != 0U)
+    {
+        for (;;)
+        {
+        }
     }
     configure_pwm();
     start_watchdog();
@@ -92,36 +103,49 @@ int main(void)
     uint32_t wake_ms = 0U;
     uint32_t last_tick = milliseconds;
 
-    for (;;) {
+    for (;;)
+    {
         const uint32_t now = milliseconds;
         const bool pressed = (GPIOC->IDR & BUMPER_PINS) != BUMPER_PINS;
-        if (pressed != held) {
+        if (pressed != held)
+        {
             held = pressed;
             changed_ms = now;
         }
         const bool settled = (uint32_t)(now - changed_ms) >= SWITCH_DEBOUNCE_MS;
         const bool driver_ok = LL_GPIO_IsInputPinSet(GPIOD, PUMP_FAULT) != 0U;
 
-        if (((state == WAKING || state == PUMPING) && !held) || (state == PUMPING && !driver_ok)) {
+        if (((state == WAKING || state == PUMPING) && !held) || (state == PUMPING && !driver_ok))
+        {
             stop_pump();
             state = WAIT_RELEASE;
-        } else if (state == WAIT_RELEASE && !held && settled) {
+        }
+        else if (state == WAIT_RELEASE && !held && settled)
+        {
             state = READY;
-        } else if (state == READY && held && settled) {
+        }
+        else if (state == READY && held && settled)
+        {
             LL_GPIO_SetOutputPin(GPIOC, ACTUATOR_ENABLE);
             wake_ms = now;
             state = WAKING;
-        } else if (state == WAKING && (uint32_t)(now - wake_ms) >= DRIVER_WAKE_MS) {
-            if (driver_ok) {
+        }
+        else if (state == WAKING && (uint32_t)(now - wake_ms) >= DRIVER_WAKE_MS)
+        {
+            if (driver_ok)
+            {
                 TIM1->CCR3 = TIMER_PERIOD * MOPBOT_PUMP_DUTY_PERCENT / 100U;
                 state = PUMPING;
-            } else {
+            }
+            else
+            {
                 stop_pump();
                 state = WAIT_RELEASE;
             }
         }
 
-        if (now != last_tick) {
+        if (now != last_tick)
+        {
             IWDG->KR = 0xAAAAU;
             last_tick = now;
         }

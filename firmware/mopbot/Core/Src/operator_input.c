@@ -19,12 +19,28 @@ void operator_input_init(void)
 }
 void operator_input_poll(uint32_t now_ms)
 {
-  if (LL_GPIO_IsInputPinSet(BOARD_STOP_PORT, BOARD_STOP_PIN) == 0U) { pressed = true; releasing = false; }
-  else if (pressed) {
-    if (!releasing) { releasing = true; release_ms = now_ms; }
-    else if ((uint32_t)(now_ms - release_ms) >= 20U) { pressed = false; releasing = false; }
+  if (LL_GPIO_IsInputPinSet(BOARD_STOP_PORT, BOARD_STOP_PIN) == 0U)
+  {
+    pressed = true;
+    releasing = false;
   }
-  if (pressed) { robot_control_stop(); }
+  else if (pressed)
+  {
+    if (!releasing)
+    {
+      releasing = true;
+      release_ms = now_ms;
+    }
+    else if ((uint32_t)(now_ms - release_ms) >= 20U)
+    {
+      pressed = false;
+      releasing = false;
+    }
+  }
+  if (pressed)
+  {
+    robot_control_stop();
+  }
 }
 bool operator_input_stop_active(void)
 {

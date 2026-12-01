@@ -25,7 +25,10 @@ static void fail_read(uint32_t now_ms)
 }
 bool cliff_sensors_init(void)
 {
-  if (motor_output_is_armed()) { return false; }
+  if (motor_output_is_armed())
+  {
+    return false;
+  }
   initialized = false;
   cliff_init(&sensor);
   LL_IOP_GRP1_EnableClock(LL_IOP_GRP1_PERIPH_GPIOC);
@@ -38,7 +41,10 @@ bool cliff_sensors_init(void)
   LL_GPIO_SetPinOutputType(GPIOC, LL_GPIO_PIN_1, LL_GPIO_OUTPUT_PUSHPULL);
   LL_GPIO_SetPinSpeed(GPIOC, LL_GPIO_PIN_1, LL_GPIO_SPEED_FREQ_LOW);
   LL_GPIO_SetPinPull(GPIOC, LL_GPIO_PIN_1, LL_GPIO_PULL_NO);
-  if (!board_adc_init()) { return false; }
+  if (!board_adc_init())
+  {
+    return false;
+  }
   phase = 0U;
   phase_ms = uptime_ms();
   initialized = true;
@@ -46,8 +52,14 @@ bool cliff_sensors_init(void)
 }
 bool cliff_sensors_calibrate(uint32_t now_ms)
 {
-  if (motor_output_is_armed()) { return false; }
-  if (!initialized && !cliff_sensors_init()) { return false; }
+  if (motor_output_is_armed())
+  {
+    return false;
+  }
+  if (!initialized && !cliff_sensors_init())
+  {
+    return false;
+  }
   cliff_begin_calibration(&sensor, now_ms);
   leds_off();
   phase = 0U;
@@ -56,8 +68,12 @@ bool cliff_sensors_calibrate(uint32_t now_ms)
 }
 void cliff_sensors_poll(uint32_t now_ms)
 {
-  if (!initialized || (uint32_t)(now_ms - phase_ms) < 5U) { return; }
-  if ((uint32_t)(now_ms - phase_ms) > CLIFF_MAX_AGE_MS) {
+  if (!initialized || (uint32_t)(now_ms - phase_ms) < 5U)
+  {
+    return;
+  }
+  if ((uint32_t)(now_ms - phase_ms) > CLIFF_MAX_AGE_MS)
+  {
     leds_off();
     cliff_update(&sensor, NULL, NULL, false, now_ms);
     phase = 0U;
@@ -65,25 +81,44 @@ void cliff_sensors_poll(uint32_t now_ms)
     robot_control_trip_fault(ROBOT_FAULT_SENSOR);
     return;
   }
-  if (phase == 0U) {
-    if (!board_adc_read(BOARD_CLIFF_LEFT_CHANNEL, &off[0]) || !board_adc_read(BOARD_CLIFF_RIGHT_CHANNEL, &off[1])) { fail_read(uptime_ms()); return; }
+  if (phase == 0U)
+  {
+    if (!board_adc_read(BOARD_CLIFF_LEFT_CHANNEL, &off[0]) || !board_adc_read(BOARD_CLIFF_RIGHT_CHANNEL, &off[1]))
+    {
+      fail_read(uptime_ms());
+      return;
+    }
     LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_0);
     phase = 1U;
   }
-  else if (phase == 1U) {
-    if (!board_adc_read(BOARD_CLIFF_LEFT_CHANNEL, &on[0])) { fail_read(uptime_ms()); return; }
+  else if (phase == 1U)
+  {
+    if (!board_adc_read(BOARD_CLIFF_LEFT_CHANNEL, &on[0]))
+    {
+      fail_read(uptime_ms());
+      return;
+    }
     leds_off();
     phase = 2U;
   }
-  else if (phase == 2U) {
+  else if (phase == 2U)
+  {
     LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_1);
     phase = 3U;
   }
-  else {
-    if (!board_adc_read(BOARD_CLIFF_RIGHT_CHANNEL, &on[1])) { fail_read(uptime_ms()); return; }
+  else
+  {
+    if (!board_adc_read(BOARD_CLIFF_RIGHT_CHANNEL, &on[1]))
+    {
+      fail_read(uptime_ms());
+      return;
+    }
     leds_off();
     cliff_update(&sensor, off, on, true, uptime_ms());
-    if (cliff_faults(&sensor, uptime_ms()) != 0U && motor_output_is_armed()) { robot_control_trip_fault((robot_fault_t)cliff_faults(&sensor, uptime_ms())); }
+    if (cliff_faults(&sensor, uptime_ms()) != 0U && motor_output_is_armed())
+    {
+      robot_control_trip_fault((robot_fault_t)cliff_faults(&sensor, uptime_ms()));
+    }
     phase = 0U;
   }
   phase_ms = uptime_ms();

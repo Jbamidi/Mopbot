@@ -104,7 +104,7 @@ Initial tests of artificial drops must physically restrain/support the robot. TC
 4. Mount the robot so the wheels cannot propel it, while maintaining valid supported-floor cliff readings. Protect against wheel entanglement. Keep a hardware power-disconnect accessible.
 5. Send F and Q. If a fault is latched, resolve its source and send X. X returns to idle, never arms. Then A; wait at least 5 ms before a run command.
 6. Begin with ":P 5 0 200": left +5%, right zero, 200 ms maximum requested duration. Repeat a separate armed session with ":P 0 5 200" for right. Failure to move at low duty is not an instruction to jump to full power. Check current and wiring.
-7. Confirm polarity/sign while restrained, using bounded positive and negative pulses as appropriate. Never reverse a moving wheel within a session; stop/disarm first. If motor electrical polarity is wrong, correct wiring with power disconnected.
+7. Confirm polarity/sign while restrained, using bounded positive and negative pulses as appropriate. Forward on this PCB selects PH low for left/J5 and PH high for right/J6. Confirm each encoder reports positive RPM during forward motion. Stop and disarm before reversing.
 8. Only after open-loop behavior is correct, test C (left +10 RPM), D (right +10 RPM), and P (both +10 RPM), each up to 1000 ms. Colon commands ":L 15", ":R 20", ":B 10 -10" accept bounded speed requests; both-zero B is rejected.
 9. Record requested/measured RPM, count interval, current and physical motion. PI defaults kp=1, ki=0.5 are untuned. ":C 1000 500" sets kp=1.000 and ki=0.500 for both test types while disarmed. Allowed kp>0..10, ki=0..10. No gain change extends the test deadline.
 

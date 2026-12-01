@@ -4,7 +4,11 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-typedef enum { MOTOR_LEFT, MOTOR_RIGHT } motor_side_t;
+typedef enum
+{
+  MOTOR_LEFT,
+  MOTOR_RIGHT
+} motor_side_t;
 
 bool motor_output_init(void);
 bool motor_output_arm(uint32_t now_ms);

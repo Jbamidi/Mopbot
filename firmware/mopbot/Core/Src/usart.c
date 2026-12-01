@@ -125,11 +125,23 @@ void MX_USART2_UART_Init(void)
 /* USER CODE BEGIN 1 */
 bool debug_uart_write(const char *text)
 {
-  if (text == 0) { return false; }
+  if (text == 0)
+  {
+    return false;
+  }
   uint32_t length = 0;
-  while (length < sizeof(tx_buffer) && text[length] != '\0') { length++; }
-  if (length == sizeof(tx_buffer)) { return false; }
-  if (length == 0U) { return true; }
+  while (length < sizeof(tx_buffer) && text[length] != '\0')
+  {
+    length++;
+  }
+  if (length == sizeof(tx_buffer))
+  {
+    return false;
+  }
+  if (length == 0U)
+  {
+    return true;
+  }
   const uint32_t primask = __get_PRIMASK();
   __disable_irq();
   uint32_t head = tx_head;
@@ -153,7 +165,10 @@ bool debug_uart_write(const char *text)
 
 bool debug_uart_read(uint8_t *byte)
 {
-  if (byte == 0 || rx_tail == rx_head) { return false; }
+  if (byte == 0 || rx_tail == rx_head)
+  {
+    return false;
+  }
   __DMB();
   *byte = rx_buffer[rx_tail];
   __DMB();
@@ -174,7 +189,10 @@ bool debug_uart_take_rx_error(void)
   __disable_irq();
   const bool error = rx_error;
   rx_error = false;
-  if (error) { rx_tail = rx_head; }
+  if (error)
+  {
+    rx_tail = rx_head;
+  }
   __set_PRIMASK(mask);
   return error;
 }
@@ -184,7 +202,10 @@ bool debug_uart_take_stop(void)
   __disable_irq();
   const bool stop = rx_stop;
   rx_stop = false;
-  if (stop) { rx_tail = rx_head; }
+  if (stop)
+  {
+    rx_tail = rx_head;
+  }
   __set_PRIMASK(mask);
   return stop;
 }
@@ -197,11 +218,22 @@ void debug_uart_irq(void)
   }
   if (LL_USART_IsActiveFlag_RXNE_RXFNE(USART2)) {
     const uint8_t byte = LL_USART_ReceiveData8(USART2);
-    if (byte == 'S') { rx_stop = true; }
+    if (byte == 'S')
+    {
+      rx_stop = true;
+    }
     else if (errors == 0U && !rx_error) {
       const uint32_t next = (rx_head + 1U) % sizeof(rx_buffer);
-      if (next == rx_tail) { rx_error = true; }
-      else { rx_buffer[rx_head] = byte; __DMB(); rx_head = next; }
+      if (next == rx_tail)
+      {
+        rx_error = true;
+      }
+      else
+      {
+        rx_buffer[rx_head] = byte;
+        __DMB();
+        rx_head = next;
+      }
     }
   }
   if (LL_USART_IsEnabledIT_TXE_TXFNF(USART2) && LL_USART_IsActiveFlag_TXE_TXFNF(USART2)) {
@@ -209,7 +241,10 @@ void debug_uart_irq(void)
       LL_USART_TransmitData8(USART2, tx_buffer[tx_tail]);
       tx_tail = (tx_tail + 1U) % sizeof(tx_buffer);
     }
-    if (tx_tail == tx_head) { LL_USART_DisableIT_TXE_TXFNF(USART2); }
+    if (tx_tail == tx_head)
+    {
+      LL_USART_DisableIT_TXE_TXFNF(USART2);
+    }
   }
 }
 

@@ -9,7 +9,10 @@ static uint32_t last_poll_ms;
 static bool initialized;
 bool power_sensors_init(void)
 {
-  if (motor_output_is_armed()) { return false; }
+  if (motor_output_is_armed())
+  {
+    return false;
+  }
   power_monitor_init(&state);
   initialized = board_adc_init();
   last_poll_ms = uptime_ms() - 50U;
@@ -17,19 +20,35 @@ bool power_sensors_init(void)
 }
 void power_sensors_poll(uint32_t now_ms)
 {
-  if (!initialized || (uint32_t)(now_ms - last_poll_ms) < 50U) { return; }
+  if (!initialized || (uint32_t)(now_ms - last_poll_ms) < 50U)
+  {
+    return;
+  }
   last_poll_ms = now_ms;
   const bool was_armed = motor_output_is_armed();
   uint16_t raw[4] = {0};
-  const bool valid = board_adc_read(16U, &raw[0]) && board_adc_read(BOARD_LEFT_CURRENT_CHANNEL, &raw[1]) && board_adc_read(17U, &raw[2]) && board_adc_read(18U, &raw[3]);
+  const bool valid = board_adc_read(16U, &raw[0]) && board_adc_read(BOARD_LEFT_CURRENT_CHANNEL, &raw[1]) &&
+                     board_adc_read(17U, &raw[2]) && board_adc_read(18U, &raw[3]);
   power_monitor_update(&state, raw, valid, uptime_ms());
-  if (!valid) { initialized = false; }
-  if (was_armed && power_monitor_faults(&state, uptime_ms()) != 0U) { robot_control_trip_fault(ROBOT_FAULT_POWER); }
+  if (!valid)
+  {
+    initialized = false;
+  }
+  if (was_armed && power_monitor_faults(&state, uptime_ms()) != 0U)
+  {
+    robot_control_trip_fault(ROBOT_FAULT_POWER);
+  }
 }
 bool power_sensors_configure(const power_limits_t *limits)
 {
-  if (motor_output_is_armed() || !power_monitor_configure(&state, limits)) { return false; }
-  if (!initialized) { initialized = board_adc_init(); }
+  if (motor_output_is_armed() || !power_monitor_configure(&state, limits))
+  {
+    return false;
+  }
+  if (!initialized)
+  {
+    initialized = board_adc_init();
+  }
   last_poll_ms = uptime_ms() - 50U;
   return initialized;
 }

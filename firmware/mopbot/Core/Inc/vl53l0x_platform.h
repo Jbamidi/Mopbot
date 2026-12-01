@@ -4,7 +4,11 @@
 #include <string.h>
 #define VL53L0X_COPYSTRING(destination, source) strcpy(destination, source)
 #include "vl53l0x_platform_log.h"
-typedef struct { VL53L0X_DevData_t Data; uint8_t I2cDevAddr; } VL53L0X_Dev_t;
+typedef struct
+{
+  VL53L0X_DevData_t Data;
+  uint8_t I2cDevAddr;
+} VL53L0X_Dev_t;
 typedef VL53L0X_Dev_t *VL53L0X_DEV;
 #define PALDevDataGet(Dev, field) ((Dev)->Data.field)
 #define PALDevDataSet(Dev, field, value) ((Dev)->Data.field = (value))
