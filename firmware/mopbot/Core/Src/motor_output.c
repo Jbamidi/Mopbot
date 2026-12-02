@@ -1,3 +1,5 @@
+#include "board_profile.h"
+#include "stm32g0xx_it.h"
 #include "motor_output.h"
 #include "stm32g0xx.h"
 #include "stm32g0xx_ll_bus.h"
@@ -15,6 +17,14 @@ static bool active_forward;
 static bool paired;
 static int32_t left_direction;
 static int32_t right_direction;
+#if MOPBOT_BOARD_D
+#define MOTOR_MAX_PERCENT 25
+static int32_t ramp_left;
+static int32_t ramp_right;
+static uint32_t ramp_started_ms;
+#else
+#define MOTOR_MAX_PERCENT 30
+#endif
 
 static void configure_output(GPIO_TypeDef *port, uint32_t pin)
 {
@@ -90,6 +100,12 @@ bool motor_output_init(void)
 
 bool motor_output_fault_active(void)
 {
+#if MOPBOT_BOARD_D
+  if (!armed || (uint32_t)(uptime_ms() - armed_ms) < 5U)
+  {
+    return false;
+  }
+#endif
   if (LL_GPIO_IsInputPinSet(GPIOB, LL_GPIO_PIN_13) == 0U)
   {
     return true;
@@ -122,7 +138,7 @@ void motor_output_stop(void)
 
 bool motor_output_arm(uint32_t now_ms)
 {
-  if (!initialized || armed || motor_output_fault_active())
+  if (!initialized || armed || (!MOPBOT_BOARD_D && motor_output_fault_active()))
   {
     return false;
   }
@@ -137,7 +153,7 @@ bool motor_output_arm(uint32_t now_ms)
   return true;
 }
 
-static void apply_percent(motor_side_t side, int32_t signed_percent)
+static void apply_wheel_output(motor_side_t side, int32_t signed_percent, bool energized)
 {
   uint32_t magnitude;
   if (signed_percent < 0)
@@ -148,7 +164,11 @@ static void apply_percent(motor_side_t side, int32_t signed_percent)
   {
     magnitude = (uint32_t)signed_percent;
   }
-  uint32_t compare = (magnitude * 800U) / 100U;
+  uint32_t compare = 0U;
+  if (energized)
+  {
+    compare = (magnitude * 800U) / 100U;
+  }
   uint32_t direction_pin;
   int32_t electrical_percent = signed_percent;
   if (side == MOTOR_LEFT)
@@ -177,6 +197,48 @@ static void apply_percent(motor_side_t side, int32_t signed_percent)
     TIM1->CCR2 = compare;
   }
 }
+
+static void apply_percent(motor_side_t side, int32_t signed_percent)
+{
+  apply_wheel_output(side, signed_percent, true);
+}
+
+#if MOPBOT_BOARD_D
+static void start_ramp(int32_t left, int32_t right, uint32_t now_ms)
+{
+  ramp_left = left;
+  ramp_right = right;
+  if (ramp_left < 0)
+  {
+    ramp_left = -ramp_left;
+  }
+  if (ramp_right < 0)
+  {
+    ramp_right = -ramp_right;
+  }
+  ramp_started_ms = now_ms;
+  apply_wheel_output(MOTOR_LEFT, left, false);
+  apply_wheel_output(MOTOR_RIGHT, right, false);
+  TIM1->EGR = TIM_EGR_UG;
+}
+
+static void poll_ramp(uint32_t now_ms)
+{
+  uint32_t elapsed = now_ms - ramp_started_ms;
+  if (elapsed > 200U)
+  {
+    elapsed = 200U;
+  }
+  const uint32_t step_left = (uint32_t)ramp_left * 8U * elapsed / 200U;
+  const uint32_t step_right = (uint32_t)ramp_right * 8U * elapsed / 200U;
+  if (TIM1->CCR1 != step_left || TIM1->CCR2 != step_right)
+  {
+    TIM1->CCR1 = step_left;
+    TIM1->CCR2 = step_right;
+    TIM1->EGR = TIM_EGR_UG;
+  }
+}
+#endif
 
 static int32_t requested_direction(int32_t percent)
 {
@@ -235,11 +297,17 @@ bool motor_output_run_pair(int32_t left_percent, int32_t right_percent, uint32_t
   {
     return false;
   }
-  if (left_percent < -30 || left_percent > 30 || right_percent < -30 || right_percent > 30 || duration_ms == 0U || duration_ms > 1000U)
+  if (left_percent < -MOTOR_MAX_PERCENT || left_percent > MOTOR_MAX_PERCENT || right_percent < -MOTOR_MAX_PERCENT || right_percent > MOTOR_MAX_PERCENT || duration_ms == 0U || duration_ms > 1000U)
   {
     return false;
   }
+#if MOPBOT_BOARD_D
+  start_ramp(left_percent, right_percent, now_ms);
+  left_direction = requested_direction(left_percent);
+  right_direction = requested_direction(right_percent);
+#else
   apply_pair(left_percent, right_percent);
+#endif
   stop_ms = now_ms + duration_ms;
   paired = true;
   running = true;
@@ -257,9 +325,13 @@ bool motor_output_set_pair(int32_t left_percent, int32_t right_percent, uint32_t
   {
     return false;
   }
-  if (!paired || left_percent < -30 || left_percent > 30 || right_percent < -30 || right_percent > 30 || !direction_matches(left_direction, left_percent) || !direction_matches(right_direction, right_percent))
+  if (!paired || left_percent < -MOTOR_MAX_PERCENT || left_percent > MOTOR_MAX_PERCENT || right_percent < -MOTOR_MAX_PERCENT || right_percent > MOTOR_MAX_PERCENT || !direction_matches(left_direction, left_percent) || !direction_matches(right_direction, right_percent))
   {
     motor_output_stop();
+    return false;
+  }
+  if (MOPBOT_BOARD_D)
+  {
     return false;
   }
   apply_pair(left_percent, right_percent);
@@ -281,14 +353,25 @@ bool motor_output_run(motor_side_t side, int32_t signed_percent, uint32_t durati
   {
     return false;
   }
-  if ((side != MOTOR_LEFT && side != MOTOR_RIGHT) || signed_percent < -30 || signed_percent > 30 || duration_ms == 0U || duration_ms > 1000U)
+  if ((side != MOTOR_LEFT && side != MOTOR_RIGHT) || signed_percent < -MOTOR_MAX_PERCENT || signed_percent > MOTOR_MAX_PERCENT || duration_ms == 0U || duration_ms > 1000U)
   {
     return false;
   }
   paired = false;
   active_side = side;
   active_forward = signed_percent >= 0;
+#if MOPBOT_BOARD_D
+  if (side == MOTOR_LEFT)
+  {
+    start_ramp(signed_percent, 0, now_ms);
+  }
+  else
+  {
+    start_ramp(0, signed_percent, now_ms);
+  }
+#else
   apply_percent(side, signed_percent);
+#endif
   stop_ms = now_ms + duration_ms;
   running = true;
   return true;
@@ -305,9 +388,13 @@ bool motor_output_set_percent(int32_t signed_percent, uint32_t now_ms)
   {
     return false;
   }
-  if (paired || signed_percent < -30 || signed_percent > 30 || (signed_percent > 0 && !active_forward) || (signed_percent < 0 && active_forward))
+  if (paired || signed_percent < -MOTOR_MAX_PERCENT || signed_percent > MOTOR_MAX_PERCENT || (signed_percent > 0 && !active_forward) || (signed_percent < 0 && active_forward))
   {
     motor_output_stop();
+    return false;
+  }
+  if (MOPBOT_BOARD_D)
+  {
     return false;
   }
   apply_percent(active_side, signed_percent);
@@ -362,7 +449,14 @@ void motor_output_poll(uint32_t now_ms)
   if (running && (int32_t)(now_ms - stop_ms) >= 0)
   {
     motor_output_stop();
+    return;
   }
+#if MOPBOT_BOARD_D
+  if (running)
+  {
+    poll_ramp(now_ms);
+  }
+#endif
 }
 
 bool motor_output_is_armed(void)

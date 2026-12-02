@@ -55,6 +55,7 @@ void proximity_update_range(proximity_t *state, uint32_t sensor, uint16_t distan
   range->distance_mm = distance_mm;
   range->range_status = range_status;
   range->sample_ms = now_ms;
+  range->no_target = false;
   range->valid = valid && range_status == 0U && distance_mm > 0U;
   if (!range->valid)
   {
@@ -67,6 +68,29 @@ void proximity_update_range(proximity_t *state, uint32_t sensor, uint16_t distan
   else if (distance_mm >= PROXIMITY_CLEAR_MM)
   {
     range->blocked = false;
+  }
+}
+
+void proximity_update_vl53(proximity_t *state, uint32_t sensor, uint16_t raw_mm, uint8_t raw_status, uint16_t distance_mm, uint8_t range_status, uint32_t signal_rate, uint32_t now_ms)
+{
+  if (state == NULL || sensor >= 3U)
+  {
+    return;
+  }
+  const bool far_sentinel = (raw_status == 4U || raw_status == 6U || raw_status == 9U) && (raw_mm == 8190U || raw_mm == 8191U);
+  const bool empty_echo = raw_status == 11U && raw_mm == 0U;
+  proximity_update_range(state, sensor, distance_mm, range_status, true, now_ms);
+  proximity_range_t *range = &state->ranges[sensor];
+  if (far_sentinel || empty_echo)
+  {
+    range->valid = true;
+    range->blocked = false;
+    range->no_target = true;
+  }
+  else if (!range->valid || signal_rate < 65536U)
+  {
+    range->valid = true;
+    range->blocked = true;
   }
 }
 

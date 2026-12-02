@@ -1,3 +1,4 @@
+#include "board_profile.h"
 #include "power_sensors.h"
 #include "board_adc.h"
 #include "motor_output.h"
@@ -27,8 +28,11 @@ void power_sensors_poll(uint32_t now_ms)
   last_poll_ms = now_ms;
   const bool was_armed = motor_output_is_armed();
   uint16_t raw[4] = {0};
-  const bool valid = board_adc_read(16U, &raw[0]) && board_adc_read(BOARD_LEFT_CURRENT_CHANNEL, &raw[1]) &&
-                     board_adc_read(17U, &raw[2]) && board_adc_read(18U, &raw[3]);
+  bool valid = board_adc_read(16U, &raw[0]) && board_adc_read(BOARD_LEFT_CURRENT_CHANNEL, &raw[1]) &&
+                     board_adc_read(17U, &raw[2]);
+#if !MOPBOT_BOARD_D
+  valid = valid && board_adc_read(18U, &raw[3]);
+#endif
   power_monitor_update(&state, raw, valid, uptime_ms());
   if (!valid)
   {

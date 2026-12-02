@@ -1,3 +1,4 @@
+#include "board_profile.h"
 #include "robot_control.h"
 #include "proximity_sensors.h"
 #include "cliff_sensors.h"
@@ -55,7 +56,6 @@ void robot_control_poll(uint32_t now_ms)
     robot_control_stop();
     return;
   }
-  motor_output_poll(now_ms);
   const uint32_t sensor_faults =
       (proximity_sensors_faults(now_ms) | cliff_sensors_faults(now_ms) | power_sensors_faults(now_ms));
   if ((sensor_faults & ROBOT_FAULT_BUMPER) != 0U || ((motor_output_is_armed() || robot_state_motion_allowed(&robot)) && sensor_faults != 0U))
@@ -68,6 +68,7 @@ void robot_control_poll(uint32_t now_ms)
     robot_control_trip_fault(ROBOT_FAULT_DRIVER);
     return;
   }
+  motor_output_poll(now_ms);
   if (robot.mode == ROBOT_FAULT)
   {
     motor_output_stop();
@@ -222,7 +223,7 @@ void robot_control_stop_pump(uint32_t now_ms)
 bool robot_control_begin_pump_test(uint32_t percent, uint32_t duration_ms, uint32_t now_ms)
 {
   robot_control_poll(now_ms);
-  if (pump.active || robot.mode != ROBOT_DRIVING || !robot_control_is_armed())
+  if (MOPBOT_BOARD_D || pump.active || robot.mode != ROBOT_DRIVING || !robot_control_is_armed())
   {
     return false;
   }

@@ -1,5 +1,15 @@
 # Mopbot PCB bring-up
 
+## Board D update (December 1, 2026)
+
+The custom PCB build now uses the Board D bench configuration. The older procedures below describe the original firmware where they differ from this section.
+
+- Use `A` to arm after `F` shows clear readiness. Send a bounded open-loop command such as `:P 5 0 500` followed by a newline. Board D ramps over 200 ms, caps each wheel at 25% and ends a motion request within 1000 ms. The UART link has no hardware disconnect indication. If traffic stops, the current request expires and the outputs turn off. `S`, J17, either bumper, faults and invalid safety feedback can stop it sooner. Driver faults are checked after the 5 ms wake interval.
+- `T` displays raw counts and advisory signed deltas. J5 is forward with PH low, and its encoder sign defaults to -1. J6 is forward with PH high. Encoder-based RPM commands, odometry, and the main application's pump command are disabled on Board D. Use the standalone refill image for pump testing. Its wiring determines flow direction.
+- `N` reports the BMI270 and marks the magnetometer disabled. The firmware does not access the MMC5983MA. `W` marks pump current invalid and reports wheel current using the Board D estimate of ADC mV divided by 1.5. VIN uses the ×11 divider. Use `:E min max left_limit right_limit 0 vdda` to set limits and a measured ADC reference while disarmed. These settings are temporary and cutoff thresholds need meter calibration before battery operation.
+- ToF addresses are left/center/right `0x2A/0x2B/0x2C`. The firmware releases each open-drain XSHUT separately, verifies the chip ID and starts continuous ranging. `H` shows the `NO_TARGET` flags. The documented no-target patterns count as fresh and clear. Other ambiguous/weak results block motion. Transport errors or samples older than 500 ms cause a sensor fault. Recovery retries while disarmed at two-second intervals, and a latched fault still needs `X` before rearming.
+- Board D uses the existing external pull-ups on J15, J16 and J17, with immediate assertion and 20 ms release filtering. Keep the bumpers and calibrated cliff sensors in the loop. A dark or covered ToF sensor can report no target. Use a current-limited bench supply with both wheels raised for the initial integrated checks. The handoff does not establish floor or battery performance.
+
 Prepared 2026-11-03. This is a restrained bench-test build. For the November 11 hardware results and the next tests, see [firmware-test-status.md](firmware-test-status.md#resume-here-custom-pcb-bench-tests).
 
 ## Before powering the new PCB

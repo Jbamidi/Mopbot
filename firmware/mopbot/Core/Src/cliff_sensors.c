@@ -78,7 +78,10 @@ void cliff_sensors_poll(uint32_t now_ms)
     cliff_update(&sensor, NULL, NULL, false, now_ms);
     phase = 0U;
     phase_ms = now_ms;
-    robot_control_trip_fault(ROBOT_FAULT_SENSOR);
+    if (motor_output_is_armed())
+    {
+      robot_control_trip_fault(ROBOT_FAULT_SENSOR);
+    }
     return;
   }
   if (phase == 0U)

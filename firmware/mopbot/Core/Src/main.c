@@ -23,6 +23,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "board_profile.h"
 #include "stm32g0xx_it.h"
 #include "wheel_encoders.h"
 #include "motor_output.h"
@@ -81,6 +82,9 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
+  SCB->VTOR = FLASH_BASE;
+  __DSB();
+  __ISB();
   watchdog_capture_reset();
 
   /* USER CODE END 1 */
@@ -126,6 +130,16 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+  const uint32_t systick_at_start = uptime_ms();
+  uint32_t systick_wait = SystemCoreClock / 100U;
+  while (uptime_ms() == systick_at_start && systick_wait > 0U)
+  {
+    systick_wait--;
+  }
+  if (uptime_ms() == systick_at_start || !watchdog_start())
+  {
+    Error_Handler();
+  }
   if (!wheel_encoders_init())
   {
     Error_Handler();
@@ -147,10 +161,6 @@ int main(void)
   {
     (void)debug_uart_write("INERTIAL SENSOR INIT INCOMPLETE; Y RETRY, N DIAGNOSTICS\r\n");
   }
-  if (!watchdog_start())
-  {
-    Error_Handler();
-  }
   if (watchdog_was_reset())
   {
     (void)debug_uart_write("WATCHDOG RESET; FAULT LATCHED; X REQUIRED\r\n");
@@ -158,7 +168,7 @@ int main(void)
 #if defined(MOPBOT_NUCLEO_HARDWARE)
   (void)debug_uart_write("Mopbot Nucleo HARDWARE; REAL ACTUATORS; ? help; F readiness; DISARMED\r\n");
 #else
-  (void)debug_uart_write("Mopbot PCB bring-up; ? help; F readiness; DISARMED\r\n");
+  (void)debug_uart_write("Mopbot Board D; bounded PWM; ? help; F readiness; DISARMED\r\n");
 #endif
   uint32_t last_heartbeat_ms = uptime_ms();
   uint32_t last_encoder_ms = last_heartbeat_ms;
@@ -183,9 +193,11 @@ int main(void)
     if ((uint32_t)(now_ms - last_encoder_ms) >= 100U) {
       last_encoder_ms = now_ms;
       wheel_encoders_sample(now_ms);
+#if !MOPBOT_BOARD_D
       const wheel_encoder_snapshot_t feedback = wheel_encoders_snapshot();
       wheel_odometry_update(&feedback, now_ms);
       motor_test_update_speed(now_ms);
+#endif
     }
     if ((uint32_t)(now_ms - last_heartbeat_ms) >= 1000U) {
       last_heartbeat_ms = now_ms;

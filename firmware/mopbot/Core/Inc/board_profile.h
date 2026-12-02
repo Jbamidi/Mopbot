@@ -1,0 +1,10 @@
+#ifndef MOPBOT_BOARD_PROFILE_H
+#define MOPBOT_BOARD_PROFILE_H
+
+#if defined(MOPBOT_NUCLEO_HARDWARE) || defined(MOPBOT_NUCLEO_G071RB)
+#define MOPBOT_BOARD_D 0
+#else
+#define MOPBOT_BOARD_D 1
+#endif
+
+#endif
