@@ -2,6 +2,8 @@
 #include "robot_state.h"
 #include <stddef.h>
 
+#define VL53_MIN_SIGNAL_RATE_MCPS_Q16 16384U
+
 void proximity_init(proximity_t *state)
 {
   if (state == NULL)
@@ -87,7 +89,7 @@ void proximity_update_vl53(proximity_t *state, uint32_t sensor, uint16_t raw_mm,
     range->blocked = false;
     range->no_target = true;
   }
-  else if (!range->valid || signal_rate < 65536U)
+  else if (!range->valid || signal_rate < VL53_MIN_SIGNAL_RATE_MCPS_Q16)
   {
     range->valid = true;
     range->blocked = true;

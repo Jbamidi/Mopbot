@@ -1,7 +1,6 @@
 #include "board_profile.h"
 #include "operator_input.h"
 #include "main.h"
-#include "robot_control.h"
 #include "board_hardware.h"
 static bool pressed;
 static bool releasing;
@@ -41,10 +40,6 @@ void operator_input_poll(uint32_t now_ms)
       pressed = false;
       releasing = false;
     }
-  }
-  if (pressed)
-  {
-    robot_control_stop();
   }
 }
 bool operator_input_stop_active(void)

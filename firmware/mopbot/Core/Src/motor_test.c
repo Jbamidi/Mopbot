@@ -38,6 +38,9 @@ static bool command_collecting;
 static bool command_discard;
 static uint32_t last_reported_faults;
 static bool last_button_stop;
+static bool button_initialized;
+static bool demo_button_action;
+static uint32_t button_press_ms;
 
 static void cancel_test_requests(void)
 {
@@ -311,13 +314,14 @@ static void report_proximity(uint32_t now_ms)
   char message[224];
   int length = snprintf(
       message, sizeof(message),
-      "BUMPER L=%u R=%u TOF L=%u/%u C=%u/%u R=%u/%u mm/status VALID=%u,%u,%u NO_TARGET=%u,%u,%u AGE=%lu,%lu,%lu ms FAULTS=0x%lx\r\n",
+      "BUMPER L=%u R=%u TOF L=%u/%u C=%u/%u R=%u/%u mm/status VALID=%u,%u,%u NO_TARGET=%u,%u,%u BLOCKED=%u,%u,%u AGE=%lu,%lu,%lu ms FAULTS=0x%lx\r\n",
       (unsigned)sensors.bumper_pressed[0], (unsigned)sensors.bumper_pressed[1],
       (unsigned)sensors.ranges[0].distance_mm, (unsigned)sensors.ranges[0].range_status,
       (unsigned)sensors.ranges[1].distance_mm, (unsigned)sensors.ranges[1].range_status,
       (unsigned)sensors.ranges[2].distance_mm, (unsigned)sensors.ranges[2].range_status,
       (unsigned)sensors.ranges[0].valid, (unsigned)sensors.ranges[1].valid, (unsigned)sensors.ranges[2].valid,
       (unsigned)sensors.ranges[0].no_target, (unsigned)sensors.ranges[1].no_target, (unsigned)sensors.ranges[2].no_target,
+      (unsigned)sensors.ranges[0].blocked, (unsigned)sensors.ranges[1].blocked, (unsigned)sensors.ranges[2].blocked,
       (unsigned long)(now_ms - sensors.ranges[0].sample_ms),
       (unsigned long)(now_ms - sensors.ranges[1].sample_ms),
       (unsigned long)(now_ms - sensors.ranges[2].sample_ms), (unsigned long)proximity_sensors_faults(now_ms));
@@ -501,23 +505,50 @@ static void receive_buffered_command(uint8_t byte, uint32_t now_ms)
 void motor_test_poll(uint32_t now_ms)
 {
   const bool button_stop = operator_input_stop_active();
-  if (button_stop != last_button_stop)
+  if (debug_uart_take_stop())
+  {
+    demo_button_action = false;
+    last_button_stop = button_stop;
+    button_initialized = true;
+    stop_speed_test("MOTOR STOPPED\r\n");
+    command_collecting = false;
+    command_discard = false;
+    command_length = 0U;
+    return;
+  }
+  if (!button_initialized)
   {
     last_button_stop = button_stop;
+    button_initialized = true;
+  }
+  else if (button_stop != last_button_stop)
+  {
+    last_button_stop = button_stop;
+    const bool was_demo = robot_control_demo_active();
+    const bool released = !button_stop && demo_button_action && (uint32_t)(now_ms - button_press_ms) >= 40U;
+    demo_button_action = MOPBOT_BOARD_D && button_stop && !was_demo && !robot_control_is_armed();
+    button_press_ms = now_ms;
     robot_control_stop();
     cancel_test_requests();
     debug_uart_discard_rx();
     command_collecting = false;
     command_discard = false;
     command_length = 0U;
-    return;
-  }
-  if (debug_uart_take_stop())
-  {
-    stop_speed_test("MOTOR STOPPED\r\n");
-    command_collecting = false;
-    command_discard = false;
-    command_length = 0U;
+    if (released)
+    {
+      if (robot_control_snapshot().faults != 0U)
+      {
+        reply(clear_robot_fault(now_ms), "FAULT CLEARED; PRESS J17 TO START\r\n");
+      }
+      else
+      {
+        reply(robot_control_start_demo(now_ms), "DEMO STARTED\r\n");
+      }
+    }
+    else if (was_demo)
+    {
+      (void)debug_uart_write("DEMO STOPPED; J17\r\n");
+    }
     return;
   }
   const robot_state_t previous = robot_control_snapshot();
@@ -525,7 +556,7 @@ void motor_test_poll(uint32_t now_ms)
   robot_control_poll(now_ms);
   drive_test_poll(now_ms);
   const robot_state_t current = robot_control_snapshot();
-  if (was_armed && !robot_control_is_armed())
+  if (was_armed && !robot_control_is_armed() && !robot_control_demo_active())
   {
     (void)debug_uart_write("MOTOR STOPPED\r\n");
   }
@@ -554,9 +585,12 @@ void motor_test_poll(uint32_t now_ms)
   {
     reject_buffered_command();
   }
-  if (debug_uart_take_rx_error())
+  const uint32_t rx_errors = debug_uart_take_rx_error();
+  if (rx_errors != 0U)
   {
-    fail_speed_test(ROBOT_FAULT_UART, "UART RX ERROR; SEND NEWLINE THEN X\r\n");
+    char message[96];
+    (void)snprintf(message, sizeof(message), "UART RX ERROR FLAGS=0x%08lx; SEND NEWLINE THEN X\r\n", (unsigned long)rx_errors);
+    fail_speed_test(ROBOT_FAULT_UART, message);
     command_collecting = true;
     command_discard = true;
     command_length = 0U;
@@ -569,12 +603,17 @@ void motor_test_poll(uint32_t now_ms)
   }
   if (command == 'S')
   {
+    demo_button_action = false;
     stop_speed_test("MOTOR STOPPED\r\n");
     if (command_collecting)
     {
       command_discard = true;
       command_length = 0U;
     }
+    return;
+  }
+  if (robot_control_demo_active() && command != 'H' && command != 'F' && command != 'Q' && command != 'T' && command != 'W' && command != 'N' && command != '?')
+  {
     return;
   }
   if (command_collecting)
@@ -641,6 +680,10 @@ void motor_test_poll(uint32_t now_ms)
   {
     robot_control_stop_pump(now_ms);
     (void)debug_uart_write("PUMP OFF\r\n");
+  }
+  else if (!BOARD_HAS_CLIFF_SENSORS && (command == 'J' || command == 'K'))
+  {
+    (void)debug_uart_write("CLIFF=DISABLED; NO DROP-OFF DETECTION\r\n");
   }
   else if (command == 'K')
   {
@@ -742,6 +785,12 @@ void motor_test_poll(uint32_t now_ms)
   else if (command == 'F')
   {
     char message[160];
+#if !BOARD_HAS_CLIFF_SENSORS
+    int length = snprintf(message, sizeof(message), "READY ARMED=%u DRIVER=%u PROX=0x%lx CLIFF=DISABLED POWER=0x%lx BUTTON=%u FAULT=0x%lx DEMO=%u\r\n",
+                          (unsigned)robot_control_is_armed(), (unsigned)motor_output_fault_active(),
+                          (unsigned long)proximity_sensors_faults(now_ms), (unsigned long)power_sensors_faults(now_ms),
+                          (unsigned)operator_input_stop_active(), (unsigned long)robot_control_snapshot().faults, (unsigned)robot_control_demo_active());
+#else
     int length =
         snprintf(message, sizeof(message),
                  "READY ARMED=%u DRIVER=%u PROX=0x%lx CLIFF=0x%lx POWER=0x%lx BUTTON=%u FAULT=0x%lx\r\n",
@@ -749,6 +798,7 @@ void motor_test_poll(uint32_t now_ms)
                  (unsigned long)proximity_sensors_faults(now_ms), (unsigned long)cliff_sensors_faults(now_ms),
                  (unsigned long)power_sensors_faults(now_ms), (unsigned)operator_input_stop_active(),
                  (unsigned long)robot_control_snapshot().faults);
+#endif
     if (length > 0 && (size_t)length < sizeof(message))
     {
       (void)debug_uart_write(message);
@@ -780,7 +830,7 @@ void motor_test_poll(uint32_t now_ms)
   }
   else if (command == '?' && MOPBOT_BOARD_D)
   {
-    (void)debug_uart_write("BOARD D A arm S stop P both :P L% R% ms L/l left R/r right Q state F ready T advisory counts H ToF I retry K cal J cliff W power :E min max L R unused vdda N IMU Y retry X clear\r\n");
+    (void)debug_uart_write("BOARD D J17 start/stop demo S stop A arm P both :P L% R% ms L/l left R/r right Q state F ready T counts H ToF I retry J cliff W power :E min max L R unused vdda N IMU Y retry X clear\r\n");
   }
   else if (command == '?')
   {

@@ -11,6 +11,7 @@ static bool initialized;
 static bool armed;
 static bool running;
 static uint32_t armed_ms;
+static uint32_t arm_deadline_ms;
 static uint32_t stop_ms;
 static motor_side_t active_side;
 static bool active_forward;
@@ -19,11 +20,13 @@ static int32_t left_direction;
 static int32_t right_direction;
 #if MOPBOT_BOARD_D
 #define MOTOR_MAX_PERCENT 25
+#define PUMP_MAX_PERCENT 50U
 static int32_t ramp_left;
 static int32_t ramp_right;
 static uint32_t ramp_started_ms;
 #else
 #define MOTOR_MAX_PERCENT 30
+#define PUMP_MAX_PERCENT 30U
 #endif
 
 static void configure_output(GPIO_TypeDef *port, uint32_t pin)
@@ -149,6 +152,7 @@ bool motor_output_arm(uint32_t now_ms)
   TIM1->BDTR |= TIM_BDTR_MOE;
   LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_8);
   armed_ms = now_ms;
+  arm_deadline_ms = now_ms + 10000U;
   armed = true;
   return true;
 }
@@ -314,6 +318,22 @@ bool motor_output_run_pair(int32_t left_percent, int32_t right_percent, uint32_t
   return true;
 }
 
+bool motor_output_refresh_pair(uint32_t now_ms)
+{
+  if (!MOPBOT_BOARD_D || !armed || !running || !paired)
+  {
+    return false;
+  }
+  motor_output_poll(now_ms);
+  if (!armed)
+  {
+    return false;
+  }
+  stop_ms = now_ms + 300U;
+  arm_deadline_ms = now_ms + 10000U;
+  return true;
+}
+
 bool motor_output_set_pair(int32_t left_percent, int32_t right_percent, uint32_t now_ms)
 {
   if (!initialized)
@@ -417,7 +437,7 @@ bool motor_output_set_pump(uint32_t percent, uint32_t now_ms)
     return true;
   }
   motor_output_poll(now_ms);
-  if (!armed || !running || !paired || percent > 30U || left_direction != 1 || right_direction != 1 || TIM1->CCR1 == 0U || TIM1->CCR2 == 0U || (TIM1->BDTR & TIM_BDTR_MOE) == 0U || motor_output_fault_active())
+  if (!armed || !running || !paired || percent > PUMP_MAX_PERCENT || left_direction != 1 || right_direction != 1 || TIM1->CCR1 == 0U || TIM1->CCR2 == 0U || (TIM1->BDTR & TIM_BDTR_MOE) == 0U || motor_output_fault_active())
   {
     if (TIM1->CCR3 != 0U)
     {
@@ -441,7 +461,7 @@ void motor_output_poll(uint32_t now_ms)
   {
     return;
   }
-  if (motor_output_fault_active() || (uint32_t)(now_ms - armed_ms) >= 10000U)
+  if (motor_output_fault_active() || (int32_t)(now_ms - arm_deadline_ms) >= 0)
   {
     motor_output_stop();
     return;

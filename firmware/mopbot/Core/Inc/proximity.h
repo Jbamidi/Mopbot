@@ -3,14 +3,15 @@
 
 #include <stdbool.h>
 #include <stdint.h>
-
-#define PROXIMITY_STOP_MM 200U
-#define PROXIMITY_CLEAR_MM 250U
 #include "board_profile.h"
 
 #if MOPBOT_BOARD_D
+#define PROXIMITY_STOP_MM 450U
+#define PROXIMITY_CLEAR_MM 1000U
 #define PROXIMITY_MAX_AGE_MS 500U
 #else
+#define PROXIMITY_STOP_MM 200U
+#define PROXIMITY_CLEAR_MM 250U
 #define PROXIMITY_MAX_AGE_MS 250U
 #endif
 #define BUMPER_RELEASE_MS 20U

@@ -6,6 +6,7 @@
 #include "robot_control.h"
 #include <stddef.h>
 #include "board_hardware.h"
+#include "board_profile.h"
 static cliff_t sensor;
 static bool initialized;
 static uint8_t phase;
@@ -128,6 +129,10 @@ void cliff_sensors_poll(uint32_t now_ms)
 }
 uint32_t cliff_sensors_faults(uint32_t now_ms)
 {
+  if (!BOARD_HAS_CLIFF_SENSORS)
+  {
+    return 0U;
+  }
   return cliff_faults(&sensor, now_ms);
 }
 cliff_t cliff_sensors_snapshot(void)

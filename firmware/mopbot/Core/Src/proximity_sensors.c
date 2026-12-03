@@ -3,6 +3,7 @@
 #include "watchdog.h"
 #include "vl53l0x_api.h"
 #include "motor_output.h"
+#include "robot_control.h"
 #include "robot_state.h"
 #include "stm32g0xx_it.h"
 #include "stm32g0xx_ll_bus.h"
@@ -191,7 +192,7 @@ void proximity_sensors_poll(uint32_t now_ms)
     return;
   }
   read_bumpers(now_ms);
-  if (state.bumper_pressed[0] || state.bumper_pressed[1])
+  if ((state.bumper_pressed[0] || state.bumper_pressed[1]) && !robot_control_demo_reversing())
   {
     motor_output_stop();
   }

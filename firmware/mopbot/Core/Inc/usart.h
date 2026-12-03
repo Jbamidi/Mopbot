@@ -43,7 +43,8 @@ void MX_USART2_UART_Init(void);
 bool debug_uart_write(const char *text);
 bool debug_uart_read(uint8_t *byte);
 void debug_uart_discard_rx(void);
-bool debug_uart_take_rx_error(void);
+#define DEBUG_UART_RX_BUFFER_FULL (1UL << 31)
+uint32_t debug_uart_take_rx_error(void);
 bool debug_uart_take_stop(void);
 void debug_uart_irq(void);
 

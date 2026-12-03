@@ -15,7 +15,7 @@ Boot keeps motor outputs stopped. It holds all sensors in shutdown and releases 
 
 A bumper press stops outputs on the first foreground observation. Release must remain observed high for 20 ms. Press/release is not an interrupt-based or independent hardware emergency stop. A broken normally-open bumper wire cannot be distinguished from an unpressed switch.
 
-A valid range at or below 200 mm blocks motion until a clear result. For the Board D rules on no-target results, recovery and the 500 ms freshness limit, see [PCB bring-up](pcb-bringup.md#board-d-update-december-1-2026). The Nucleo hardware profile clears at 250 mm and rejects invalid results or data older than 250 ms. Both profiles require all three sensors for motor bench commands.
+Board D blocks at 450 mm and clears at 1000 mm. The Nucleo hardware profile blocks at 200 mm. For the Board D rules on no-target results, recovery and the 500 ms freshness limit, see [PCB bring-up](pcb-bringup.md#board-d-update-december-1-2026). The Nucleo hardware profile clears at 250 mm and rejects invalid results or data older than 250 ms. Both profiles require all three sensors for motor bench commands.
 
 These thresholds are provisional. They are not a validated stopping-distance guarantee. Check mounting, field of view, cover-glass effects, reflectivity, speed and coast-down before floor operation. Cliff/drop detection is not implemented by these sensors.
 

@@ -27,7 +27,7 @@ static volatile uint32_t tx_tail;
 static uint8_t rx_buffer[128];
 static volatile uint32_t rx_head;
 static volatile uint32_t rx_tail;
-static volatile bool rx_error;
+static volatile uint32_t rx_errors;
 static volatile bool rx_stop;
 
 /* USER CODE END 0 */
@@ -79,7 +79,7 @@ void MX_USART2_UART_Init(void)
   GPIO_InitStruct.Mode = LL_GPIO_MODE_ALTERNATE;
   GPIO_InitStruct.Speed = LL_GPIO_SPEED_FREQ_LOW;
   GPIO_InitStruct.OutputType = LL_GPIO_OUTPUT_PUSHPULL;
-  GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
+  GPIO_InitStruct.Pull = LL_GPIO_PULL_UP;
   GPIO_InitStruct.Alternate = LL_GPIO_AF_0;
   LL_GPIO_Init(GPIOD, &GPIO_InitStruct);
 
@@ -183,13 +183,13 @@ void debug_uart_discard_rx(void)
   __set_PRIMASK(mask);
 }
 
-bool debug_uart_take_rx_error(void)
+uint32_t debug_uart_take_rx_error(void)
 {
   const uint32_t mask = __get_PRIMASK();
   __disable_irq();
-  const bool error = rx_error;
-  rx_error = false;
-  if (error)
+  const uint32_t error = rx_errors;
+  rx_errors = 0U;
+  if (error != 0U)
   {
     rx_tail = rx_head;
   }
@@ -214,7 +214,7 @@ void debug_uart_irq(void)
   const uint32_t errors = USART2->ISR & (USART_ISR_ORE | USART_ISR_FE | USART_ISR_NE | USART_ISR_PE);
   if (errors != 0U) {
     USART2->ICR = USART_ICR_ORECF | USART_ICR_FECF | USART_ICR_NECF | USART_ICR_PECF;
-    rx_error = true;
+    rx_errors |= errors;
   }
   if (LL_USART_IsActiveFlag_RXNE_RXFNE(USART2)) {
     const uint8_t byte = LL_USART_ReceiveData8(USART2);
@@ -222,11 +222,11 @@ void debug_uart_irq(void)
     {
       rx_stop = true;
     }
-    else if (errors == 0U && !rx_error) {
+    else if (rx_errors == 0U) {
       const uint32_t next = (rx_head + 1U) % sizeof(rx_buffer);
       if (next == rx_tail)
       {
-        rx_error = true;
+        rx_errors |= DEBUG_UART_RX_BUFFER_FULL;
       }
       else
       {

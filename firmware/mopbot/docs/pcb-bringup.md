@@ -5,10 +5,20 @@
 The custom PCB build now uses the Board D bench configuration. The older procedures below describe the original firmware where they differ from this section.
 
 - Use `A` to arm after `F` shows clear readiness. Send a bounded open-loop command such as `:P 5 0 500` followed by a newline. Board D ramps over 200 ms, caps each wheel at 25% and ends a motion request within 1000 ms. The UART link has no hardware disconnect indication. If traffic stops, the current request expires and the outputs turn off. `S`, J17, either bumper, faults and invalid safety feedback can stop it sooner. Driver faults are checked after the 5 ms wake interval.
-- `T` displays raw counts and advisory signed deltas. J5 is forward with PH low, and its encoder sign defaults to -1. J6 is forward with PH high. Encoder-based RPM commands, odometry, and the main application's pump command are disabled on Board D. Use the standalone refill image for pump testing. Its wiring determines flow direction.
+- `T` displays raw counts and advisory signed deltas. J5 is forward with PH low, and its encoder sign defaults to -1. J6 is forward with PH high. Encoder-based RPM commands, odometry, and the UART pump test are disabled on Board D. Use the standalone refill image for a pump-only test.
 - `N` reports the BMI270 and marks the magnetometer disabled. The firmware does not access the MMC5983MA. `W` marks pump current invalid and reports wheel current using the Board D estimate of ADC mV divided by 1.5. VIN uses the ×11 divider. Use `:E min max left_limit right_limit 0 vdda` to set limits and a measured ADC reference while disarmed. These settings are temporary and cutoff thresholds need meter calibration before battery operation.
-- ToF addresses are left/center/right `0x2A/0x2B/0x2C`. The firmware releases each open-drain XSHUT separately, verifies the chip ID and starts continuous ranging. `H` shows the `NO_TARGET` flags. The documented no-target patterns count as fresh and clear. Other ambiguous/weak results block motion. Transport errors or samples older than 500 ms cause a sensor fault. Recovery retries while disarmed at two-second intervals, and a latched fault still needs `X` before rearming.
-- Board D uses the existing external pull-ups on J15, J16 and J17, with immediate assertion and 20 ms release filtering. Keep the bumpers and calibrated cliff sensors in the loop. A dark or covered ToF sensor can report no target. Use a current-limited bench supply with both wheels raised for the initial integrated checks. The handoff does not establish floor or battery performance.
+- ToF addresses are left/center/right `0x2A/0x2B/0x2C`. The firmware releases each open-drain XSHUT separately, verifies the chip ID and starts continuous ranging. `H` shows the `NO_TARGET` flags. The documented no-target patterns count as fresh and clear. A usable range needs a valid status and a return of at least 0.25 MCPS. Ranges at or below 450 mm block motion. A usable range at or beyond 1000 mm clears that sensor. Transport errors or samples older than 500 ms cause a sensor fault. Recovery retries while disarmed at two-second intervals, and a latched fault still needs `X` or J17 before rearming.
+- Board D uses the existing external pull-ups on J15, J16 and J17, with immediate assertion and 20 ms release filtering. The cliff sensors were removed from the assembled robot on December 2. Board D skips their ADC readings and calibration and reports `CLIFF=DISABLED`. Keep the bumpers in the loop. A dark or covered ToF sensor can report no target, and the forward ToF sensors do not detect drop-offs. Use a current-limited bench supply with both wheels raised for the initial integrated checks. The handoff does not establish floor or battery performance.
+
+### Cleaning demo
+
+On a level floor away from drop-offs, prime the pump, point Mopbot into a clear area, and keep the power switch accessible. Press and release J17 to start. Press it again to stop both wheels and the pump. UART `S` also stops the run. If a fault latched, resolve its cause. The first J17 press-and-release clears a resolved fault, and a separate press-and-release starts a run.
+
+The demo drives forward at 20% PWM. When a ToF reports an obstacle, the bot stops forward motion and pivots in place at 16% PWM until all three sensors stay clear for 150 ms. It turns away from a blocked side when the other side is clear. If both sides are blocked, it turns away from the nearer valid return when the distances differ by more than 50 mm, and uses its default turn direction when the readings give no clear preference. If a front bumper hits, the bot stops, backs up for 3.5 seconds at 16% PWM, then pivots away from the contact before resuming. Keep the area behind the bot clear for backup. A bumper still pressed at the end of the backup stops the run and latches a fault.
+
+The pump runs at 50% PWM only while fresh encoder measurements show both wheels moving forward. It turns off during backup, pivots, stops, or loss of forward feedback. The demo has no automatic run or clear-path timeout. J17, UART `S`, stale ToF data, and encoder, driver or power faults can still end a run.
+
+`F` shows `DEMO=1` while the run is active, including when it is waiting to turn. `H` reports which sensors are marked blocked in left, center, right order. Check flow and verify that J17 stops both wheels and the pump during the integrated run.
 
 Prepared 2026-11-03. This is a restrained bench-test build. For the November 11 hardware results and the next tests, see [firmware-test-status.md](firmware-test-status.md#resume-here-custom-pcb-bench-tests).
 
@@ -98,7 +108,7 @@ Source references: [Bosch official SensorAPI](https://github.com/boschsensortec/
 
 ## ToF, bumpers and cliffs
 
-H should show all three ToF sensors valid with status 0 and fresh ages. Clear obstacles by at least the 250 mm recovery threshold before clearing faults. I retries ToF setup only while disarmed. ToF sensors are ranged sequentially to reduce interference; the scheduling poll interval is 10 ms. I2C waits are bounded but not completely asynchronous.
+H should show all three ToF sensors valid with status 0 and fresh ages. Clear obstacles by at least the recovery threshold (1000 mm on Board D or 250 mm on the Nucleo hardware profile) before clearing faults. I retries ToF setup only while disarmed. ToF sensors are ranged sequentially to reduce interference; the scheduling poll interval is 10 ms. I2C waits are bounded but not completely asynchronous.
 
 Press each bumper: its state must assert immediately. Release must remain stable for 20 ms. Disconnecting a switch cable is not necessarily distinguishable from an unpressed switch with this circuit.
 
@@ -154,9 +164,9 @@ Verify PA10 PWM with the pump disconnected first. Confirm correct pump voltage, 
 
 ## What is not finished by a successful build
 
-This build supports component bring-up and restrained bounded motion testing. It does not claim autonomous cleaning, mapping, coverage planning, docking/charging, tank-level/flow/dry-run sensing, validated compass/gyro fusion, persisted calibration, or hardware-qualified safety.
+Board D supports the reactive cleaning demo described above and manual bring-up commands. A demo run does not track coverage. Tank level and water flow require operator checks.
 
-Waypoint-navigation and differential-drive modules are present and host-tested. Waypoint navigation is not connected to unrestrained actuator control; no command autonomously starts a room-cleaning mission. Hardware validation, measured track width and controller/sensor tuning are required before widening motion permissions.
+Waypoint-navigation and differential-drive modules are present and host-tested. Waypoint navigation is separate from the reactive cleaning demo. Hardware validation, measured track width, and controller and sensor tuning are required before integrating waypoint navigation into cleaning.
 
 Most firmware sources remain untracked in this working tree; nothing has been committed or pushed by this task. Preserve the intentionally deleted old firmware README.
 

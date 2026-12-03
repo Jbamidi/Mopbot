@@ -149,10 +149,12 @@ int main(void)
   {
     (void)debug_uart_write("POWER ADC INIT FAILED; MOTION BLOCKED\r\n");
   }
+#if BOARD_HAS_CLIFF_SENSORS
   if (!cliff_sensors_init())
   {
     (void)debug_uart_write("CLIFF ADC INIT FAILED; MOTION BLOCKED\r\n");
   }
+#endif
   if (!proximity_sensors_init())
   {
     (void)debug_uart_write("TOF INITIALIZATION FAILED; MOTION BLOCKED\r\n");
@@ -168,7 +170,7 @@ int main(void)
 #if defined(MOPBOT_NUCLEO_HARDWARE)
   (void)debug_uart_write("Mopbot Nucleo HARDWARE; REAL ACTUATORS; ? help; F readiness; DISARMED\r\n");
 #else
-  (void)debug_uart_write("Mopbot Board D; bounded PWM; ? help; F readiness; DISARMED\r\n");
+  (void)debug_uart_write("Mopbot Board D; J17 demo start/stop; CLIFF=DISABLED; ? help; DISARMED\r\n");
 #endif
   uint32_t last_heartbeat_ms = uptime_ms();
   uint32_t last_encoder_ms = last_heartbeat_ms;
@@ -185,7 +187,9 @@ int main(void)
     operator_input_poll(uptime_ms());
     motor_test_poll(uptime_ms());
     power_sensors_poll(uptime_ms());
+#if BOARD_HAS_CLIFF_SENSORS
     cliff_sensors_poll(uptime_ms());
+#endif
     proximity_sensors_poll(uptime_ms());
     inertial_sensors_poll(uptime_ms());
     const uint32_t now_ms = uptime_ms();

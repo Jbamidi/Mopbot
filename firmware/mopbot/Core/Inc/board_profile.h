@@ -7,4 +7,6 @@
 #define MOPBOT_BOARD_D 1
 #endif
 
+#define BOARD_HAS_CLIFF_SENSORS (!MOPBOT_BOARD_D)
+
 #endif

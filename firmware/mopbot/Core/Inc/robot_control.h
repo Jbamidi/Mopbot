@@ -6,6 +6,9 @@
 
 void robot_control_init(void);
 void robot_control_poll(uint32_t now_ms);
+bool robot_control_start_demo(uint32_t now_ms);
+bool robot_control_demo_active(void);
+bool robot_control_demo_reversing(void);
 bool robot_control_arm(uint32_t now_ms);
 bool robot_control_begin_test(motor_side_t side, int32_t signed_percent, uint32_t duration_ms, uint32_t now_ms);
 bool robot_control_request_speed(motor_side_t side, float target_rpm);
