@@ -1,0 +1,138 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\button_diag\logs\buttons_2026-12-01_182240.log
+[monitor] Connected to COM6. Now power on the board or press SW1.
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=12.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=14.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): not pressed yet (press it 3 times)
+  RIGHT bumper (J16): not pressed yet (press it 3 times)
+  START/PAUSE (J17): not pressed yet (press it 3 times)
+t=16.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=18.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=20.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=22.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=24.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=24.233s RIGHT bumper (J16) PRESSED   #1
+t=24.497s RIGHT bumper (J16) released  #1  held 264 ms
+t=24.649s RIGHT bumper (J16) PRESSED   #2
+t=26.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT DOWN 1s presses 2 releases 1 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R0 S1
+t=27.355s RIGHT bumper (J16) released  #2  held 2706 ms
+t=28.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=30.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L0 R1 S1
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): not pressed yet (press it 3 times)
+  RIGHT bumper (J16): working, 2 of 3 presses done
+  START/PAUSE (J17): not pressed yet (press it 3 times)
+t=30.094s LEFT bumper (J15) PRESSED   #1
+t=32.062s | LEFT DOWN 1s presses 1 releases 0 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L0 R1 S1
+t=33.324s LEFT bumper (J15) released  #1  held 3230 ms
+t=34.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=34.878s LEFT bumper (J15) PRESSED   #2
+t=35.504s LEFT bumper (J15) released  #2  held 626 ms
+t=36.062s | LEFT up presses 2 releases 2 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=38.062s | LEFT up presses 2 releases 2 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=38.400s START/PAUSE (J17) PRESSED   #1
+t=39.040s START/PAUSE (J17) released  #1  held 640 ms
+t=39.896s START/PAUSE (J17) PRESSED   #2
+t=40.062s | LEFT up presses 2 releases 2 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START DOWN 0s presses 2 releases 1 glitches 0 | raw L1 R1 S0
+t=42.062s | LEFT up presses 2 releases 2 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START DOWN 2s presses 2 releases 1 glitches 0 | raw L1 R1 S0
+t=42.211s START/PAUSE (J17) released  #2  held 2315 ms
+t=44.062s | LEFT up presses 2 releases 2 glitches 0 | RIGHT up presses 2 releases 2 glitches 0 | START up presses 2 releases 2 glitches 0 | raw L1 R1 S1
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): working, 2 of 3 presses done
+  RIGHT bumper (J16): working, 2 of 3 presses done
+  START/PAUSE (J17): working, 2 of 3 presses done
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 64s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 74s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=10.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=12.062s | LEFT up presses 0 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=14.040s LEFT bumper (J15) PRESSED   #1
+t=14.062s | LEFT DOWN 0s presses 1 releases 0 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L0 R1 S1
+t=14.191s LEFT bumper (J15) released  #1  held 151 ms
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): working, 1 of 3 presses done
+  RIGHT bumper (J16): not pressed yet (press it 3 times)
+  START/PAUSE (J17): not pressed yet (press it 3 times)
+t=16.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=18.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 0 releases 0 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=18.944s RIGHT bumper (J16) PRESSED   #1
+t=19.058s RIGHT bumper (J16) released  #1  held 114 ms
+t=20.022s RIGHT bumper (J16) PRESSED   #2
+t=20.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT DOWN 0s presses 2 releases 1 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R0 S1
+t=20.201s RIGHT bumper (J16) released  #2  held 179 ms
+t=21.040s RIGHT bumper (J16) PRESSED   #3
+t=21.179s RIGHT bumper (J16) released  #3  held 139 ms
+  RIGHT bumper (J16): PASS (3 clean press/release cycles)
+t=22.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 0 releases 0 glitches 0 | raw L1 R1 S1
+t=23.620s START/PAUSE (J17) PRESSED   #1
+t=23.822s START/PAUSE (J17) released  #1  held 202 ms
+t=24.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 1 releases 1 glitches 0 | raw L1 R1 S1
+t=24.764s START/PAUSE (J17) PRESSED   #2
+t=24.984s START/PAUSE (J17) released  #2  held 220 ms
+t=25.648s START/PAUSE (J17) PRESSED   #3
+t=25.874s START/PAUSE (J17) released  #3  held 226 ms
+  START/PAUSE (J17): PASS (3 clean press/release cycles)
+t=26.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=28.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=30.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): working, 1 of 3 presses done
+  RIGHT bumper (J16): PASS (3 clean press/release cycles)
+  START/PAUSE (J17): PASS (3 clean press/release cycles)
+t=32.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=34.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=36.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=38.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=40.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 3 releases 3 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=40.207s RIGHT bumper (J16) PRESSED   #4
+t=40.643s RIGHT bumper (J16) released  #4  held 436 ms
+t=42.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=44.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): working, 1 of 3 presses done
+  RIGHT bumper (J16): PASS (4 clean press/release cycles)
+  START/PAUSE (J17): PASS (3 clean press/release cycles)
+t=46.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=48.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=50.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=52.062s | LEFT up presses 1 releases 1 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=52.142s LEFT bumper (J15) PRESSED   #2
+t=52.342s LEFT bumper (J15) released  #2  held 200 ms
+t=53.234s LEFT bumper (J15) PRESSED   #3
+t=53.462s LEFT bumper (J15) released  #3  held 228 ms
+  LEFT bumper (J15): PASS (3 clean press/release cycles)
+t=54.062s | LEFT up presses 3 releases 3 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=54.296s LEFT bumper (J15) PRESSED   #4
+t=54.589s LEFT bumper (J15) released  #4  held 293 ms
+t=55.286s LEFT bumper (J15) PRESSED   #5
+t=55.533s LEFT bumper (J15) released  #5  held 247 ms
+t=56.062s | LEFT up presses 5 releases 5 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=58.062s | LEFT up presses 5 releases 5 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+t=60.062s | LEFT up presses 5 releases 5 glitches 0 | RIGHT up presses 4 releases 4 glitches 0 | START up presses 3 releases 3 glitches 0 | raw L1 R1 S1
+--- checklist (repeats every 15 s, NOT a restart) ---
+  LEFT bumper (J15): PASS (5 clean press/release cycles)
+  RIGHT bumper (J16): PASS (4 clean press/release cycles)
+  START/PAUSE (J17): PASS (3 clean press/release cycles)

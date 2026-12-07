@@ -1,0 +1,6 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\tof_diag\logs\tof_2026-12-01_160247.log
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=22.0s | LEFT 189mm avg 183 [177-189] sig 15.97 amb 0.13 n 221 err 0 drop 0 | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=22.6s | LEFT 188mm avg 187 [185-189] sig 16.10 amb 0.10 n 227 err 0 drop 0 | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW

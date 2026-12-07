@@ -1,0 +1,92 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\tof_diag\logs\tof_2026-12-01_002138.log
+[monitor] Connected to COM6. Now power on the board or press SW1.
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+Reset flags: POWER NRST_PIN 
+Boot: vtor=00000000 syscfg=00000000 at0=20009000 at4=08000AC5 at3C=080000C1 acr=00040600 optr=FFFFFEAA  vectors OK
+Timer: csr=00010007 cvr=0000156B icsr=0400F000
+Starting timer...
+Timer OK (interrupt)
+Idle bus: SCL=1 SDA=1  (1 1 expected)
+Scan with all XSHUT low: none (expected)
+Starting sensors:
+  LEFT (J8) xshut_low=0 xshut_released=0 int_pin=0
+  LEFT (J8): XSHUT_STUCK_LOW - Nothing answers and XSHUT stays low. Normal if unplugged; else check XSHUT, VIN and GND.
+  CENTER (J9) xshut_low=0 xshut_released=0 int_pin=0
+  CENTER (J9): XSHUT_STUCK_LOW - Nothing answers and XSHUT stays low. Normal if unplugged; else check XSHUT, VIN and GND.
+  RIGHT (J12) xshut_low=0 xshut_released=0 int_pin=0
+  RIGHT (J12): XSHUT_STUCK_LOW - Nothing answers and XSHUT stays low. Normal if unplugged; else check XSHUT, VIN and GND.
+t=0.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=1.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=1.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=2.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=2.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=3.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=3.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=4.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=4.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=5.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=5.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=6.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=6.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=7.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=7.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=8.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=8.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=9.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=9.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=10.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=10.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=11.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=11.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=12.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=12.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=13.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=13.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=14.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=14.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): XSHUT_STUCK_LOW - Nothing answers and XSHUT stays low. Normal if unplugged; else check XSHUT, VIN and GND.
+  CENTER (J9): XSHUT_STUCK_LOW - Nothing answers and XSHUT stays low. Normal if unplugged; else check XSHUT, VIN and GND.
+  RIGHT (J12): XSHUT_STUCK_LOW - Nothing answers and XSHUT stays low. Normal if unplugged; else check XSHUT, VIN and GND.
+t=15.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=15.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=16.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=16.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=17.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=17.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=18.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=18.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=19.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=19.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=20.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=20.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=21.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=21.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=22.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=22.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=23.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=23.7s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+t=24.2s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT XSHUT_STUCK_LOW
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 64s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 74s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 84s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 94s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 104s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 114s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 125s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 135s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] Partial data: ���
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.

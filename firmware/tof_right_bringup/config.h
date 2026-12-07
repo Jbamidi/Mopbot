@@ -1,0 +1,4 @@
+#define TOF_POSITION 3u
+#define TOF_XSHUT_PIN 11u
+#define TOF_INT_PIN 5u
+#define TOF_MAGIC 0x4D4F5057u

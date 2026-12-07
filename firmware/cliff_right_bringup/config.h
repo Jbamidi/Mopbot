@@ -1,0 +1,4 @@
+#define CLIFF_POSITION 2u
+#define CLIFF_ADC_CHANNEL 3u
+#define CLIFF_CTRL_PIN 1u
+#define CLIFF_MAGIC 0x4D4F5046u

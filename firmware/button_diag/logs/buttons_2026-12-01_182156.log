@@ -1,0 +1,6 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\button_diag\logs\buttons_2026-12-01_182156.log
+[monitor] Connected to COM6. Now power on the board or press SW1.
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, button_diag HEX flashed with Verify + Run, then press SW1.

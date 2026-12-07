@@ -1,0 +1,214 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\pump_test\logs\pump_2026-12-01_185040.log
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=26.01s ready | I 495 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=28.01s ready | I 495 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=30.01s ready | I 495 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=32.01s ready | I 495 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=34.01s ready | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1  (press START)
+
+t=35.30s START pressed: run #1
+
+t=35.30s >>> LEVEL 1/3: 30% duty
+t=35.30s PUMP duty 0% | I 494 mA | nFAULT 1 | VIN 12.25V
+t=35.50s PUMP duty 19% | I 495 mA | nFAULT 1 | VIN 12.23V
+t=35.70s PUMP duty 30% | I 495 mA | nFAULT 1 | VIN 12.23V
+t=35.90s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.21V
+t=36.10s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.21V
+t=36.30s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.21V
+t=36.50s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=36.70s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.19V
+t=36.90s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.22V
+t=37.10s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=37.30s PUMP duty 30% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=37.50s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=37.70s PUMP duty 30% | I 498 mA | nFAULT 1 | VIN 12.22V
+t=37.90s PUMP duty 30% | I 498 mA | nFAULT 1 | VIN 12.22V
+t=38.10s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.23V
+t=38.30s PUMP duty 30% | I 498 mA | nFAULT 1 | VIN 12.22V
+t=38.50s PUMP duty 30% | I 498 mA | nFAULT 1 | VIN 12.22V
+    30% done: average I 497 mA, peak 499 mA, min VIN 12.19V
+
+t=38.61s >>> LEVEL 2/3: 60% duty
+t=38.70s PUMP duty 39% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=38.90s PUMP duty 59% | I 498 mA | nFAULT 1 | VIN 12.19V
+t=39.10s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=39.30s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=39.50s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=39.70s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.22V
+t=39.90s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=40.10s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.22V
+t=40.30s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.19V
+t=40.50s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=40.70s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=40.90s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=41.10s PUMP duty 60% | I 500 mA | nFAULT 1 | VIN 12.21V
+t=41.30s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=41.50s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=41.70s PUMP duty 60% | I 500 mA | nFAULT 1 | VIN 12.21V
+t=41.90s PUMP duty 60% | I 500 mA | nFAULT 1 | VIN 12.21V
+    60% done: average I 498 mA, peak 500 mA, min VIN 12.18V
+
+t=41.91s >>> LEVEL 3/3: 100% duty
+t=42.10s PUMP duty 85% | I 500 mA | nFAULT 1 | VIN 12.18V
+t=42.30s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.19V
+t=42.50s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=42.70s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.16V
+t=42.90s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.16V
+t=43.10s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=43.30s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.18V
+t=43.50s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.18V
+t=43.70s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=43.90s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.17V
+t=44.10s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.16V
+t=44.30s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.17V
+t=44.50s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.19V
+t=44.70s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.16V
+t=44.90s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.18V
+t=45.10s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.17V
+    100% done: average I 500 mA, peak 503 mA, min VIN 12.14V
+
+t=45.21s PUMP TEST COMPLETE. Pump asleep.
+    Press START again to rerun (after 2 s).
+t=47.21s stopped | I 496 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=49.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=51.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=53.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=55.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=57.21s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=59.21s stopped | I 493 mA | nFAULT 1 | VIN 12.23V | buttons L1 R1 S1
+t=61.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=63.21s stopped | I 494 mA | nFAULT 1 | VIN 12.23V | buttons L1 R1 S1
+t=65.21s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=67.21s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=69.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=71.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=73.21s stopped | I 493 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=75.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=77.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=79.21s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=81.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=83.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=85.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=87.21s stopped | I 493 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=89.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=91.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=93.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=95.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=97.21s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=99.21s stopped | I 494 mA | nFAULT 1 | VIN 12.26V | buttons L1 R1 S1
+t=101.21s stopped | I 493 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=103.21s stopped | I 493 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+
+t=103.70s START pressed: run #2
+
+t=103.70s >>> LEVEL 1/3: 30% duty
+t=103.70s PUMP duty 0% | I 494 mA | nFAULT 1 | VIN 12.25V
+t=103.90s PUMP duty 19% | I 494 mA | nFAULT 1 | VIN 12.24V
+t=104.10s PUMP duty 30% | I 495 mA | nFAULT 1 | VIN 12.24V
+t=104.30s PUMP duty 30% | I 495 mA | nFAULT 1 | VIN 12.23V
+t=104.50s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.22V
+t=104.70s PUMP duty 30% | I 495 mA | nFAULT 1 | VIN 12.23V
+t=104.90s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.23V
+t=105.10s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.22V
+t=105.30s PUMP duty 30% | I 496 mA | nFAULT 1 | VIN 12.22V
+t=105.50s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.23V
+t=105.70s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=105.90s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.22V
+t=106.10s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=106.30s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.22V
+t=106.50s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=106.70s PUMP duty 30% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=106.90s PUMP duty 30% | I 498 mA | nFAULT 1 | VIN 12.21V
+    30% done: average I 496 mA, peak 498 mA, min VIN 12.16V
+
+t=107.00s >>> LEVEL 2/3: 60% duty
+t=107.10s PUMP duty 39% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=107.30s PUMP duty 59% | I 497 mA | nFAULT 1 | VIN 12.19V
+t=107.50s PUMP duty 60% | I 497 mA | nFAULT 1 | VIN 12.19V
+t=107.70s PUMP duty 60% | I 497 mA | nFAULT 1 | VIN 12.21V
+t=107.90s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.19V
+t=108.10s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=108.30s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=108.50s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.19V
+t=108.70s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=108.90s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=109.10s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=109.30s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=109.50s PUMP duty 60% | I 499 mA | nFAULT 1 | VIN 12.21V
+t=109.70s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=109.90s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=110.10s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+t=110.30s PUMP duty 60% | I 498 mA | nFAULT 1 | VIN 12.21V
+    60% done: average I 498 mA, peak 500 mA, min VIN 12.17V
+
+t=110.30s >>> LEVEL 3/3: 100% duty
+t=110.50s PUMP duty 85% | I 499 mA | nFAULT 1 | VIN 12.16V
+t=110.70s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.18V
+t=110.90s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=111.10s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.16V
+t=111.30s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=111.50s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.16V
+t=111.70s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.16V
+t=111.90s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.18V
+t=112.10s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.15V
+t=112.30s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.16V
+t=112.50s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=112.70s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.16V
+t=112.90s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.18V
+t=113.10s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.16V
+t=113.30s PUMP duty 100% | I 500 mA | nFAULT 1 | VIN 12.17V
+t=113.50s PUMP duty 100% | I 501 mA | nFAULT 1 | VIN 12.19V
+    100% done: average I 500 mA, peak 502 mA, min VIN 12.13V
+
+t=113.60s PUMP TEST COMPLETE. Pump asleep.
+    Press START again to rerun (after 2 s).
+t=115.60s stopped | I 495 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=117.60s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=119.60s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=121.60s stopped | I 494 mA | nFAULT 1 | VIN 12.23V | buttons L1 R1 S1
+t=123.60s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=125.60s stopped | I 494 mA | nFAULT 1 | VIN 12.25V | buttons L1 R1 S1
+t=127.60s stopped | I 494 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+t=129.60s stopped | I 493 mA | nFAULT 1 | VIN 12.23V | buttons L1 R1 S1
+t=131.60s stopped | I 493 mA | nFAULT 1 | VIN 12.24V | buttons L1 R1 S1
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 63s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 74s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 84s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 94s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 104s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 114s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 124s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 135s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 145s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 155s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 165s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 175s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 185s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 195s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 206s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 216s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 226s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 236s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 246s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 256s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 267s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 277s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 287s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 297s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 307s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 317s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 327s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 338s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 348s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 358s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 368s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...

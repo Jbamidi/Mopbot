@@ -1,0 +1,339 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\motor_sequence\logs\motors_2026-12-01_183452.log
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=62.01s ready | L enc +0 R enc +0 | I L 1 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=64.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=66.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=68.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=70.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=72.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=74.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=76.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=78.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=80.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=82.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=84.01s ready | L enc +0 R enc +0 | I L 1 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=86.01s ready | L enc +0 R enc +0 | I L 0 R 0mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=88.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=90.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=92.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=94.01s ready | L enc +0 R enc +0 | I L 0 R 0mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=96.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=98.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=100.01s ready | L enc +0 R enc +0 | I L 2 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=102.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=104.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.23V | buttons L1 R1 S1  (press START)
+t=106.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=108.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=110.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=112.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=114.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=116.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=118.01s ready | L enc +0 R enc +0 | I L 0 R 0mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=120.01s ready | L enc +0 R enc +0 | I L 1 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=122.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=124.01s ready | L enc +0 R enc +0 | I L 0 R 0mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=126.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=128.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=130.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=132.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=134.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=136.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=138.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=140.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=142.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=144.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=146.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=148.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=150.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=152.01s ready | L enc +0 R enc +0 | I L 1 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=154.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=156.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=158.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=160.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.24V | buttons L1 R1 S1  (press START)
+t=162.01s ready | L enc +0 R enc +0 | I L 0 R 0mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+t=164.01s ready | L enc +0 R enc +0 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=166.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=168.01s ready | L enc +0 R enc +0 | I L 1 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=170.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1  (press START)
+t=172.01s ready | L enc +0 R enc +0 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1  (press START)
+
+t=173.15s START pressed: run #1
+
+t=173.15s >>> STEP 1/4 FORWARD: LEFT forward (PH=1), RIGHT forward (PH=1)
+t=173.15s FORWARD set duty 0% | L enc +0 (+0/s) I 1mA nF1 | R enc +0 (+0/s) I 2mA nF1 | VIN 12.25V
+t=173.25s FORWARD ramp duty 5% | L enc +4 (+40/s) I 216mA nF1 | R enc +0 (+0/s) I 150mA nF1 | VIN 12.24V
+t=173.35s FORWARD ramp duty 14% | L enc +46 (+420/s) I 246mA nF1 | R enc +22 (+220/s) I 256mA nF1 | VIN 12.22V
+t=173.45s FORWARD ramp duty 22% | L enc +142 (+960/s) I 258mA nF1 | R enc +109 (+870/s) I 286mA nF1 | VIN 12.21V
+t=173.55s FORWARD hold duty 25% | L enc +291 (+1490/s) I 292mA nF1 | R enc +268 (+1590/s) I 236mA nF1 | VIN 12.22V
+t=173.65s FORWARD hold duty 25% | L enc +491 (+2000/s) I 204mA nF1 | R enc +479 (+2110/s) I 194mA nF1 | VIN 12.23V
+t=173.75s FORWARD hold duty 25% | L enc +720 (+2290/s) I 146mA nF1 | R enc +709 (+2300/s) I 183mA nF1 | VIN 12.22V
+t=173.85s FORWARD hold duty 25% | L enc +965 (+2450/s) I 195mA nF1 | R enc +944 (+2350/s) I 208mA nF1 | VIN 12.22V
+t=173.95s FORWARD hold duty 25% | L enc +1219 (+2540/s) I 228mA nF1 | R enc +1180 (+2360/s) I 158mA nF1 | VIN 12.21V
+t=174.05s FORWARD hold duty 25% | L enc +1479 (+2600/s) I 194mA nF1 | R enc +1417 (+2370/s) I 206mA nF1 | VIN 12.19V
+t=174.15s FORWARD hold duty 25% | L enc +1739 (+2600/s) I 206mA nF1 | R enc +1656 (+2390/s) I 196mA nF1 | VIN 12.21V
+t=174.25s FORWARD hold duty 25% | L enc +2001 (+2620/s) I 114mA nF1 | R enc +1896 (+2400/s) I 164mA nF1 | VIN 12.22V
+t=174.35s FORWARD hold duty 25% | L enc +2263 (+2620/s) I 166mA nF1 | R enc +2138 (+2420/s) I 178mA nF1 | VIN 12.23V
+t=174.45s FORWARD hold duty 25% | L enc +2522 (+2590/s) I 181mA nF1 | R enc +2380 (+2420/s) I 173mA nF1 | VIN 12.22V
+t=174.55s FORWARD hold duty 25% | L enc +2785 (+2630/s) I 140mA nF1 | R enc +2624 (+2440/s) I 180mA nF1 | VIN 12.24V
+t=174.65s FORWARD hold duty 25% | L enc +3049 (+2640/s) I 169mA nF1 | R enc +2867 (+2430/s) I 201mA nF1 | VIN 12.22V
+t=174.75s FORWARD hold duty 25% | L enc +3313 (+2640/s) I 184mA nF1 | R enc +3111 (+2440/s) I 148mA nF1 | VIN 12.22V
+t=174.85s FORWARD hold duty 25% | L enc +3577 (+2640/s) I 148mA nF1 | R enc +3355 (+2440/s) I 172mA nF1 | VIN 12.23V
+t=174.95s FORWARD hold duty 25% | L enc +3841 (+2640/s) I 174mA nF1 | R enc +3600 (+2450/s) I 137mA nF1 | VIN 12.22V
+t=175.05s FORWARD ramp-down duty 16% | L enc +4096 (+2550/s) I 74mA nF1 | R enc +3840 (+2400/s) I 88mA nF1 | VIN 12.24V
+t=175.15s FORWARD ramp-down duty 3% | L enc +4258 (+1620/s) I 139mA nF1 | R enc +4006 (+1660/s) I 182mA nF1 | VIN 12.26V
+t=175.25s FORWARD brake duty 0% | L enc +4293 (+350/s) I 32mA nF1 | R enc +4063 (+570/s) I 11mA nF1 | VIN 12.26V
+t=175.35s FORWARD brake duty 0% | L enc +4293 (+0/s) I 3mA nF1 | R enc +4063 (+0/s) I 6mA nF1 | VIN 12.25V
+t=175.45s FORWARD brake duty 0% | L enc +4293 (+0/s) I 3mA nF1 | R enc +4061 (-20/s) I 5mA nF1 | VIN 12.26V
+t=175.55s FORWARD brake duty 0% | L enc +4293 (+0/s) I 3mA nF1 | R enc +4061 (+0/s) I 4mA nF1 | VIN 12.25V
+t=175.65s FORWARD brake duty 0% | L enc +4293 (+0/s) I 2mA nF1 | R enc +4061 (+0/s) I 4mA nF1 | VIN 12.26V
+t=175.75s FORWARD brake duty 0% | L enc +4293 (+0/s) I 4mA nF1 | R enc +4061 (+0/s) I 5mA nF1 | VIN 12.25V
+t=175.85s FORWARD brake duty 0% | L enc +4293 (+0/s) I 4mA nF1 | R enc +4061 (+0/s) I 4mA nF1 | VIN 12.25V
+    FORWARD done: LEFT +4293 counts, RIGHT +4061 counts | peak I L 316 R 348 mA | min VIN 12.19V
+
+t=175.88s >>> STEP 2/4 BACKWARD: LEFT backward (PH=0), RIGHT backward (PH=0)
+t=175.95s BACKWARD ramp duty 3% | L enc +0 (+0/s) I 180mA nF1 | R enc -4 (-40/s) I 103mA nF1 | VIN 12.25V
+t=176.05s BACKWARD ramp duty 12% | L enc -21 (-210/s) I 243mA nF1 | R enc -22 (-180/s) I 250mA nF1 | VIN 12.25V
+t=176.15s BACKWARD ramp duty 20% | L enc -98 (-770/s) I 236mA nF1 | R enc -87 (-650/s) I 298mA nF1 | VIN 12.22V
+t=176.25s BACKWARD hold duty 25% | L enc -234 (-1360/s) I 246mA nF1 | R enc -227 (-1400/s) I 288mA nF1 | VIN 12.21V
+t=176.35s BACKWARD hold duty 25% | L enc -420 (-1860/s) I 164mA nF1 | R enc -431 (-2040/s) I 182mA nF1 | VIN 12.19V
+t=176.45s BACKWARD hold duty 25% | L enc -634 (-2140/s) I 182mA nF1 | R enc -655 (-2240/s) I 195mA nF1 | VIN 12.23V
+t=176.55s BACKWARD hold duty 25% | L enc -874 (-2400/s) I 214mA nF1 | R enc -885 (-2300/s) I 160mA nF1 | VIN 12.22V
+t=176.65s BACKWARD hold duty 25% | L enc -1128 (-2540/s) I 193mA nF1 | R enc -1116 (-2310/s) I 178mA nF1 | VIN 12.22V
+t=176.75s BACKWARD hold duty 25% | L enc -1388 (-2600/s) I 158mA nF1 | R enc -1347 (-2310/s) I 190mA nF1 | VIN 12.22V
+t=176.85s BACKWARD hold duty 25% | L enc -1652 (-2640/s) I 145mA nF1 | R enc -1580 (-2330/s) I 162mA nF1 | VIN 12.22V
+t=176.95s BACKWARD hold duty 25% | L enc -1917 (-2650/s) I 153mA nF1 | R enc -1814 (-2340/s) I 182mA nF1 | VIN 12.21V
+t=177.05s BACKWARD hold duty 25% | L enc -2182 (-2650/s) I 169mA nF1 | R enc -2049 (-2350/s) I 159mA nF1 | VIN 12.23V
+t=177.15s BACKWARD hold duty 25% | L enc -2447 (-2650/s) I 196mA nF1 | R enc -2284 (-2350/s) I 170mA nF1 | VIN 12.23V
+t=177.25s BACKWARD hold duty 25% | L enc -2712 (-2650/s) I 186mA nF1 | R enc -2521 (-2370/s) I 215mA nF1 | VIN 12.22V
+t=177.35s BACKWARD hold duty 25% | L enc -2977 (-2650/s) I 138mA nF1 | R enc -2758 (-2370/s) I 205mA nF1 | VIN 12.22V
+t=177.45s BACKWARD hold duty 25% | L enc -3243 (-2660/s) I 184mA nF1 | R enc -2995 (-2370/s) I 168mA nF1 | VIN 12.23V
+t=177.55s BACKWARD hold duty 25% | L enc -3508 (-2650/s) I 135mA nF1 | R enc -3234 (-2390/s) I 133mA nF1 | VIN 12.23V
+t=177.65s BACKWARD hold duty 25% | L enc -3774 (-2660/s) I 145mA nF1 | R enc -3471 (-2370/s) I 174mA nF1 | VIN 12.23V
+t=177.75s BACKWARD ramp-down duty 20% | L enc -4038 (-2640/s) I 56mA nF1 | R enc -3709 (-2380/s) I 120mA nF1 | VIN 12.25V
+t=177.85s BACKWARD ramp-down duty 7% | L enc -4243 (-2050/s) I 184mA nF1 | R enc -3909 (-2000/s) I 99mA nF1 | VIN 12.26V
+t=177.95s BACKWARD brake duty 0% | L enc -4313 (-700/s) I 57mA nF1 | R enc -4010 (-1010/s) I 77mA nF1 | VIN 12.26V
+t=178.05s BACKWARD brake duty 0% | L enc -4315 (-20/s) I 4mA nF1 | R enc -4029 (-190/s) I 18mA nF1 | VIN 12.26V
+t=178.15s BACKWARD brake duty 0% | L enc -4315 (+0/s) I 4mA nF1 | R enc -4030 (-10/s) I 5mA nF1 | VIN 12.26V
+t=178.25s BACKWARD brake duty 0% | L enc -4315 (+0/s) I 4mA nF1 | R enc -4030 (+0/s) I 4mA nF1 | VIN 12.26V
+t=178.35s BACKWARD brake duty 0% | L enc -4315 (+0/s) I 4mA nF1 | R enc -4030 (+0/s) I 5mA nF1 | VIN 12.26V
+t=178.45s BACKWARD brake duty 0% | L enc -4315 (+0/s) I 4mA nF1 | R enc -4030 (+0/s) I 4mA nF1 | VIN 12.25V
+t=178.55s BACKWARD brake duty 0% | L enc -4315 (+0/s) I 4mA nF1 | R enc -4030 (+0/s) I 6mA nF1 | VIN 12.26V
+    BACKWARD done: LEFT -4315 counts, RIGHT -4030 counts | peak I L 322 R 346 mA | min VIN 12.19V
+
+t=178.61s >>> STEP 3/4 RIGHT: LEFT forward (PH=1), RIGHT backward (PH=0)
+t=178.65s RIGHT ramp duty 0% | L enc +0 (+0/s) I 3mA nF1 | R enc +0 (+0/s) I 6mA nF1 | VIN 12.25V
+t=178.75s RIGHT ramp duty 9% | L enc +2 (+20/s) I 186mA nF1 | R enc -6 (-60/s) I 264mA nF1 | VIN 12.24V
+t=178.85s RIGHT ramp duty 17% | L enc +68 (+660/s) I 233mA nF1 | R enc -43 (-370/s) I 278mA nF1 | VIN 12.23V
+t=178.95s RIGHT hold duty 25% | L enc +204 (+1360/s) I 264mA nF1 | R enc -165 (-1220/s) I 285mA nF1 | VIN 12.21V
+t=179.05s RIGHT hold duty 25% | L enc +392 (+1880/s) I 223mA nF1 | R enc -361 (-1960/s) I 190mA nF1 | VIN 12.22V
+t=179.15s RIGHT hold duty 25% | L enc +614 (+2220/s) I 188mA nF1 | R enc -582 (-2210/s) I 175mA nF1 | VIN 12.21V
+t=179.25s RIGHT hold duty 25% | L enc +863 (+2490/s) I 195mA nF1 | R enc -818 (-2360/s) I 169mA nF1 | VIN 12.21V
+t=179.35s RIGHT hold duty 25% | L enc +1124 (+2610/s) I 185mA nF1 | R enc -1032 (-2140/s) I 130mA nF1 | VIN 12.22V
+t=179.45s RIGHT hold duty 25% | L enc +1387 (+2630/s) I 152mA nF1 | R enc -1263 (-2310/s) I 148mA nF1 | VIN 12.22V
+t=179.55s RIGHT hold duty 25% | L enc +1652 (+2650/s) I 134mA nF1 | R enc -1481 (-2180/s) I 189mA nF1 | VIN 12.19V
+t=179.65s RIGHT hold duty 25% | L enc +1917 (+2650/s) I 224mA nF1 | R enc -1697 (-2160/s) I 173mA nF1 | VIN 12.22V
+t=179.75s RIGHT hold duty 25% | L enc +2182 (+2650/s) I 157mA nF1 | R enc -1930 (-2330/s) I 204mA nF1 | VIN 12.22V
+t=179.85s RIGHT hold duty 25% | L enc +2447 (+2650/s) I 194mA nF1 | R enc -2157 (-2270/s) I 146mA nF1 | VIN 12.22V
+t=179.95s RIGHT hold duty 25% | L enc +2713 (+2660/s) I 125mA nF1 | R enc -2386 (-2290/s) I 164mA nF1 | VIN 12.22V
+t=180.05s RIGHT hold duty 25% | L enc +2979 (+2660/s) I 172mA nF1 | R enc -2611 (-2250/s) I 198mA nF1 | VIN 12.22V
+t=180.15s RIGHT hold duty 25% | L enc +3233 (+2540/s) I 126mA nF1 | R enc -2842 (-2310/s) I 165mA nF1 | VIN 12.22V
+t=180.25s RIGHT hold duty 25% | L enc +3500 (+2670/s) I 162mA nF1 | R enc -3068 (-2260/s) I 158mA nF1 | VIN 12.23V
+t=180.35s RIGHT hold duty 25% | L enc +3758 (+2580/s) I 138mA nF1 | R enc -3295 (-2270/s) I 158mA nF1 | VIN 12.22V
+t=180.45s RIGHT ramp-down duty 23% | L enc +4019 (+2610/s) I 184mA nF1 | R enc -3530 (-2350/s) I 198mA nF1 | VIN 12.21V
+t=180.55s RIGHT ramp-down duty 11% | L enc +4251 (+2320/s) I 76mA nF1 | R enc -3758 (-2280/s) I 90mA nF1 | VIN 12.25V
+t=180.65s RIGHT brake duty 0% | L enc +4361 (+1100/s) I 130mA nF1 | R enc -3881 (-1230/s) I 184mA nF1 | VIN 12.26V
+t=180.75s RIGHT brake duty 0% | L enc +4367 (+60/s) I 4mA nF1 | R enc -3910 (-290/s) I 10mA nF1 | VIN 12.25V
+t=180.85s RIGHT brake duty 0% | L enc +4367 (+0/s) I 4mA nF1 | R enc -3910 (+0/s) I 5mA nF1 | VIN 12.26V
+t=180.95s RIGHT brake duty 0% | L enc +4367 (+0/s) I 3mA nF1 | R enc -3910 (+0/s) I 5mA nF1 | VIN 12.26V
+t=181.05s RIGHT brake duty 0% | L enc +4367 (+0/s) I 3mA nF1 | R enc -3910 (+0/s) I 5mA nF1 | VIN 12.26V
+t=181.15s RIGHT brake duty 0% | L enc +4367 (+0/s) I 3mA nF1 | R enc -3910 (+0/s) I 4mA nF1 | VIN 12.26V
+t=181.25s RIGHT brake duty 0% | L enc +4367 (+0/s) I 3mA nF1 | R enc -3910 (+0/s) I 4mA nF1 | VIN 12.26V
+    RIGHT done: LEFT +4367 counts, RIGHT -3910 counts | peak I L 318 R 324 mA | min VIN 12.17V
+
+t=181.34s >>> STEP 4/4 LEFT: LEFT backward (PH=0), RIGHT forward (PH=1)
+t=181.35s LEFT set duty 0% | L enc +0 (+0/s) I 3mA nF1 | R enc +0 (+0/s) I 4mA nF1 | VIN 12.25V
+t=181.45s LEFT ramp duty 7% | L enc +3 (+30/s) I 263mA nF1 | R enc +50 (+500/s) I 160mA nF1 | VIN 12.22V
+t=181.55s LEFT ramp duty 15% | L enc -37 (-400/s) I 250mA nF1 | R enc +84 (+340/s) I 262mA nF1 | VIN 12.21V
+t=181.65s LEFT ramp duty 24% | L enc -147 (-1100/s) I 242mA nF1 | R enc +159 (+750/s) I 281mA nF1 | VIN 12.21V
+t=181.75s LEFT hold duty 25% | L enc -310 (-1630/s) I 264mA nF1 | R enc +301 (+1420/s) I 246mA nF1 | VIN 12.22V
+t=181.85s LEFT hold duty 25% | L enc -519 (-2090/s) I 219mA nF1 | R enc +492 (+1910/s) I 177mA nF1 | VIN 12.21V
+t=181.95s LEFT hold duty 25% | L enc -755 (-2360/s) I 198mA nF1 | R enc +701 (+2090/s) I 160mA nF1 | VIN 12.21V
+t=182.05s LEFT hold duty 25% | L enc -1003 (-2480/s) I 172mA nF1 | R enc +899 (+1980/s) I 146mA nF1 | VIN 12.25V
+t=182.15s LEFT hold duty 25% | L enc -1263 (-2600/s) I 190mA nF1 | R enc +1109 (+2100/s) I 176mA nF1 | VIN 12.21V
+t=182.25s LEFT hold duty 25% | L enc -1528 (-2650/s) I 176mA nF1 | R enc +1320 (+2110/s) I 194mA nF1 | VIN 12.22V
+t=182.35s LEFT hold duty 25% | L enc -1794 (-2660/s) I 160mA nF1 | R enc +1504 (+1840/s) I 178mA nF1 | VIN 12.22V
+t=182.45s LEFT hold duty 25% | L enc -2061 (-2670/s) I 176mA nF1 | R enc +1697 (+1930/s) I 173mA nF1 | VIN 12.22V
+t=182.55s LEFT hold duty 25% | L enc -2328 (-2670/s) I 173mA nF1 | R enc +1902 (+2050/s) I 158mA nF1 | VIN 12.23V
+t=182.65s LEFT hold duty 25% | L enc -2595 (-2670/s) I 170mA nF1 | R enc +2116 (+2140/s) I 173mA nF1 | VIN 12.21V
+t=182.75s LEFT hold duty 25% | L enc -2863 (-2680/s) I 177mA nF1 | R enc +2308 (+1920/s) I 180mA nF1 | VIN 12.22V
+t=182.85s LEFT hold duty 25% | L enc -3131 (-2680/s) I 194mA nF1 | R enc +2494 (+1860/s) I 222mA nF1 | VIN 12.22V
+t=182.95s LEFT hold duty 25% | L enc -3399 (-2680/s) I 135mA nF1 | R enc +2697 (+2030/s) I 162mA nF1 | VIN 12.22V
+t=183.05s LEFT hold duty 25% | L enc -3666 (-2670/s) I 151mA nF1 | R enc +2893 (+1960/s) I 136mA nF1 | VIN 12.22V
+t=183.15s LEFT hold duty 25% | L enc -3931 (-2650/s) I 122mA nF1 | R enc +3125 (+2320/s) I 182mA nF1 | VIN 12.22V
+t=183.25s LEFT ramp-down duty 13% | L enc -4173 (-2420/s) I 59mA nF1 | R enc +3306 (+1810/s) I 115mA nF1 | VIN 12.24V
+t=183.35s LEFT ramp-down duty 1% | L enc -4310 (-1370/s) I 186mA nF1 | R enc +3434 (+1280/s) I 223mA nF1 | VIN 12.23V
+t=183.45s LEFT brake duty 0% | L enc -4326 (-160/s) I 4mA nF1 | R enc +3462 (+280/s) I 11mA nF1 | VIN 12.26V
+t=183.55s LEFT brake duty 0% | L enc -4326 (+0/s) I 3mA nF1 | R enc +3460 (-20/s) I 5mA nF1 | VIN 12.26V
+t=183.65s LEFT brake duty 0% | L enc -4326 (+0/s) I 3mA nF1 | R enc +3460 (+0/s) I 4mA nF1 | VIN 12.25V
+t=183.75s LEFT brake duty 0% | L enc -4326 (+0/s) I 4mA nF1 | R enc +3460 (+0/s) I 5mA nF1 | VIN 12.26V
+t=183.85s LEFT brake duty 0% | L enc -4326 (+0/s) I 2mA nF1 | R enc +3460 (+0/s) I 6mA nF1 | VIN 12.26V
+t=183.95s LEFT brake duty 0% | L enc -4326 (+0/s) I 3mA nF1 | R enc +3460 (+0/s) I 5mA nF1 | VIN 12.25V
+t=184.05s LEFT brake duty 0% | L enc -4326 (+0/s) I 3mA nF1 | R enc +3460 (+0/s) I 4mA nF1 | VIN 12.26V
+    LEFT done: LEFT -4326 counts, RIGHT +3460 counts | peak I L 298 R 325 mA | min VIN 12.19V
+
+t=184.06s SEQUENCE COMPLETE. Motors asleep.
+    at step 4 LEFT, LEFT -4326 counts, RIGHT +3460 counts
+    Press START again to rerun (after 2 s).
+t=186.06s stopped | L enc +19 R enc -419 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+
+t=187.03s START pressed: run #2
+
+t=187.03s >>> STEP 1/4 FORWARD: LEFT forward (PH=1), RIGHT forward (PH=1)
+t=187.03s FORWARD set duty 0% | L enc +0 (+0/s) I 0mA nF1 | R enc +0 (+0/s) I 2mA nF1 | VIN 12.25V
+t=187.13s FORWARD ramp duty 5% | L enc +5 (+50/s) I 208mA nF1 | R enc +2 (+20/s) I 210mA nF1 | VIN 12.24V
+t=187.23s FORWARD ramp duty 14% | L enc +55 (+500/s) I 244mA nF1 | R enc +3 (+10/s) I 312mA nF1 | VIN 12.23V
+t=187.33s FORWARD ramp duty 22% | L enc +162 (+1070/s) I 244mA nF1 | R enc +26 (+230/s) I 306mA nF1 | VIN 12.21V
+t=187.43s FORWARD hold duty 25% | L enc +328 (+1660/s) I 313mA nF1 | R enc +157 (+1310/s) I 294mA nF1 | VIN 12.21V
+t=187.53s FORWARD hold duty 25% | L enc +541 (+2130/s) I 256mA nF1 | R enc +368 (+2110/s) I 246mA nF1 | VIN 12.21V
+t=187.63s FORWARD hold duty 25% | L enc +782 (+2410/s) I 190mA nF1 | R enc +611 (+2430/s) I 164mA nF1 | VIN 12.25V
+t=187.73s FORWARD hold duty 25% | L enc +1035 (+2530/s) I 192mA nF1 | R enc +862 (+2510/s) I 169mA nF1 | VIN 12.22V
+t=187.83s FORWARD hold duty 25% | L enc +1300 (+2650/s) I 145mA nF1 | R enc +1117 (+2550/s) I 182mA nF1 | VIN 12.22V
+t=187.93s FORWARD hold duty 25% | L enc +1565 (+2650/s) I 160mA nF1 | R enc +1370 (+2530/s) I 184mA nF1 | VIN 12.21V
+t=188.03s FORWARD hold duty 25% | L enc +1830 (+2650/s) I 158mA nF1 | R enc +1623 (+2530/s) I 160mA nF1 | VIN 12.21V
+t=188.13s FORWARD hold duty 25% | L enc +2096 (+2660/s) I 213mA nF1 | R enc +1876 (+2530/s) I 180mA nF1 | VIN 12.22V
+t=188.23s FORWARD hold duty 25% | L enc +2361 (+2650/s) I 170mA nF1 | R enc +2129 (+2530/s) I 214mA nF1 | VIN 12.22V
+t=188.33s FORWARD hold duty 25% | L enc +2623 (+2620/s) I 142mA nF1 | R enc +2383 (+2540/s) I 163mA nF1 | VIN 12.21V
+t=188.43s FORWARD hold duty 25% | L enc +2888 (+2650/s) I 182mA nF1 | R enc +2637 (+2540/s) I 157mA nF1 | VIN 12.22V
+t=188.53s FORWARD hold duty 25% | L enc +3155 (+2670/s) I 126mA nF1 | R enc +2891 (+2540/s) I 138mA nF1 | VIN 12.22V
+t=188.63s FORWARD hold duty 25% | L enc +3421 (+2660/s) I 170mA nF1 | R enc +3146 (+2550/s) I 154mA nF1 | VIN 12.22V
+t=188.73s FORWARD hold duty 25% | L enc +3687 (+2660/s) I 126mA nF1 | R enc +3401 (+2550/s) I 170mA nF1 | VIN 12.23V
+t=188.83s FORWARD hold duty 25% | L enc +3948 (+2610/s) I 176mA nF1 | R enc +3656 (+2550/s) I 182mA nF1 | VIN 12.23V
+t=188.93s FORWARD ramp-down duty 16% | L enc +4205 (+2570/s) I 98mA nF1 | R enc +3905 (+2490/s) I 100mA nF1 | VIN 12.26V
+t=189.03s FORWARD ramp-down duty 3% | L enc +4368 (+1630/s) I 185mA nF1 | R enc +4075 (+1700/s) I 130mA nF1 | VIN 12.24V
+t=189.13s FORWARD brake duty 0% | L enc +4402 (+340/s) I 32mA nF1 | R enc +4127 (+520/s) I 9mA nF1 | VIN 12.23V
+t=189.23s FORWARD brake duty 0% | L enc +4402 (+0/s) I 4mA nF1 | R enc +4126 (-10/s) I 4mA nF1 | VIN 12.25V
+t=189.33s FORWARD brake duty 0% | L enc +4402 (+0/s) I 3mA nF1 | R enc +4126 (+0/s) I 5mA nF1 | VIN 12.26V
+t=189.43s FORWARD brake duty 0% | L enc +4402 (+0/s) I 3mA nF1 | R enc +4126 (+0/s) I 4mA nF1 | VIN 12.26V
+t=189.53s FORWARD brake duty 0% | L enc +4402 (+0/s) I 4mA nF1 | R enc +4126 (+0/s) I 6mA nF1 | VIN 12.24V
+t=189.63s FORWARD brake duty 0% | L enc +4402 (+0/s) I 3mA nF1 | R enc +4126 (+0/s) I 5mA nF1 | VIN 12.26V
+t=189.73s FORWARD brake duty 0% | L enc +4402 (+0/s) I 3mA nF1 | R enc +4126 (+0/s) I 6mA nF1 | VIN 12.25V
+    FORWARD done: LEFT +4402 counts, RIGHT +4126 counts | peak I L 313 R 412 mA | min VIN 12.19V
+
+t=189.76s >>> STEP 2/4 BACKWARD: LEFT backward (PH=0), RIGHT backward (PH=0)
+t=189.83s BACKWARD ramp duty 3% | L enc -1 (-10/s) I 185mA nF1 | R enc +4 (+40/s) I 105mA nF1 | VIN 12.23V
+t=189.93s BACKWARD ramp duty 12% | L enc -22 (-210/s) I 232mA nF1 | R enc -14 (-180/s) I 293mA nF1 | VIN 12.22V
+t=190.03s BACKWARD ramp duty 20% | L enc -103 (-810/s) I 272mA nF1 | R enc -87 (-730/s) I 278mA nF1 | VIN 12.22V
+t=190.13s BACKWARD hold duty 25% | L enc -243 (-1400/s) I 208mA nF1 | R enc -237 (-1500/s) I 260mA nF1 | VIN 12.21V
+t=190.23s BACKWARD hold duty 25% | L enc -436 (-1930/s) I 169mA nF1 | R enc -450 (-2130/s) I 186mA nF1 | VIN 12.22V
+t=190.33s BACKWARD hold duty 25% | L enc -659 (-2230/s) I 167mA nF1 | R enc -680 (-2300/s) I 168mA nF1 | VIN 12.23V
+t=190.43s BACKWARD hold duty 25% | L enc -902 (-2430/s) I 220mA nF1 | R enc -915 (-2350/s) I 167mA nF1 | VIN 12.22V
+t=190.53s BACKWARD hold duty 25% | L enc -1155 (-2530/s) I 181mA nF1 | R enc -1150 (-2350/s) I 145mA nF1 | VIN 12.21V
+t=190.63s BACKWARD hold duty 25% | L enc -1415 (-2600/s) I 203mA nF1 | R enc -1386 (-2360/s) I 170mA nF1 | VIN 12.22V
+t=190.73s BACKWARD hold duty 25% | L enc -1677 (-2620/s) I 136mA nF1 | R enc -1622 (-2360/s) I 167mA nF1 | VIN 12.23V
+t=190.83s BACKWARD hold duty 25% | L enc -1940 (-2630/s) I 178mA nF1 | R enc -1859 (-2370/s) I 170mA nF1 | VIN 12.22V
+t=190.93s BACKWARD hold duty 25% | L enc -2203 (-2630/s) I 173mA nF1 | R enc -2095 (-2360/s) I 170mA nF1 | VIN 12.22V
+t=191.03s BACKWARD hold duty 25% | L enc -2467 (-2640/s) I 136mA nF1 | R enc -2332 (-2370/s) I 158mA nF1 | VIN 12.22V
+t=191.13s BACKWARD hold duty 25% | L enc -2730 (-2630/s) I 194mA nF1 | R enc -2570 (-2380/s) I 151mA nF1 | VIN 12.22V
+t=191.23s BACKWARD hold duty 25% | L enc -2993 (-2630/s) I 199mA nF1 | R enc -2807 (-2370/s) I 200mA nF1 | VIN 12.22V
+t=191.33s BACKWARD hold duty 25% | L enc -3257 (-2640/s) I 144mA nF1 | R enc -3046 (-2390/s) I 185mA nF1 | VIN 12.22V
+t=191.43s BACKWARD hold duty 25% | L enc -3522 (-2650/s) I 176mA nF1 | R enc -3284 (-2380/s) I 155mA nF1 | VIN 12.21V
+t=191.53s BACKWARD hold duty 25% | L enc -3786 (-2640/s) I 154mA nF1 | R enc -3522 (-2380/s) I 162mA nF1 | VIN 12.22V
+t=191.63s BACKWARD ramp-down duty 20% | L enc -4049 (-2630/s) I 102mA nF1 | R enc -3760 (-2380/s) I 117mA nF1 | VIN 12.22V
+t=191.73s BACKWARD ramp-down duty 7% | L enc -4253 (-2040/s) I 105mA nF1 | R enc -3959 (-1990/s) I 117mA nF1 | VIN 12.25V
+t=191.83s BACKWARD brake duty 0% | L enc -4323 (-700/s) I 46mA nF1 | R enc -4061 (-1020/s) I 97mA nF1 | VIN 12.26V
+t=191.93s BACKWARD brake duty 0% | L enc -4324 (-10/s) I 3mA nF1 | R enc -4075 (-140/s) I 12mA nF1 | VIN 12.26V
+t=192.03s BACKWARD brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc -4075 (+0/s) I 4mA nF1 | VIN 12.24V
+t=192.13s BACKWARD brake duty 0% | L enc -4324 (+0/s) I 4mA nF1 | R enc -4075 (+0/s) I 5mA nF1 | VIN 12.25V
+t=192.23s BACKWARD brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc -4075 (+0/s) I 5mA nF1 | VIN 12.26V
+t=192.33s BACKWARD brake duty 0% | L enc -4324 (+0/s) I 2mA nF1 | R enc -4075 (+0/s) I 6mA nF1 | VIN 12.25V
+t=192.43s BACKWARD brake duty 0% | L enc -4324 (+0/s) I 4mA nF1 | R enc -4075 (+0/s) I 4mA nF1 | VIN 12.26V
+    BACKWARD done: LEFT -4324 counts, RIGHT -4075 counts | peak I L 286 R 339 mA | min VIN 12.19V
+
+t=192.49s >>> STEP 3/4 RIGHT: LEFT forward (PH=1), RIGHT backward (PH=0)
+t=192.53s RIGHT ramp duty 0% | L enc +0 (+0/s) I 3mA nF1 | R enc +0 (+0/s) I 5mA nF1 | VIN 12.25V
+t=192.63s RIGHT ramp duty 9% | L enc +19 (+190/s) I 230mA nF1 | R enc -2 (-20/s) I 246mA nF1 | VIN 12.23V
+t=192.73s RIGHT ramp duty 17% | L enc +91 (+720/s) I 261mA nF1 | R enc -53 (-510/s) I 306mA nF1 | VIN 12.21V
+t=192.83s RIGHT hold duty 25% | L enc +218 (+1270/s) I 161mA nF1 | R enc -179 (-1260/s) I 277mA nF1 | VIN 12.22V
+t=192.93s RIGHT hold duty 25% | L enc +405 (+1870/s) I 205mA nF1 | R enc -365 (-1860/s) I 188mA nF1 | VIN 12.21V
+t=193.03s RIGHT hold duty 25% | L enc +632 (+2270/s) I 210mA nF1 | R enc -586 (-2210/s) I 168mA nF1 | VIN 12.22V
+t=193.13s RIGHT hold duty 25% | L enc +883 (+2510/s) I 152mA nF1 | R enc -774 (-1880/s) I 189mA nF1 | VIN 12.22V
+t=193.23s RIGHT hold duty 25% | L enc +1145 (+2620/s) I 194mA nF1 | R enc -987 (-2130/s) I 142mA nF1 | VIN 12.22V
+t=193.33s RIGHT hold duty 25% | L enc +1406 (+2610/s) I 134mA nF1 | R enc -1213 (-2260/s) I 162mA nF1 | VIN 12.22V
+t=193.43s RIGHT hold duty 25% | L enc +1671 (+2650/s) I 180mA nF1 | R enc -1412 (-1990/s) I 189mA nF1 | VIN 12.22V
+t=193.53s RIGHT hold duty 25% | L enc +1937 (+2660/s) I 122mA nF1 | R enc -1615 (-2030/s) I 167mA nF1 | VIN 12.22V
+t=193.63s RIGHT hold duty 25% | L enc +2204 (+2670/s) I 174mA nF1 | R enc -1821 (-2060/s) I 158mA nF1 | VIN 12.21V
+t=193.73s RIGHT hold duty 25% | L enc +2470 (+2660/s) I 126mA nF1 | R enc -2044 (-2230/s) I 197mA nF1 | VIN 12.23V
+t=193.83s RIGHT hold duty 25% | L enc +2736 (+2660/s) I 170mA nF1 | R enc -2248 (-2040/s) I 195mA nF1 | VIN 12.21V
+t=193.93s RIGHT hold duty 25% | L enc +3002 (+2660/s) I 136mA nF1 | R enc -2472 (-2240/s) I 199mA nF1 | VIN 12.21V
+t=194.03s RIGHT hold duty 25% | L enc +3269 (+2670/s) I 172mA nF1 | R enc -2676 (-2040/s) I 164mA nF1 | VIN 12.21V
+t=194.13s RIGHT hold duty 25% | L enc +3536 (+2670/s) I 132mA nF1 | R enc -2884 (-2080/s) I 184mA nF1 | VIN 12.23V
+t=194.23s RIGHT hold duty 25% | L enc +3802 (+2660/s) I 179mA nF1 | R enc -3104 (-2200/s) I 135mA nF1 | VIN 12.22V
+t=194.33s RIGHT ramp-down duty 23% | L enc +4068 (+2660/s) I 125mA nF1 | R enc -3308 (-2040/s) I 152mA nF1 | VIN 12.21V
+t=194.43s RIGHT ramp-down duty 11% | L enc +4299 (+2310/s) I 88mA nF1 | R enc -3535 (-2270/s) I 136mA nF1 | VIN 12.26V
+t=194.53s RIGHT brake duty 0% | L enc +4405 (+1060/s) I 128mA nF1 | R enc -3657 (-1220/s) I 88mA nF1 | VIN 12.25V
+t=194.63s RIGHT brake duty 0% | L enc +4410 (+50/s) I 4mA nF1 | R enc -3685 (-280/s) I 8mA nF1 | VIN 12.25V
+t=194.73s RIGHT brake duty 0% | L enc +4410 (+0/s) I 3mA nF1 | R enc -3681 (+40/s) I 4mA nF1 | VIN 12.25V
+t=194.83s RIGHT brake duty 0% | L enc +4410 (+0/s) I 3mA nF1 | R enc -3681 (+0/s) I 5mA nF1 | VIN 12.24V
+t=194.93s RIGHT brake duty 0% | L enc +4410 (+0/s) I 4mA nF1 | R enc -3681 (+0/s) I 5mA nF1 | VIN 12.26V
+t=195.03s RIGHT brake duty 0% | L enc +4410 (+0/s) I 2mA nF1 | R enc -3681 (+0/s) I 6mA nF1 | VIN 12.24V
+t=195.13s RIGHT brake duty 0% | L enc +4410 (+0/s) I 4mA nF1 | R enc -3681 (+0/s) I 5mA nF1 | VIN 12.25V
+    RIGHT done: LEFT +4410 counts, RIGHT -3681 counts | peak I L 302 R 341 mA | min VIN 12.19V
+
+t=195.22s >>> STEP 4/4 LEFT: LEFT backward (PH=0), RIGHT forward (PH=1)
+t=195.24s LEFT set duty 0% | L enc +0 (+0/s) I 4mA nF1 | R enc +0 (+0/s) I 4mA nF1 | VIN 12.25V
+t=195.34s LEFT ramp duty 7% | L enc +2 (+20/s) I 241mA nF1 | R enc +0 (+0/s) I 214mA nF1 | VIN 12.23V
+t=195.44s LEFT ramp duty 15% | L enc -50 (-520/s) I 252mA nF1 | R enc +17 (+170/s) I 293mA nF1 | VIN 12.21V
+t=195.54s LEFT ramp duty 24% | L enc -160 (-1100/s) I 241mA nF1 | R enc +58 (+410/s) I 304mA nF1 | VIN 12.21V
+t=195.64s LEFT hold duty 25% | L enc -329 (-1690/s) I 228mA nF1 | R enc +234 (+1760/s) I 256mA nF1 | VIN 12.21V
+t=195.74s LEFT hold duty 25% | L enc -538 (-2090/s) I 204mA nF1 | R enc +444 (+2100/s) I 230mA nF1 | VIN 12.21V
+t=195.84s LEFT hold duty 25% | L enc -774 (-2360/s) I 180mA nF1 | R enc +664 (+2200/s) I 175mA nF1 | VIN 12.23V
+t=195.94s LEFT hold duty 25% | L enc -1025 (-2510/s) I 220mA nF1 | R enc +903 (+2390/s) I 205mA nF1 | VIN 12.23V
+t=196.04s LEFT hold duty 25% | L enc -1278 (-2530/s) I 142mA nF1 | R enc +1111 (+2080/s) I 224mA nF1 | VIN 12.22V
+t=196.14s LEFT hold duty 25% | L enc -1540 (-2620/s) I 200mA nF1 | R enc +1334 (+2230/s) I 156mA nF1 | VIN 12.21V
+t=196.24s LEFT hold duty 25% | L enc -1803 (-2630/s) I 139mA nF1 | R enc +1563 (+2290/s) I 170mA nF1 | VIN 12.21V
+t=196.34s LEFT hold duty 25% | L enc -2067 (-2640/s) I 168mA nF1 | R enc +1799 (+2360/s) I 191mA nF1 | VIN 12.22V
+t=196.44s LEFT hold duty 25% | L enc -2332 (-2650/s) I 176mA nF1 | R enc +2043 (+2440/s) I 154mA nF1 | VIN 12.23V
+t=196.54s LEFT hold duty 25% | L enc -2597 (-2650/s) I 175mA nF1 | R enc +2275 (+2320/s) I 198mA nF1 | VIN 12.22V
+t=196.64s LEFT hold duty 25% | L enc -2862 (-2650/s) I 204mA nF1 | R enc +2517 (+2420/s) I 162mA nF1 | VIN 12.22V
+t=196.74s LEFT hold duty 25% | L enc -3128 (-2660/s) I 158mA nF1 | R enc +2734 (+2170/s) I 137mA nF1 | VIN 12.23V
+t=196.84s LEFT hold duty 25% | L enc -3394 (-2660/s) I 166mA nF1 | R enc +2975 (+2410/s) I 160mA nF1 | VIN 12.22V
+t=196.94s LEFT hold duty 25% | L enc -3659 (-2650/s) I 135mA nF1 | R enc +3204 (+2290/s) I 199mA nF1 | VIN 12.22V
+t=197.04s LEFT hold duty 25% | L enc -3924 (-2650/s) I 164mA nF1 | R enc +3441 (+2370/s) I 157mA nF1 | VIN 12.22V
+t=197.14s LEFT ramp-down duty 13% | L enc -4168 (-2440/s) I 146mA nF1 | R enc +3657 (+2160/s) I 104mA nF1 | VIN 12.24V
+t=197.24s LEFT ramp-down duty 1% | L enc -4309 (-1410/s) I 131mA nF1 | R enc +3784 (+1270/s) I 210mA nF1 | VIN 12.24V
+t=197.34s LEFT brake duty 0% | L enc -4324 (-150/s) I 27mA nF1 | R enc +3818 (+340/s) I 18mA nF1 | VIN 12.25V
+t=197.44s LEFT brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc +3819 (+10/s) I 6mA nF1 | VIN 12.26V
+t=197.54s LEFT brake duty 0% | L enc -4324 (+0/s) I 2mA nF1 | R enc +3819 (+0/s) I 5mA nF1 | VIN 12.26V
+t=197.64s LEFT brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc +3819 (+0/s) I 6mA nF1 | VIN 12.26V
+t=197.74s LEFT brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc +3819 (+0/s) I 4mA nF1 | VIN 12.26V
+t=197.84s LEFT brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc +3819 (+0/s) I 4mA nF1 | VIN 12.26V
+t=197.94s LEFT brake duty 0% | L enc -4324 (+0/s) I 3mA nF1 | R enc +3819 (+0/s) I 4mA nF1 | VIN 12.26V
+    LEFT done: LEFT -4324 counts, RIGHT +3819 counts | peak I L 275 R 353 mA | min VIN 12.11V
+
+t=197.95s SEQUENCE COMPLETE. Motors asleep.
+    at step 4 LEFT, LEFT -4324 counts, RIGHT +3819 counts
+    Press START again to rerun (after 2 s).
+t=199.95s stopped | L enc +183 R enc -230 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=201.95s stopped | L enc +183 R enc -230 | I L 1 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=203.95s stopped | L enc +183 R enc -230 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=205.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1
+t=207.95s stopped | L enc +183 R enc -230 | I L 1 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=209.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1
+t=211.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.25V | buttons L1 R1 S1
+t=213.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=215.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=217.95s stopped | L enc +183 R enc -230 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=219.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=221.95s stopped | L enc +183 R enc -230 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=223.95s stopped | L enc +183 R enc -230 | I L 0 R 0mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=225.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=227.95s stopped | L enc +183 R enc -230 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=229.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=231.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=233.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=235.95s stopped | L enc +183 R enc -230 | I L 0 R 1mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=237.95s stopped | L enc +183 R enc -230 | I L 0 R 2mA | nF L1 R1 | VIN 12.26V | buttons L1 R1 S1
+t=239.95s0stopped0|0L0enc0+1830R0enc0-2300|0I0L000R02mA0|0nF0L10R18|0VIN012.26V0|0buttons0L10R10S1
+t=241.95s0stopped0|0L8enc8+1838R0enc0-2300|0I0L000R02mA0|0nF0L10R10|0VIN012.26V0|0buttons0L18R18S1

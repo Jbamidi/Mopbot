@@ -1,0 +1,5 @@
+#define SWITCH_POSITION 3u
+#define SWITCH_PORT D
+#define SWITCH_PORT_LETTER 68u
+#define SWITCH_PIN 9u
+#define SWITCH_MAGIC 0x4D4F5063u

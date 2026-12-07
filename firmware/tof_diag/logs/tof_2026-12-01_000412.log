@@ -1,0 +1,12 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\tof_diag\logs\tof_2026-12-01_000412.log
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=55.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.41 amb 0.08 n 556 err 0 drop 0
+t=55.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.37 amb 0.10 n 561 err 0 drop 0
+t=56.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.33 amb 0.10 n 566 err 0 drop 0
+t=56.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.40 amb 0.10 n 571 err 0 drop 0
+t=57.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.37 amb 0.10 n 576 err 0 drop 0
+t=57.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.38 amb 0.10 n 581 err 0 drop 0
+t=58.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.34 amb 0.10 n 586 err 0 drop 0
+t=58.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.35 amb 0.10 n 591 err 0 drop 0
+t=59.1s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.33 amb 0.10 n 597 err 0 drop 0
+t=59.6s | LEFT XSHUT_STUCK_LOW | CENTER XSHUT_STUCK_LOW | RIGHT NO_VALID_RESULT(raw 0,st 11) sig 0.31 amb 0.11 n 602 err 0 drop 0

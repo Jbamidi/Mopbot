@@ -1,0 +1,370 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\pump_test\logs\pump_2026-12-02_214638.log
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=52.01s ready | I 575 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+t=54.01s ready | I 574 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+t=56.01s ready | I 574 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+
+t=57.94s START pressed: run #1
+
+t=57.94s >>> LEVEL 1/3: 30% duty
+t=57.94s PUMP duty 0% | I 573 mA | nFAULT 1 | VIN 12.16V
+t=58.14s PUMP duty 20% | I 573 mA | nFAULT 1 | VIN 12.14V
+t=58.34s PUMP duty 30% | I 575 mA | nFAULT 1 | VIN 12.13V
+t=58.54s PUMP duty 30% | I 575 mA | nFAULT 1 | VIN 12.14V
+t=58.74s PUMP duty 30% | I 575 mA | nFAULT 1 | VIN 12.14V
+t=58.94s PUMP duty 30% | I 575 mA | nFAULT 1 | VIN 12.13V
+t=59.14s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.13V
+t=59.34s PUMP duty 30% | I 575 mA | nFAULT 1 | VIN 12.13V
+t=59.54s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.14V
+t=59.74s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.14V
+t=59.94s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.13V
+t=60.14s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.15V
+t=60.34s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.13V
+t=60.54s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.13V
+t=60.74s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.14V
+t=60.94s PUMP duty 30% | I 576 mA | nFAULT 1 | VIN 12.14V
+t=61.14s PUMP duty 30% | I 577 mA | nFAULT 1 | VIN 12.14V
+    30% done: average I 575 mA, peak 577 mA, min VIN 12.11V
+
+t=61.24s >>> LEVEL 2/3: 60% duty
+t=61.34s PUMP duty 40% | I 576 mA | nFAULT 1 | VIN 12.13V
+t=61.54s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.11V
+t=61.74s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.12V
+t=61.94s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.11V
+t=62.14s PUMP duty 60% | I 577 mA | nFAULT 1 | VIN 12.12V
+t=62.34s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.11V
+t=62.54s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.11V
+t=62.74s PUMP duty 60% | I 577 mA | nFAULT 1 | VIN 12.11V
+t=62.94s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.11V
+t=63.14s PUMP duty 60% | I 578 mA | nFAULT 1 | VIN 12.11V
+t=63.34s PUMP duty 60% | I 578 mA | nFAULT 1 | VIN 12.11V
+t=63.54s PUMP duty 60% | I 578 mA | nFAULT 1 | VIN 12.12V
+t=63.74s PUMP duty 60% | I 577 mA | nFAULT 1 | VIN 12.11V
+t=63.94s PUMP duty 60% | I 577 mA | nFAULT 1 | VIN 12.12V
+t=64.14s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.10V
+t=64.34s PUMP duty 60% | I 577 mA | nFAULT 1 | VIN 12.13V
+    60% done: average I 576 mA, peak 578 mA, min VIN 12.08V
+
+t=64.54s >>> LEVEL 3/3: 100% duty
+t=64.54s PUMP duty 60% | I 576 mA | nFAULT 1 | VIN 12.11V
+t=64.74s PUMP duty 85% | I 577 mA | nFAULT 1 | VIN 12.07V
+t=64.94s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.07V
+t=65.14s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.10V
+t=65.34s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.07V
+t=65.54s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.07V
+t=65.74s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.08V
+t=65.94s PUMP duty 100% | I 579 mA | nFAULT 1 | VIN 12.07V
+t=66.14s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.10V
+t=66.34s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.10V
+t=66.54s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.10V
+t=66.74s PUMP duty 100% | I 579 mA | nFAULT 1 | VIN 12.07V
+t=66.94s PUMP duty 100% | I 579 mA | nFAULT 1 | VIN 12.08V
+t=67.14s PUMP duty 100% | I 579 mA | nFAULT 1 | VIN 12.07V
+t=67.34s PUMP duty 100% | I 579 mA | nFAULT 1 | VIN 12.07V
+t=67.54s PUMP duty 100% | I 578 mA | nFAULT 1 | VIN 12.08V
+t=67.74s PUMP duty 100% | I 579 mA | nFAULT 1 | VIN 12.06V
+    100% done: average I 578 mA, peak 580 mA, min VIN 12.04V
+
+t=67.85s PUMP TEST COMPLETE. Pump asleep.
+    Press START again to rerun (after 2 s).
+t=69.85s stopped | I 572 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=71.85s stopped | I 571 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=73.85s stopped | I 570 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=75.85s stopped | I 570 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+
+=== MOPBOT PUMP TEST v1, 115200 8N1, TX only ===
+Press START (J17): pump 30 %, 60 %, 100 % for 3 s each. START or a bumper stops at once.
+[monitor] Partial data: Auto stop: VIN < 10.50V, pump current > 600 mA, nFAULT low. One�
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT PUMP TEST v1, 115200 8N1, TX only ===
+Press START (J17): pump 30 %, 60 %, 100 % for 3 s each. START or a bumper stops at once.
+Auto stop: VIN < 10.50V, pump current > 600 mA, nFAULT low. One direction only (PH hardwired).
+Wheel motors unplugged. Tubing outlet into a container if water is used.
+Reset flags: POWER NRST_PIN 
+Timer OK (interrupt)
+ADC OK
+VIN 12.16V  pump I 545 mA  nFAULT 1  buttons L1 R1 S1
+t=2.01s ready | I 575 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1  (press START)
+t=4.01s ready | I 574 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+t=6.01s ready | I 567 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+t=8.01s ready | I 562 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+
+t=8.51s START pressed: run #1
+
+t=8.51s >>> LEVEL 1/3: 30% duty
+t=8.51s PUMP duty 0% | I 560 mA | nFAULT 1 | VIN 12.16V
+t=8.71s PUMP duty 20% | I 561 mA | nFAULT 1 | VIN 12.14V
+t=8.91s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=9.11s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=9.31s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=9.51s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.15V
+t=9.71s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=9.91s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=10.11s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.13V
+t=10.31s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.13V
+t=10.51s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.13V
+t=10.71s PUMP duty 30% | I 561 mA | nFAULT 1 | VIN 12.14V
+t=10.91s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=11.11s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.13V
+t=11.31s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.14V
+t=11.51s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=11.71s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.15V
+    30% done: average I 560 mA, peak 562 mA, min VIN 12.11V
+
+t=11.81s >>> LEVEL 2/3: 60% duty
+t=11.91s PUMP duty 40% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=12.11s PUMP duty 60% | I 559 mA | nFAULT 1 | VIN 12.11V
+t=12.31s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=12.51s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.13V
+t=12.71s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=12.91s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=13.11s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=13.31s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=13.51s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.08V
+t=13.71s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=13.91s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=14.11s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=14.31s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.08V
+t=14.51s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=14.71s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=14.91s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+    60% done: average I 559 mA, peak 561 mA, min VIN 12.08V
+
+t=15.11s >>> LEVEL 3/3: 100% duty
+t=15.11s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=15.31s PUMP duty 85% | I 560 mA | nFAULT 1 | VIN 12.08V
+t=15.51s PUMP duty 100% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=15.71s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=15.91s PUMP duty 100% | I 560 mA | nFAULT 1 | VIN 12.08V
+t=16.11s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=16.31s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.10V
+t=16.51s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.08V
+t=16.71s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.08V
+t=16.91s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=17.11s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=17.31s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.08V
+t=17.51s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=17.71s PUMP duty 100% | I 562 mA | nFAULT 1 | VIN 12.08V
+t=17.91s PUMP duty 100% | I 562 mA | nFAULT 1 | VIN 12.08V
+t=18.11s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.08V
+t=18.31s PUMP duty 100% | I 562 mA | nFAULT 1 | VIN 12.08V
+    100% done: average I 560 mA, peak 563 mA, min VIN 12.05V
+
+t=18.41s PUMP TEST COMPLETE. Pump asleep.
+    Press START again to rerun (after 2 s).
+t=20.41s stopped | I 556 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=22.41s stopped | I 555 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=24.41s stopped | I 555 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=26.41s stopped | I 555 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=28.41s stopped | I 556 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=30.41s stopped | I 555 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=32.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=34.41s stopped | I 557 mA | nFAULT 1 | VIN 12.17V | buttons L1 R1 S1
+t=36.41s stopped | I 557 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=38.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=40.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=42.41s stopped | I 557 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=44.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=46.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=48.41s stopped | I 557 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=50.41s stopped | I 557 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=52.41s stopped | I 557 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=54.41s stopped | I 556 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=56.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=58.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=60.41s stopped | I 557 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=62.41s stopped | I 557 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=64.41s stopped | I 557 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=66.41s stopped | I 557 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+
+t=67.46s START pressed: run #2
+
+t=67.46s >>> LEVEL 1/3: 30% duty
+t=67.46s PUMP duty 0% | I 555 mA | nFAULT 1 | VIN 12.16V
+t=67.66s PUMP duty 20% | I 556 mA | nFAULT 1 | VIN 12.12V
+t=67.86s PUMP duty 30% | I 557 mA | nFAULT 1 | VIN 12.12V
+t=68.06s PUMP duty 30% | I 558 mA | nFAULT 1 | VIN 12.12V
+t=68.26s PUMP duty 30% | I 558 mA | nFAULT 1 | VIN 12.12V
+t=68.46s PUMP duty 30% | I 559 mA | nFAULT 1 | VIN 12.13V
+t=68.66s PUMP duty 30% | I 559 mA | nFAULT 1 | VIN 12.14V
+t=68.86s PUMP duty 30% | I 559 mA | nFAULT 1 | VIN 12.13V
+t=69.06s PUMP duty 30% | I 559 mA | nFAULT 1 | VIN 12.13V
+t=69.26s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.14V
+t=69.46s PUMP duty 30% | I 559 mA | nFAULT 1 | VIN 12.13V
+t=69.66s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.13V
+t=69.86s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.14V
+t=70.06s PUMP duty 30% | I 559 mA | nFAULT 1 | VIN 12.13V
+t=70.26s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.15V
+t=70.46s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.13V
+t=70.66s PUMP duty 30% | I 560 mA | nFAULT 1 | VIN 12.14V
+    30% done: average I 559 mA, peak 560 mA, min VIN 12.11V
+
+t=70.76s >>> LEVEL 2/3: 60% duty
+t=70.86s PUMP duty 40% | I 560 mA | nFAULT 1 | VIN 12.12V
+t=71.06s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=71.26s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=71.46s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.11V
+t=71.66s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.13V
+t=71.86s PUMP duty 60% | I 560 mA | nFAULT 1 | VIN 12.10V
+t=72.06s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=72.26s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=72.46s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=72.66s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.11V
+t=72.86s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.11V
+t=73.06s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.11V
+t=73.26s PUMP duty 60% | I 562 mA | nFAULT 1 | VIN 12.12V
+t=73.46s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=73.66s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.11V
+t=73.86s PUMP duty 60% | I 562 mA | nFAULT 1 | VIN 12.11V
+    60% done: average I 560 mA, peak 562 mA, min VIN 12.08V
+
+t=74.06s >>> LEVEL 3/3: 100% duty
+t=74.06s PUMP duty 60% | I 561 mA | nFAULT 1 | VIN 12.12V
+t=74.26s PUMP duty 85% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=74.46s PUMP duty 100% | I 562 mA | nFAULT 1 | VIN 12.08V
+t=74.66s PUMP duty 100% | I 561 mA | nFAULT 1 | VIN 12.07V
+t=74.86s PUMP duty 100% | I 563 mA | nFAULT 1 | VIN 12.08V
+t=75.06s PUMP duty 100% | I 563 mA | nFAULT 1 | VIN 12.12V
+t=75.26s PUMP duty 100% | I 563 mA | nFAULT 1 | VIN 12.08V
+t=75.46s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.08V
+t=75.66s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.07V
+t=75.86s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.08V
+t=76.06s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.07V
+t=76.26s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.07V
+t=76.46s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.10V
+t=76.66s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.08V
+t=76.86s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.06V
+t=77.06s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.07V
+t=77.26s PUMP duty 100% | I 564 mA | nFAULT 1 | VIN 12.10V
+    100% done: average I 563 mA, peak 564 mA, min VIN 12.05V
+
+t=77.37s PUMP TEST COMPLETE. Pump asleep.
+    Press START again to rerun (after 2 s).
+t=79.37s stopped | I 557 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=81.37s stopped | I 556 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=83.37s stopped | I 555 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=85.37s stopped | I 555 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=87.37s stopped | I 555 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+t=89.37s stopped | I 555 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=91.37s stopped | I 555 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 63s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT PUMP TEST v1, 115200 8N1, TX only ===
+Press START (J17): pump 30 %, 60 %, 100 % for 3 s each. START or a bumper stops at once.
+[monitor] Partial data: Auto stop: VIN < 10.50V, pump current > 600 mA, nFAULT low. One di
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 63s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 74s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 84s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 94s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 104s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT PUMP TEST v1, 115200 8N1, TX only ===
+Press START (J17): pump 30 %, 60 %, 100 % for 3 s each. START or a bumper stops at once.
+[monitor] Partial data: Auto stop: VIN < 10.50V, pump current > 600 mA, nFAULT low. One�
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT PUMP TEST v1, 115200 8N1, TX only ===
+Press START (J17): pump 30 %, 60 %, 100 % for 3 s each. START or a bumper stops at once.
+[monitor] Partial data: Auto stop: VIN < 10.50V, pump current > 600 mA, nFAULT l
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, pump_test HEX flashed with Verify + Run, then press SW1.
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=14.01s ready | I 545 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+t=16.01s ready | I 545 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1  (press START)
+t=18.01s ready | I 545 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1  (press START)
+t=20.01s ready | I 545 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1  (press START)
+
+t=21.44s START pressed: run #1
+
+t=21.44s >>> LEVEL 1/3: 30% duty
+t=21.44s PUMP duty 0% | I 545 mA | nFAULT 1 | VIN 12.16V
+t=21.64s PUMP duty 20% | I 545 mA | nFAULT 1 | VIN 12.14V
+t=21.84s PUMP duty 30% | I 545 mA | nFAULT 1 | VIN 12.13V
+t=22.04s PUMP duty 30% | I 546 mA | nFAULT 1 | VIN 12.12V
+t=22.24s PUMP duty 30% | I 547 mA | nFAULT 1 | VIN 12.12V
+t=22.44s PUMP duty 30% | I 546 mA | nFAULT 1 | VIN 12.14V
+t=22.64s PUMP duty 30% | I 547 mA | nFAULT 1 | VIN 12.14V
+t=22.84s PUMP duty 30% | I 548 mA | nFAULT 1 | VIN 12.13V
+t=23.04s PUMP duty 30% | I 548 mA | nFAULT 1 | VIN 12.14V
+t=23.24s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.13V
+t=23.44s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.14V
+t=23.64s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.14V
+t=23.84s PUMP duty 30% | I 548 mA | nFAULT 1 | VIN 12.14V
+t=24.04s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.14V
+t=24.24s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.12V
+t=24.44s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.13V
+t=24.64s PUMP duty 30% | I 549 mA | nFAULT 1 | VIN 12.13V
+    30% done: average I 547 mA, peak 549 mA, min VIN 12.11V
+
+t=24.74s >>> LEVEL 2/3: 60% duty
+t=24.84s PUMP duty 40% | I 549 mA | nFAULT 1 | VIN 12.12V
+t=25.04s PUMP duty 60% | I 549 mA | nFAULT 1 | VIN 12.11V
+t=25.24s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.11V
+t=25.44s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.11V
+t=25.64s PUMP duty 60% | I 549 mA | nFAULT 1 | VIN 12.12V
+t=25.84s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.10V
+t=26.04s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.12V
+t=26.24s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.12V
+t=26.44s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.13V
+t=26.64s PUMP duty 60% | I 551 mA | nFAULT 1 | VIN 12.11V
+t=26.84s PUMP duty 60% | I 551 mA | nFAULT 1 | VIN 12.11V
+t=27.04s PUMP duty 60% | I 551 mA | nFAULT 1 | VIN 12.11V
+t=27.24s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.11V
+t=27.44s PUMP duty 60% | I 551 mA | nFAULT 1 | VIN 12.10V
+t=27.64s PUMP duty 60% | I 551 mA | nFAULT 1 | VIN 12.12V
+t=27.84s PUMP duty 60% | I 551 mA | nFAULT 1 | VIN 12.12V
+    60% done: average I 550 mA, peak 551 mA, min VIN 12.08V
+
+t=28.04s >>> LEVEL 3/3: 100% duty
+t=28.04s PUMP duty 60% | I 550 mA | nFAULT 1 | VIN 12.08V
+t=28.24s PUMP duty 85% | I 551 mA | nFAULT 1 | VIN 12.11V
+t=28.44s PUMP duty 100% | I 551 mA | nFAULT 1 | VIN 12.06V
+t=28.64s PUMP duty 100% | I 551 mA | nFAULT 1 | VIN 12.08V
+t=28.84s PUMP duty 100% | I 552 mA | nFAULT 1 | VIN 12.08V
+t=29.04s PUMP duty 100% | I 552 mA | nFAULT 1 | VIN 12.08V
+t=29.24s PUMP duty 100% | I 552 mA | nFAULT 1 | VIN 12.08V
+t=29.44s PUMP duty 100% | I 552 mA | nFAULT 1 | VIN 12.10V
+t=29.64s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.07V
+t=29.84s PUMP duty 100% | I 552 mA | nFAULT 1 | VIN 12.08V
+t=30.04s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.08V
+t=30.24s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.08V
+t=30.44s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.07V
+t=30.64s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.07V
+t=30.84s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.07V
+t=31.04s PUMP duty 100% | I 554 mA | nFAULT 1 | VIN 12.08V
+t=31.24s PUMP duty 100% | I 553 mA | nFAULT 1 | VIN 12.08V
+    100% done: average I 552 mA, peak 554 mA, min VIN 12.05V
+
+t=31.34s PUMP TEST COMPLETE. Pump asleep.
+    Press START again to rerun (after 2 s).
+t=31.46s START ignored: wait 2 s after a stop
+t=33.34s stopped | I 547 mA | nFAULT 1 | VIN 12.17V | buttons L1 R1 S1
+t=35.34s stopped | I 545 mA | nFAULT 1 | VIN 12.15V | buttons L1 R1 S1
+t=37.34s stopped | I 545 mA | nFAULT 1 | VIN 12.14V | buttons L1 R1 S1
+t=39.34s stopped | I 545 mA | nFAULT 1 | VIN 12.16V | buttons L1 R1 S1
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...

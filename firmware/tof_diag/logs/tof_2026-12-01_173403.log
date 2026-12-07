@@ -1,0 +1,450 @@
+[monitor] Saving to C:\Users\jassu\UIUC\Class_Files\ECE395\Mopbot\firmware\tof_diag\logs\tof_2026-12-01_173403.log
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+Reset flags: POWER NRST_PIN 
+Boot: vtor=00000000 syscfg=00000000 at0=20009000 at4=08000AC5 at3C=080000C1 acr=00040600 optr=FFFFFEAA  vectors OK
+Timer: csr=00010007 cvr=0000156B icsr=0400F000
+Starting timer...
+Timer OK (interrupt)
+Idle bus: SCL=1 SDA=1  (1 1 expected)
+Scan with all XSHUT low: none (expected)
+Starting sensors:
+  LEFT (J8) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  LEFT (J8): RUNNING
+  CENTER (J9) xshut_low=0 xshut_released=1 int_pin=1
+  CENTER (J9): NO_ACK - Nothing answers at 0x29. Check VIN, GND, SDA, SCL at this module.
+  RIGHT (J12) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  RIGHT (J12): RUNNING
+t=0.8s | LEFT 195mm avg 183 [173-195] sig 18.41 amb 0.10 n 6 err 0 drop 0 | CENTER NO_ACK | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.28 amb 0.05 n 6 err 0 drop 0
+t=1.3s | LEFT 270mm avg 235 [206-270] sig 11.32 amb 0.10 n 11 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 11 err 0 drop 0
+t=1.8s | LEFT 317mm avg 307 [298-317] sig 9.28 amb 0.12 n 16 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.07 n 16 err 0 drop 0
+t=2.3s | LEFT 324mm avg 319 [315-324] sig 8.99 amb 0.11 n 21 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 21 err 0 drop 0
+t=2.8s | LEFT 391mm avg 347 [325-391] sig 5.96 amb 0.10 n 27 err 0 drop 0 | CENTER NO_ACK | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.39 amb 0.06 n 26 err 0 drop 0
+t=3.3s | LEFT 407mm avg 408 [384-425] sig 4.99 amb 0.05 n 32 err 0 drop 0 | CENTER NO_ACK | RIGHT 307mm avg 294 [282-307] sig 4.81 amb 0.06 n 31 err 0 drop 0
+t=3.8s | LEFT 346mm avg 369 [346-393] sig 6.28 amb 0.07 n 37 err 0 drop 0 | CENTER NO_ACK | RIGHT 290mm avg 312 [290-325] sig 5.38 amb 0.07 n 36 err 0 drop 0
+t=4.3s | LEFT 332mm avg 335 [332-339] sig 6.67 amb 0.06 n 42 err 0 drop 0 | CENTER NO_ACK | RIGHT 257mm avg 267 [257-287] sig 7.00 amb 0.07 n 42 err 0 drop 0
+t=4.8s | LEFT 413mm avg 374 [335-413] sig 5.20 amb 0.06 n 47 err 0 drop 0 | CENTER NO_ACK | RIGHT 249mm avg 250 [247-253] sig 7.49 amb 0.06 n 47 err 0 drop 0
+t=5.4s | LEFT 389mm avg 381 [325-410] sig 5.57 amb 0.05 n 52 err 0 drop 0 | CENTER NO_ACK | RIGHT 327mm avg 281 [252-327] sig 4.43 amb 0.06 n 52 err 0 drop 0
+t=5.9s | LEFT 383mm avg 382 [379-387] sig 5.78 amb 0.06 n 57 err 0 drop 0 | CENTER NO_ACK | RIGHT 420mm avg 395 [363-420] sig 2.19 amb 0.06 n 57 err 0 drop 0
+  CENTER (J9) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  CENTER (J9): RUNNING
+t=6.5s | LEFT 384mm avg 384 [380-389] sig 5.75 amb 0.06 n 63 err 0 drop 0 | CENTER NO_DATA_YET | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.04 n 63 err 0 drop 0
+t=7.0s | LEFT 372mm avg 377 [372-380] sig 5.73 amb 0.07 n 68 err 0 drop 0 | CENTER 388mm avg 386 [378-391] sig 4.78 amb 0.07 n 6 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.26 amb 0.03 n 68 err 0 drop 0
+t=7.5s | LEFT 375mm avg 372 [370-375] sig 5.75 amb 0.06 n 73 err 0 drop 0 | CENTER 408mm avg 397 [388-408] sig 4.22 amb 0.07 n 11 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.20 amb 0.05 n 73 err 0 drop 0
+t=8.0s | LEFT 367mm avg 371 [367-375] sig 5.75 amb 0.07 n 79 err 0 drop 0 | CENTER 410mm avg 411 [408-418] sig 3.82 amb 0.06 n 16 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.05 n 78 err 0 drop 0
+t=8.5s | LEFT 370mm avg 370 [369-375] sig 5.90 amb 0.06 n 84 err 0 drop 0 | CENTER 428mm avg 421 [414-428] sig 3.56 amb 0.06 n 21 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.20 amb 0.06 n 83 err 0 drop 0
+t=9.0s | LEFT 369mm avg 369 [365-374] sig 5.86 amb 0.07 n 89 err 0 drop 0 | CENTER 428mm avg 427 [425-429] sig 3.71 amb 0.05 n 25 err 12 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 89 err 0 drop 0
+  CENTER (J9): LOST - It was ranging and stopped. Suspect a loose wire or supply dip. Retrying.
+t=9.5s | LEFT 373mm avg 368 [364-373] sig 5.85 amb 0.06 n 94 err 0 drop 0 | CENTER LOST | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 94 err 0 drop 0
+t=10.0s | LEFT 369mm avg 369 [367-371] sig 5.83 amb 0.07 n 99 err 0 drop 0 | CENTER LOST | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.29 amb 0.03 n 99 err 0 drop 0
+  CENTER (J9) xshut_low=0 xshut_released=1 int_pin=1
+  CENTER (J9): NO_ACK - Nothing answers at 0x29. Check VIN, GND, SDA, SCL at this module.
+t=10.5s | LEFT 367mm avg 366 [364-372] sig 5.88 amb 0.07 n 104 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.18 amb 0.06 n 104 err 0 drop 0
+t=11.0s | LEFT 360mm avg 362 [360-365] sig 5.99 amb 0.06 n 109 err 0 drop 0 | CENTER NO_ACK | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.18 amb 0.07 n 109 err 0 drop 0
+t=11.5s | LEFT 362mm avg 362 [361-363] sig 5.99 amb 0.07 n 114 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.06 n 114 err 0 drop 0
+t=12.0s | LEFT 374mm avg 367 [364-374] sig 5.83 amb 0.06 n 120 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 119 err 0 drop 0
+  CENTER (J9) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  CENTER (J9): RUNNING
+t=12.6s | LEFT 362mm avg 366 [362-371] sig 6.05 amb 0.06 n 125 err 0 drop 0 | CENTER NO_DATA_YET | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.06 n 125 err 0 drop 0
+t=13.1s | LEFT 357mm avg 357 [355-360] sig 6.25 amb 0.07 n 131 err 0 drop 0 | CENTER 453mm avg 449 [446-453] sig 2.95 amb 0.10 n 31 err 14 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.18 amb 0.07 n 131 err 0 drop 0
+t=13.6s | LEFT 353mm avg 353 [350-355] sig 6.36 amb 0.07 n 136 err 0 drop 0 | CENTER 467mm avg 460 [455-467] sig 2.74 amb 0.10 n 36 err 14 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 136 err 0 drop 0
+t=14.1s | LEFT 366mm avg 358 [351-366] sig 5.80 amb 0.06 n 141 err 0 drop 0 | CENTER 460mm avg 461 [452-465] sig 2.85 amb 0.06 n 41 err 14 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 141 err 0 drop 0
+t=14.6s | LEFT 342mm avg 355 [342-365] sig 7.22 amb 0.05 n 146 err 0 drop 0 | CENTER 478mm avg 475 [470-480] sig 2.71 amb 0.04 n 46 err 14 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 146 err 0 drop 0
+t=15.1s | LEFT 337mm avg 335 [333-337] sig 8.07 amb 0.05 n 151 err 0 drop 0 | CENTER 514mm avg 496 [483-514] sig 2.15 amb 0.04 n 51 err 14 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.05 n 151 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): RUNNING
+t=15.6s | LEFT 321mm avg 330 [321-343] sig 9.00 amb 0.04 n 156 err 0 drop 0 | CENTER 510mm avg 514 [510-522] sig 2.08 amb 0.05 n 56 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.06 n 156 err 0 drop 0
+t=16.1s | LEFT 306mm avg 311 [306-317] sig 9.64 amb 0.05 n 161 err 0 drop 0 | CENTER 492mm avg 505 [492-513] sig 2.16 amb 0.03 n 62 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.25 amb 0.04 n 161 err 0 drop 0
+t=16.7s | LEFT 310mm avg 308 [304-311] sig 9.60 amb 0.05 n 166 err 0 drop 0 | CENTER 478mm avg 493 [478-502] sig 2.30 amb 0.03 n 67 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.06 n 166 err 0 drop 0
+t=17.2s | LEFT 305mm avg 306 [305-311] sig 9.67 amb 0.06 n 171 err 0 drop 0 | CENTER 479mm avg 482 [478-487] sig 2.34 amb 0.05 n 72 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.06 n 171 err 0 drop 0
+t=17.7s | LEFT 308mm avg 308 [306-311] sig 9.19 amb 0.06 n 176 err 0 drop 0 | CENTER 480mm avg 485 [480-494] sig 2.39 amb 0.06 n 77 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.19 amb 0.06 n 176 err 0 drop 0
+t=18.2s | LEFT 322mm avg 314 [309-322] sig 8.46 amb 0.06 n 181 err 0 drop 0 | CENTER 472mm avg 470 [468-473] sig 2.78 amb 0.07 n 82 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.06 n 181 err 0 drop 0
+t=18.7s | LEFT 332mm avg 327 [323-332] sig 7.96 amb 0.06 n 186 err 0 drop 0 | CENTER 482mm avg 479 [470-485] sig 2.54 amb 0.06 n 87 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 186 err 0 drop 0
+t=19.2s | LEFT 334mm avg 331 [329-334] sig 7.89 amb 0.05 n 191 err 0 drop 0 | CENTER 492mm avg 490 [485-497] sig 2.46 amb 0.06 n 93 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.15 amb 0.07 n 192 err 0 drop 0
+t=19.7s | LEFT 330mm avg 331 [327-334] sig 8.05 amb 0.04 n 196 err 0 drop 0 | CENTER 488mm avg 491 [488-496] sig 2.43 amb 0.05 n 98 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.25 amb 0.04 n 197 err 0 drop 0
+t=20.2s | LEFT 323mm avg 327 [323-331] sig 8.12 amb 0.06 n 201 err 0 drop 0 | CENTER 499mm avg 497 [490-504] sig 2.47 amb 0.04 n 103 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.23 amb 0.04 n 202 err 0 drop 0
+t=20.7s | LEFT 312mm avg 319 [312-324] sig 8.40 amb 0.06 n 207 err 0 drop 0 | CENTER 499mm avg 501 [499-508] sig 2.42 amb 0.06 n 108 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.05 n 207 err 0 drop 0
+t=21.2s | LEFT 324mm avg 308 [299-324] sig 7.21 amb 0.09 n 212 err 0 drop 0 | CENTER 477mm avg 491 [477-497] sig 2.80 amb 0.07 n 113 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.23 amb 0.07 n 212 err 0 drop 0
+t=21.7s | LEFT 326mm avg 327 [325-334] sig 8.13 amb 0.11 n 217 err 0 drop 0 | CENTER 376mm avg 398 [376-432] sig 5.73 amb 0.08 n 119 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.06 n 217 err 0 drop 0
+t=22.2s | LEFT 311mm avg 318 [311-324] sig 8.52 amb 0.12 n 222 err 0 drop 0 | CENTER 393mm avg 387 [375-393] sig 5.92 amb 0.09 n 124 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.07 n 222 err 0 drop 0
+t=22.7s | LEFT 313mm avg 313 [311-315] sig 8.71 amb 0.11 n 227 err 0 drop 0 | CENTER 395mm avg 388 [384-395] sig 5.74 amb 0.10 n 129 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.06 n 227 err 0 drop 0
+t=23.2s | LEFT 319mm avg 316 [313-319] sig 8.33 amb 0.11 n 232 err 0 drop 0 | CENTER 397mm avg 391 [388-397] sig 5.64 amb 0.09 n 134 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.22 amb 0.06 n 232 err 0 drop 0
+t=23.7s | LEFT 324mm avg 324 [323-325] sig 7.90 amb 0.11 n 237 err 0 drop 0 | CENTER 401mm avg 392 [389-401] sig 5.20 amb 0.08 n 139 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.28 amb 0.04 n 237 err 0 drop 0
+t=24.2s | LEFT 326mm avg 324 [323-326] sig 7.32 amb 0.09 n 242 err 0 drop 0 | CENTER 432mm avg 422 [410-432] sig 4.54 amb 0.08 n 144 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.25 amb 0.06 n 243 err 0 drop 0
+t=24.7s | LEFT 328mm avg 332 [328-337] sig 7.29 amb 0.10 n 247 err 0 drop 0 | CENTER 431mm avg 441 [431-450] sig 4.31 amb 0.08 n 150 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 248 err 0 drop 0
+t=25.2s | LEFT 337mm avg 333 [330-337] sig 7.11 amb 0.08 n 252 err 0 drop 0 | CENTER 424mm avg 419 [414-424] sig 4.33 amb 0.08 n 155 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 253 err 0 drop 0
+t=25.7s | LEFT 335mm avg 335 [333-339] sig 7.14 amb 0.09 n 257 err 0 drop 0 | CENTER 426mm avg 431 [426-440] sig 4.63 amb 0.07 n 160 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 258 err 0 drop 0
+t=26.2s | LEFT 335mm avg 330 [327-335] sig 6.88 amb 0.10 n 263 err 0 drop 0 | CENTER 420mm avg 420 [417-422] sig 4.57 amb 0.08 n 165 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.24 amb 0.05 n 263 err 0 drop 0
+t=26.7s | LEFT 335mm avg 339 [335-342] sig 7.04 amb 0.08 n 268 err 0 drop 0 | CENTER 440mm avg 434 [423-440] sig 3.97 amb 0.08 n 170 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 268 err 0 drop 0
+t=27.2s | LEFT 306mm avg 317 [306-330] sig 7.90 amb 0.10 n 273 err 0 drop 0 | CENTER 391mm avg 415 [391-443] sig 4.64 amb 0.09 n 176 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.07 n 273 err 0 drop 0
+t=27.7s | LEFT 271mm avg 286 [271-305] sig 9.60 amb 0.09 n 278 err 0 drop 0 | CENTER 341mm avg 358 [341-374] sig 5.60 amb 0.11 n 181 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 278 err 0 drop 0
+t=28.2s | LEFT 257mm avg 257 [250-268] sig 11.55 amb 0.09 n 283 err 0 drop 0 | CENTER 295mm avg 313 [295-332] sig 7.35 amb 0.12 n 186 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.22 amb 0.05 n 284 err 0 drop 0
+t=28.7s | LEFT 301mm avg 276 [259-301] sig 8.78 amb 0.09 n 288 err 0 drop 0 | CENTER 304mm avg 297 [294-304] sig 7.07 amb 0.09 n 191 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.17 amb 0.07 n 288 err 0 drop 0
+t=29.3s | LEFT 323mm avg 317 [307-323] sig 7.77 amb 0.08 n 293 err 0 drop 0 | CENTER 389mm avg 359 [329-389] sig 4.94 amb 0.09 n 196 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.06 n 294 err 0 drop 0
+t=29.8s | LEFT 296mm avg 308 [296-322] sig 8.71 amb 0.10 n 298 err 0 drop 0 | CENTER 370mm avg 388 [370-400] sig 5.36 amb 0.08 n 201 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.20 amb 0.07 n 299 err 0 drop 0
+t=30.3s | LEFT 279mm avg 289 [279-300] sig 9.85 amb 0.10 n 303 err 0 drop 0 | CENTER 336mm avg 352 [336-364] sig 5.71 amb 0.08 n 207 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.24 amb 0.06 n 304 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): RUNNING
+t=30.8s | LEFT 278mm avg 276 [275-278] sig 10.19 amb 0.10 n 308 err 0 drop 0 | CENTER 323mm avg 324 [319-334] sig 5.80 amb 0.07 n 212 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 309 err 0 drop 0
+t=31.3s | LEFT 273mm avg 273 [269-275] sig 9.96 amb 0.10 n 313 err 0 drop 0 | CENTER 322mm avg 321 [315-324] sig 5.48 amb 0.09 n 217 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 314 err 0 drop 0
+t=31.8s | LEFT 271mm avg 275 [271-279] sig 10.27 amb 0.11 n 318 err 0 drop 0 | CENTER 324mm avg 321 [319-324] sig 5.76 amb 0.07 n 222 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.07 n 319 err 0 drop 0
+t=32.3s | LEFT 280mm avg 274 [270-280] sig 9.71 amb 0.12 n 324 err 0 drop 0 | CENTER 321mm avg 322 [317-327] sig 5.63 amb 0.10 n 227 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.07 n 324 err 0 drop 0
+t=32.8s | LEFT 279mm avg 282 [279-288] sig 10.05 amb 0.10 n 329 err 0 drop 0 | CENTER 331mm avg 347 [330-369] sig 6.67 amb 0.10 n 233 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.15 amb 0.07 n 329 err 0 drop 0
+t=33.3s | LEFT 188mm avg 227 [188-262] sig 17.03 amb 0.11 n 334 err 0 drop 0 | CENTER 245mm avg 268 [245-307] sig 11.10 amb 0.11 n 238 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.05 n 334 err 0 drop 0
+t=33.8s | LEFT 153mm avg 163 [153-178] sig 20.96 amb 0.06 n 339 err 0 drop 0 | CENTER 221mm avg 228 [221-235] sig 15.32 amb 0.08 n 243 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.27 amb 0.04 n 339 err 0 drop 0
+t=34.3s | LEFT 148mm avg 149 [147-153] sig 21.36 amb 0.06 n 344 err 0 drop 0 | CENTER 208mm avg 210 [206-215] sig 17.47 amb 0.07 n 248 err 18 drop 1 | RIGHT 360mm avg 358 [343-368] sig 0.53 amb 0.05 n 345 err 0 drop 0
+t=34.8s | LEFT 189mm avg 168 [154-189] sig 19.03 amb 0.07 n 349 err 0 drop 0 | CENTER 230mm avg 219 [211-230] sig 13.17 amb 0.07 n 253 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.05 n 350 err 0 drop 0
+t=35.3s | LEFT 272mm avg 234 [200-272] sig 10.23 amb 0.09 n 354 err 0 drop 0 | CENTER 291mm avg 267 [243-291] sig 8.17 amb 0.08 n 258 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 355 err 0 drop 0
+t=35.8s | LEFT 366mm avg 328 [294-366] sig 6.50 amb 0.10 n 359 err 0 drop 0 | CENTER 413mm avg 362 [308-413] sig 4.78 amb 0.08 n 264 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 360 err 0 drop 0
+t=36.3s | LEFT 424mm avg 409 [383-424] sig 4.65 amb 0.10 n 364 err 0 drop 0 | CENTER 490mm avg 441 [420-490] sig 2.52 amb 0.08 n 269 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 365 err 0 drop 0
+t=36.8s | LEFT 458mm avg 451 [435-461] sig 3.85 amb 0.10 n 369 err 0 drop 0 | CENTER 723mm avg 640 [507-723] sig 0.78 amb 0.09 n 274 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.19 amb 0.07 n 370 err 0 drop 0
+t=37.3s | LEFT 440mm avg 446 [437-457] sig 4.44 amb 0.11 n 374 err 0 drop 0 | CENTER 586mm avg 635 [586-700] sig 1.37 amb 0.07 n 279 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.27 amb 0.06 n 375 err 0 drop 0
+t=37.8s | LEFT 439mm avg 431 [426-439] sig 4.29 amb 0.10 n 379 err 0 drop 0 | CENTER 603mm avg 583 [571-603] sig 1.25 amb 0.09 n 284 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 380 err 0 drop 0
+t=38.3s | LEFT 520mm avg 490 [453-520] sig 3.02 amb 0.12 n 384 err 0 drop 0 | CENTER 716mm avg 670 [632-716] sig 0.87 amb 0.11 n 289 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 385 err 0 drop 0
+t=38.8s | LEFT 447mm avg 495 [447-529] sig 2.33 amb 0.11 n 390 err 0 drop 0 | CENTER 527mm avg 663 [527-724] sig 2.35 amb 0.09 n 295 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 390 err 0 drop 0
+t=39.3s | LEFT 467mm avg 466 [454-485] sig 1.49 amb 0.07 n 395 err 0 drop 0 | CENTER 355mm avg 389 [355-456] sig 6.66 amb 0.10 n 300 err 18 drop 1 | RIGHT 568mm avg 542 [522-568] sig 1.33 amb 0.07 n 396 err 0 drop 0
+t=39.8s | LEFT 277mm avg 364 [277-442] sig 9.61 amb 0.10 n 400 err 0 drop 0 | CENTER 250mm avg 310 [250-343] sig 13.30 amb 0.12 n 305 err 18 drop 1 | RIGHT 873mm avg 775 [633-873] sig 0.33 amb 0.07 n 401 err 0 drop 0
+t=40.3s | LEFT 163mm avg 170 [150-228] sig 15.66 amb 0.07 n 405 err 0 drop 0 | CENTER 219mm avg 247 [219-270] sig 20.57 amb 0.10 n 310 err 18 drop 1 | RIGHT 212mm avg 212 [212-212] sig 1.27 amb 0.07 n 406 err 0 drop 0
+t=40.8s | LEFT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.09 amb 0.06 n 410 err 0 drop 0 | CENTER 142mm avg 174 [142-205] sig 19.98 amb 0.04 n 315 err 18 drop 1 | RIGHT 159mm avg 156 [139-175] sig 22.63 amb 0.04 n 411 err 0 drop 0
+t=41.3s | LEFT 1229mm avg 1229 [1229-1229] sig 0.32 amb 0.06 n 415 err 0 drop 0 | CENTER 979mm avg 598 [180-979] sig 0.49 amb 0.06 n 320 err 18 drop 1 | RIGHT 184mm avg 177 [164-184] sig 20.85 amb 0.06 n 416 err 0 drop 0
+t=41.8s | LEFT 968mm avg 1067 [968-1180] sig 0.50 amb 0.07 n 420 err 0 drop 0 | CENTER 308mm avg 621 [308-996] sig 1.72 amb 0.05 n 326 err 18 drop 1 | RIGHT 175mm avg 179 [175-184] sig 21.41 amb 0.07 n 421 err 0 drop 0
+t=42.3s | LEFT 644mm avg 732 [644-868] sig 1.11 amb 0.06 n 425 err 0 drop 0 | CENTER 237mm avg 258 [237-286] sig 4.13 amb 0.07 n 331 err 18 drop 1 | RIGHT 163mm avg 169 [163-176] sig 21.90 amb 0.04 n 426 err 0 drop 0
+t=42.8s | LEFT 544mm avg 551 [442-611] sig 1.49 amb 0.07 n 430 err 0 drop 0 | CENTER 266mm avg 278 [204-385] sig 6.04 amb 0.08 n 336 err 18 drop 1 | RIGHT 161mm avg 161 [157-164] sig 22.09 amb 0.06 n 431 err 0 drop 0
+t=43.3s | LEFT 324mm avg 480 [324-547] sig 5.21 amb 0.08 n 435 err 0 drop 0 | CENTER 191mm avg 189 [171-216] sig 20.79 amb 0.14 n 341 err 18 drop 1 | RIGHT 183mm avg 181 [167-194] sig 17.60 amb 0.16 n 436 err 0 drop 0
+t=43.8s | LEFT 255mm avg 272 [255-293] sig 8.98 amb 0.07 n 440 err 0 drop 0 | CENTER 223mm avg 218 [203-225] sig 20.59 amb 0.13 n 346 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.28 amb 0.08 n 441 err 0 drop 0
+t=44.3s | LEFT 250mm avg 249 [247-251] sig 9.14 amb 0.07 n 445 err 0 drop 0 | CENTER 216mm avg 218 [216-220] sig 20.73 amb 0.12 n 351 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.10 n 446 err 0 drop 0
+t=44.8s | LEFT 246mm avg 245 [243-248] sig 9.97 amb 0.05 n 450 err 0 drop 0 | CENTER 222mm avg 220 [218-222] sig 20.85 amb 0.12 n 356 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.08 n 451 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): RUNNING
+t=45.3s | LEFT 229mm avg 236 [229-241] sig 10.88 amb 0.07 n 455 err 0 drop 0 | CENTER 210mm avg 215 [210-220] sig 20.52 amb 0.10 n 362 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.08 n 456 err 0 drop 0
+t=45.8s | LEFT 226mm avg 228 [225-232] sig 10.40 amb 0.06 n 460 err 0 drop 0 | CENTER 186mm avg 197 [186-206] sig 21.73 amb 0.05 n 367 err 18 drop 1 | RIGHT 202mm avg 202 [202-202] sig 0.76 amb 0.07 n 461 err 0 drop 0
+t=46.4s | LEFT 241mm avg 240 [234-243] sig 8.70 amb 0.04 n 465 err 0 drop 0 | CENTER 172mm avg 176 [172-180] sig 22.07 amb 0.05 n 372 err 18 drop 1 | RIGHT 170mm avg 174 [166-186] sig 5.63 amb 0.07 n 467 err 0 drop 0
+t=46.9s | LEFT 236mm avg 232 [225-240] sig 9.75 amb 0.05 n 470 err 0 drop 0 | CENTER 174mm avg 168 [152-177] sig 22.27 amb 0.06 n 377 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.23 amb 0.07 n 472 err 0 drop 0
+t=47.4s | LEFT 251mm avg 244 [227-255] sig 8.64 amb 0.07 n 476 err 0 drop 0 | CENTER 195mm avg 184 [175-195] sig 20.91 amb 0.08 n 382 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.23 amb 0.07 n 477 err 0 drop 0
+t=47.9s | LEFT 229mm avg 239 [229-249] sig 10.46 amb 0.08 n 481 err 0 drop 0 | CENTER 197mm avg 198 [197-201] sig 21.17 amb 0.10 n 388 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.07 n 482 err 0 drop 0
+t=48.4s | LEFT 239mm avg 230 [223-239] sig 9.68 amb 0.11 n 486 err 0 drop 0 | CENTER 203mm avg 201 [199-203] sig 21.06 amb 0.09 n 393 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.24 amb 0.07 n 487 err 0 drop 0
+t=48.9s | LEFT 468mm avg 303 [253-468] sig 2.02 amb 0.07 n 491 err 0 drop 0 | CENTER 110mm avg 162 [110-205] sig 23.76 amb 0.03 n 398 err 18 drop 1 | RIGHT 176mm avg 211 [176-247] sig 20.48 amb 0.10 n 492 err 0 drop 0
+t=49.4s | LEFT 524mm avg 524 [522-527] sig 1.73 amb 0.07 n 496 err 0 drop 0 | CENTER 187mm avg 127 [92-187] sig 4.57 amb 0.10 n 403 err 18 drop 1 | RIGHT 53mm avg 67 [53-120] sig 23.63 amb 0.02 n 497 err 0 drop 0
+t=49.9s | LEFT 519mm avg 522 [519-525] sig 1.77 amb 0.06 n 501 err 0 drop 0 | CENTER 840mm avg 686 [277-922] sig 0.89 amb 0.07 n 408 err 18 drop 1 | RIGHT 46mm avg 49 [46-52] sig 26.08 amb 0.02 n 502 err 0 drop 0
+t=50.4s | LEFT 506mm avg 513 [506-520] sig 1.75 amb 0.06 n 506 err 0 drop 0 | CENTER 324mm avg 340 [264-479] sig 1.33 amb 0.07 n 413 err 18 drop 1 | RIGHT 40mm avg 40 [36-44] sig 27.50 amb 0.02 n 507 err 0 drop 0
+t=50.9s | LEFT 515mm avg 512 [508-515] sig 1.85 amb 0.05 n 511 err 0 drop 0 | CENTER 552mm avg 408 [352-552] sig 1.03 amb 0.06 n 419 err 18 drop 1 | RIGHT 34mm avg 35 [34-39] sig 28.99 amb 0.01 n 512 err 0 drop 0
+t=51.4s | LEFT 509mm avg 512 [509-518] sig 1.90 amb 0.05 n 516 err 0 drop 0 | CENTER 825mm avg 703 [562-825] sig 0.82 amb 0.06 n 424 err 18 drop 1 | RIGHT 38mm avg 36 [34-38] sig 28.63 amb 0.03 n 517 err 0 drop 0
+t=51.9s | LEFT 506mm avg 508 [501-512] sig 1.87 amb 0.06 n 521 err 0 drop 0 | CENTER 907mm avg 855 [792-907] sig 0.74 amb 0.06 n 429 err 18 drop 1 | RIGHT 39mm avg 38 [36-40] sig 28.86 amb 0.02 n 523 err 0 drop 0
+t=52.4s | LEFT 515mm avg 512 [507-519] sig 1.89 amb 0.06 n 526 err 0 drop 0 | CENTER 1034mm avg 984 [931-1034] sig 0.64 amb 0.06 n 434 err 18 drop 1 | RIGHT 40mm avg 38 [37-40] sig 26.67 amb 0.02 n 528 err 0 drop 0
+t=52.9s | LEFT 504mm avg 508 [504-512] sig 1.92 amb 0.05 n 531 err 0 drop 0 | CENTER 1089mm avg 1066 [1035-1089] sig 0.51 amb 0.07 n 439 err 18 drop 1 | RIGHT 31mm avg 32 [29-37] sig 27.46 amb 0.03 n 533 err 0 drop 0
+t=53.4s | LEFT 514mm avg 507 [501-514] sig 1.87 amb 0.07 n 536 err 0 drop 0 | CENTER 1113mm avg 1111 [1093-1127] sig 0.51 amb 0.07 n 444 err 18 drop 1 | RIGHT 38mm avg 35 [32-39] sig 28.87 amb 0.02 n 538 err 0 drop 0
+t=53.9s | LEFT 524mm avg 515 [511-524] sig 1.83 amb 0.06 n 541 err 0 drop 0 | CENTER 1136mm avg 1130 [1125-1136] sig 0.50 amb 0.07 n 450 err 18 drop 1 | RIGHT 44mm avg 41 [39-44] sig 25.72 amb 0.02 n 543 err 0 drop 0
+t=54.4s | LEFT 514mm avg 518 [514-524] sig 1.79 amb 0.07 n 547 err 0 drop 0 | CENTER 1124mm avg 1125 [1114-1132] sig 0.50 amb 0.07 n 455 err 18 drop 1 | RIGHT 38mm avg 41 [38-44] sig 28.75 amb 0.02 n 548 err 0 drop 0
+t=54.9s | LEFT 511mm avg 517 [511-522] sig 1.80 amb 0.06 n 552 err 0 drop 0 | CENTER 1129mm avg 1114 [1103-1129] sig 0.50 amb 0.07 n 460 err 18 drop 1 | RIGHT 34mm avg 35 [34-37] sig 30.67 amb 0.03 n 553 err 0 drop 0
+t=55.4s | LEFT 507mm avg 510 [507-518] sig 1.78 amb 0.06 n 557 err 0 drop 0 | CENTER 1095mm avg 1095 [1091-1098] sig 0.54 amb 0.06 n 465 err 18 drop 1 | RIGHT 30mm avg 31 [30-33] sig 26.34 amb 0.02 n 558 err 0 drop 0
+t=55.9s | LEFT 507mm avg 511 [505-515] sig 1.82 amb 0.04 n 562 err 0 drop 0 | CENTER 1094mm avg 1090 [1079-1099] sig 0.54 amb 0.07 n 470 err 18 drop 1 | RIGHT 28mm avg 28 [27-30] sig 22.39 amb 0.02 n 563 err 0 drop 0
+t=56.4s | LEFT 505mm avg 507 [503-513] sig 1.78 amb 0.07 n 567 err 0 drop 0 | CENTER 1086mm avg 1089 [1071-1112] sig 0.55 amb 0.07 n 475 err 18 drop 1 | RIGHT 31mm avg 30 [29-31] sig 18.35 amb 0.01 n 568 err 0 drop 0
+t=56.9s | LEFT 506mm avg 504 [495-510] sig 1.80 amb 0.07 n 572 err 0 drop 0 | CENTER 1105mm avg 1117 [1105-1139] sig 0.52 amb 0.07 n 481 err 18 drop 1 | RIGHT 36mm avg 33 [31-36] sig 26.85 amb 0.03 n 573 err 0 drop 0
+t=57.4s | LEFT 506mm avg 503 [493-508] sig 1.88 amb 0.07 n 577 err 0 drop 0 | CENTER 1114mm avg 1118 [1108-1125] sig 0.51 amb 0.07 n 486 err 18 drop 1 | RIGHT 50mm avg 42 [38-50] sig 24.04 amb 0.02 n 579 err 0 drop 0
+t=57.9s | LEFT 512mm avg 505 [500-512] sig 1.92 amb 0.06 n 582 err 0 drop 0 | CENTER 290mm avg 941 [290-1136] sig 2.07 amb 0.07 n 491 err 18 drop 1 | RIGHT 68mm avg 62 [56-68] sig 23.57 amb 0.02 n 584 err 0 drop 0
+t=58.4s | LEFT 265mm avg 465 [265-521] sig 6.39 amb 0.07 n 587 err 0 drop 0 | CENTER 84mm avg 121 [80-193] sig 22.71 amb 0.03 n 496 err 18 drop 1 | RIGHT 201mm avg 97 [51-201] sig 1.40 amb 0.06 n 589 err 0 drop 0
+t=58.9s | LEFT 154mm avg 165 [154-189] sig 21.09 amb 0.07 n 592 err 0 drop 0 | CENTER 184mm avg 148 [101-184] sig 20.22 amb 0.12 n 501 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.07 n 594 err 0 drop 0
+t=59.4s | LEFT 155mm avg 152 [151-155] sig 21.85 amb 0.05 n 597 err 0 drop 0 | CENTER 220mm avg 208 [195-220] sig 10.32 amb 0.11 n 506 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.23 amb 0.08 n 599 err 0 drop 0
+t=59.9s | LEFT 145mm avg 146 [144-148] sig 21.92 amb 0.07 n 602 err 0 drop 0 | CENTER 238mm avg 229 [218-238] sig 7.34 amb 0.10 n 512 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.07 n 604 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): RUNNING
+t=60.5s | LEFT 152mm avg 150 [145-153] sig 21.70 amb 0.06 n 608 err 0 drop 0 | CENTER 247mm avg 244 [239-247] sig 6.26 amb 0.10 n 517 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.07 n 609 err 0 drop 0
+t=61.0s | LEFT 165mm avg 160 [150-167] sig 21.17 amb 0.07 n 613 err 0 drop 0 | CENTER 222mm avg 237 [222-251] sig 10.42 amb 0.12 n 522 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.18 amb 0.09 n 614 err 0 drop 0
+t=61.5s | LEFT 178mm avg 170 [165-178] sig 17.86 amb 0.06 n 618 err 0 drop 0 | CENTER 183mm avg 202 [183-220] sig 21.35 amb 0.09 n 527 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.25 amb 0.07 n 619 err 0 drop 0
+t=62.0s | LEFT 219mm avg 202 [185-219] sig 12.75 amb 0.07 n 623 err 0 drop 0 | CENTER 204mm avg 189 [182-204] sig 20.29 amb 0.10 n 532 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.09 n 625 err 0 drop 0
+t=62.5s | LEFT 148mm avg 187 [148-211] sig 20.27 amb 0.10 n 628 err 0 drop 0 | CENTER 198mm avg 199 [193-206] sig 20.38 amb 0.12 n 538 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.10 n 630 err 0 drop 0
+t=63.0s | LEFT 234mm avg 223 [215-234] sig 13.13 amb 0.11 n 633 err 0 drop 0 | CENTER 119mm avg 149 [116-184] sig 21.64 amb 0.08 n 543 err 18 drop 1 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.22 amb 0.08 n 635 err 0 drop 0
+t=63.5s | LEFT 249mm avg 243 [236-249] sig 7.96 amb 0.07 n 638 err 0 drop 0 | CENTER 94mm avg 114 [94-132] sig 23.25 amb 0.03 n 548 err 18 drop 1 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.37 amb 0.07 n 640 err 0 drop 0
+t=64.0s | LEFT 675mm avg 555 [275-694] sig 0.89 amb 0.07 n 643 err 0 drop 0 | CENTER 173mm avg 125 [89-173] sig 16.00 amb 0.07 n 553 err 18 drop 1 | RIGHT 77mm avg 127 [77-195] sig 23.25 amb 0.02 n 645 err 0 drop 0
+t=64.5s | LEFT 695mm avg 687 [679-695] sig 0.89 amb 0.06 n 648 err 0 drop 0 | CENTER 1121mm avg 746 [215-1121] sig 0.51 amb 0.07 n 558 err 18 drop 1 | RIGHT 102mm avg 97 [94-102] sig 23.06 amb 0.02 n 650 err 0 drop 0
+t=65.0s | LEFT 691mm avg 693 [691-700] sig 0.85 amb 0.08 n 653 err 0 drop 0 | CENTER 1123mm avg 1117 [1099-1125] sig 0.50 amb 0.07 n 563 err 18 drop 1 | RIGHT 111mm avg 110 [105-115] sig 22.48 amb 0.03 n 655 err 0 drop 0
+t=65.5s | LEFT 678mm avg 689 [678-701] sig 0.89 amb 0.06 n 658 err 0 drop 0 | CENTER 1123mm avg 1121 [1113-1127] sig 0.49 amb 0.07 n 569 err 18 drop 1 | RIGHT 94mm avg 102 [94-112] sig 22.74 amb 0.02 n 660 err 0 drop 0
+t=66.0s | LEFT 684mm avg 678 [671-684] sig 0.95 amb 0.06 n 663 err 0 drop 0 | CENTER 1106mm avg 1111 [1106-1121] sig 0.52 amb 0.06 n 574 err 18 drop 1 | RIGHT 82mm avg 88 [82-96] sig 23.35 amb 0.02 n 665 err 0 drop 0
+t=66.5s | LEFT 674mm avg 676 [667-689] sig 0.96 amb 0.05 n 668 err 0 drop 0 | CENTER 1111mm avg 1108 [1090-1120] sig 0.50 amb 0.07 n 579 err 18 drop 1 | RIGHT 68mm avg 73 [68-80] sig 23.74 amb 0.02 n 670 err 0 drop 0
+t=67.0s | LEFT 697mm avg 684 [673-697] sig 0.88 amb 0.06 n 674 err 0 drop 0 | CENTER 1118mm avg 1110 [1099-1120] sig 0.57 amb 0.05 n 584 err 18 drop 1 | RIGHT 61mm avg 62 [61-66] sig 24.23 amb 0.02 n 675 err 0 drop 0
+t=67.5s | LEFT 710mm avg 690 [683-710] sig 0.85 amb 0.07 n 679 err 0 drop 0 | CENTER 1115mm avg 1115 [1109-1131] sig 0.53 amb 0.07 n 589 err 18 drop 1 | RIGHT 51mm avg 54 [50-59] sig 24.00 amb 0.02 n 681 err 0 drop 0
+t=68.0s | LEFT 686mm avg 686 [682-697] sig 0.89 amb 0.07 n 684 err 0 drop 0 | CENTER 1069mm avg 1074 [1055-1102] sig 0.59 amb 0.09 n 595 err 18 drop 1 | RIGHT 45mm avg 47 [45-49] sig 24.05 amb 0.02 n 686 err 0 drop 0
+t=68.5s | LEFT 669mm avg 679 [669-687] sig 0.92 amb 0.07 n 689 err 0 drop 0 | CENTER 1047mm avg 1041 [1024-1069] sig 0.60 amb 0.10 n 600 err 18 drop 1 | RIGHT 46mm avg 46 [44-49] sig 23.89 amb 0.02 n 691 err 0 drop 0
+t=69.0s | LEFT 659mm avg 663 [656-678] sig 0.95 amb 0.07 n 694 err 0 drop 0 | CENTER 1036mm avg 1048 [1036-1064] sig 0.65 amb 0.07 n 605 err 18 drop 1 | RIGHT 48mm avg 45 [43-48] sig 24.08 amb 0.02 n 696 err 0 drop 0
+t=69.5s | LEFT 667mm avg 666 [661-671] sig 0.98 amb 0.06 n 699 err 0 drop 0 | CENTER 1098mm avg 1068 [1033-1098] sig 0.53 amb 0.08 n 610 err 18 drop 1 | RIGHT 53mm avg 50 [49-53] sig 23.87 amb 0.02 n 701 err 0 drop 0
+t=70.0s | LEFT 680mm avg 674 [664-680] sig 0.87 amb 0.07 n 704 err 0 drop 0 | CENTER 1111mm avg 1108 [1102-1117] sig 0.54 amb 0.06 n 615 err 18 drop 1 | RIGHT 70mm avg 64 [57-70] sig 22.81 amb 0.03 n 706 err 0 drop 0
+t=70.5s | LEFT 681mm avg 677 [673-683] sig 0.95 amb 0.05 n 709 err 0 drop 0 | CENTER 1129mm avg 1120 [1111-1129] sig 0.47 amb 0.07 n 620 err 18 drop 1 | RIGHT 72mm avg 71 [69-74] sig 22.76 amb 0.03 n 711 err 0 drop 0
+t=71.0s | LEFT 678mm avg 673 [669-678] sig 0.92 amb 0.06 n 714 err 0 drop 0 | CENTER 1099mm avg 1119 [1099-1151] sig 0.50 amb 0.07 n 625 err 18 drop 1 | RIGHT 89mm avg 91 [79-103] sig 28.22 amb 0.03 n 716 err 0 drop 0
+t=71.5s | LEFT 668mm avg 673 [668-680] sig 0.90 amb 0.06 n 719 err 0 drop 0 | CENTER 663mm avg 846 [581-1118] sig 0.99 amb 0.07 n 631 err 18 drop 1 | RIGHT 163mm avg 131 [65-163] sig 22.00 amb 0.05 n 721 err 0 drop 0
+t=72.0s | LEFT 686mm avg 675 [663-686] sig 0.90 amb 0.06 n 724 err 0 drop 0 | CENTER 307mm avg 338 [299-401] sig 2.69 amb 0.08 n 636 err 18 drop 1 | RIGHT 185mm avg 173 [163-185] sig 21.10 amb 0.07 n 726 err 0 drop 0
+t=72.5s | LEFT 668mm avg 676 [668-688] sig 0.95 amb 0.06 n 729 err 0 drop 0 | CENTER 277mm avg 282 [275-297] sig 3.63 amb 0.08 n 641 err 18 drop 1 | RIGHT 184mm avg 186 [184-188] sig 20.64 amb 0.07 n 731 err 0 drop 0
+t=73.0s | LEFT 680mm avg 684 [680-692] sig 0.90 amb 0.07 n 734 err 0 drop 0 | CENTER 403mm avg 273 [169-403] sig 1.73 amb 0.07 n 646 err 18 drop 1 | RIGHT 163mm avg 177 [163-185] sig 21.87 amb 0.07 n 736 err 0 drop 0
+t=73.5s | LEFT 670mm avg 673 [670-679] sig 0.90 amb 0.07 n 739 err 0 drop 0 | CENTER 190mm avg 290 [190-389] sig 10.39 amb 0.07 n 651 err 18 drop 1 | RIGHT 101mm avg 126 [101-144] sig 24.11 amb 0.02 n 741 err 0 drop 0
+t=74.0s | LEFT 168mm avg 529 [168-676] sig 12.46 amb 0.06 n 744 err 0 drop 0 | CENTER 53mm avg 82 [53-126] sig 24.23 amb 0.02 n 656 err 18 drop 1 | RIGHT 80mm avg 74 [60-82] sig 22.85 amb 0.03 n 746 err 0 drop 0
+t=74.5s | LEFT 82mm avg 99 [82-127] sig 23.21 amb 0.03 n 749 err 0 drop 0 | CENTER 48mm avg 40 [33-48] sig 23.34 amb 0.02 n 662 err 18 drop 1 | RIGHT 138mm avg 117 [80-138] sig 20.50 amb 0.11 n 752 err 0 drop 0
+t=75.0s | LEFT 88mm avg 84 [82-88] sig 23.35 amb 0.02 n 754 err 0 drop 0 | CENTER 52mm avg 49 [47-52] sig 22.44 amb 0.02 n 667 err 18 drop 1 | RIGHT 145mm avg 143 [139-146] sig 18.13 amb 0.10 n 757 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): RUNNING
+t=75.5s | LEFT 86mm avg 87 [86-90] sig 22.90 amb 0.03 n 760 err 0 drop 0 | CENTER 50mm avg 51 [49-54] sig 23.18 amb 0.02 n 672 err 18 drop 1 | RIGHT 143mm avg 143 [142-144] sig 20.07 amb 0.07 n 762 err 0 drop 0
+t=76.0s | LEFT 84mm avg 86 [84-88] sig 22.74 amb 0.02 n 765 err 0 drop 0 | CENTER 45mm avg 46 [45-51] sig 22.16 amb 0.02 n 677 err 18 drop 1 | RIGHT 140mm avg 141 [140-143] sig 20.51 amb 0.07 n 767 err 0 drop 0
+t=76.6s | LEFT 87mm avg 84 [83-87] sig 22.56 amb 0.03 n 770 err 0 drop 0 | CENTER 53mm avg 49 [47-53] sig 21.78 amb 0.02 n 682 err 18 drop 1 | RIGHT 137mm avg 138 [137-141] sig 20.54 amb 0.08 n 772 err 0 drop 0
+t=77.1s | LEFT 81mm avg 80 [80-82] sig 23.06 amb 0.03 n 775 err 0 drop 0 | CENTER 57mm avg 54 [51-57] sig 24.10 amb 0.03 n 687 err 18 drop 1 | RIGHT 145mm avg 142 [139-145] sig 20.23 amb 0.08 n 777 err 0 drop 0
+t=77.6s | LEFT 137mm avg 112 [87-137] sig 21.20 amb 0.04 n 780 err 0 drop 0 | CENTER 53mm avg 49 [41-53] sig 23.23 amb 0.02 n 693 err 18 drop 1 | RIGHT 89mm avg 122 [89-141] sig 23.84 amb 0.03 n 782 err 0 drop 0
+t=78.1s | LEFT 679mm avg 477 [155-692] sig 0.89 amb 0.07 n 785 err 0 drop 0 | CENTER 110mm avg 76 [57-110] sig 21.25 amb 0.03 n 698 err 18 drop 1 | RIGHT 57mm avg 68 [57-77] sig 24.41 amb 0.03 n 787 err 0 drop 0
+t=78.6s | LEFT 691mm avg 687 [674-692] sig 0.87 amb 0.07 n 790 err 0 drop 0 | CENTER 1113mm avg 577 [136-1113] sig 0.53 amb 0.05 n 703 err 18 drop 1 | RIGHT 95mm avg 81 [70-95] sig 22.26 amb 0.02 n 792 err 0 drop 0
+t=79.1s | LEFT 691mm avg 684 [673-691] sig 0.96 amb 0.04 n 795 err 0 drop 0 | CENTER 1116mm avg 1122 [1113-1144] sig 0.53 amb 0.07 n 708 err 18 drop 1 | RIGHT 83mm avg 91 [83-98] sig 22.85 amb 0.02 n 798 err 0 drop 0
+t=79.6s | LEFT 672mm avg 675 [672-682] sig 0.92 amb 0.06 n 800 err 0 drop 0 | CENTER 709mm avg 1003 [709-1113] sig 0.92 amb 0.07 n 713 err 18 drop 1 | RIGHT 61mm avg 73 [61-84] sig 24.63 amb 0.02 n 803 err 0 drop 0
+t=80.1s | LEFT 665mm avg 668 [665-670] sig 0.90 amb 0.07 n 805 err 0 drop 0 | CENTER 93mm avg 180 [93-325] sig 25.75 amb 0.04 n 719 err 18 drop 1 | RIGHT 30mm avg 40 [30-52] sig 26.82 amb 0.02 n 808 err 0 drop 0
+t=80.6s | LEFT 663mm avg 677 [663-693] sig 0.96 amb 0.05 n 810 err 0 drop 0 | CENTER 36mm avg 50 [36-76] sig 29.10 amb 0.02 n 724 err 18 drop 1 | RIGHT 27mm avg 22 [19-27] sig 22.35 amb 0.02 n 813 err 0 drop 0
+t=81.1s | LEFT 660mm avg 672 [660-681] sig 0.95 amb 0.05 n 815 err 0 drop 0 | CENTER 42mm avg 39 [35-42] sig 24.87 amb 0.03 n 729 err 18 drop 1 | RIGHT 22mm avg 24 [21-29] sig 29.77 amb 0.02 n 818 err 0 drop 0
+t=81.6s | LEFT 679mm avg 672 [665-680] sig 0.95 amb 0.05 n 821 err 0 drop 0 | CENTER 36mm avg 41 [36-44] sig 25.25 amb 0.02 n 734 err 18 drop 1 | RIGHT 22mm avg 20 [19-22] sig 27.03 amb 0.01 n 823 err 0 drop 0
+t=82.1s | LEFT 669mm avg 670 [664-677] sig 0.92 amb 0.05 n 826 err 0 drop 0 | CENTER 38mm avg 38 [36-40] sig 27.46 amb 0.02 n 739 err 18 drop 1 | RIGHT 24mm avg 25 [22-29] sig 22.81 amb 0.02 n 828 err 0 drop 0
+t=82.6s | LEFT 677mm avg 671 [668-677] sig 0.92 amb 0.06 n 831 err 0 drop 0 | CENTER 38mm avg 38 [37-40] sig 27.35 amb 0.02 n 744 err 18 drop 1 | RIGHT 22mm avg 23 [21-27] sig 21.63 amb 0.01 n 833 err 0 drop 0
+t=83.1s | LEFT 682mm avg 675 [668-683] sig 0.88 amb 0.07 n 836 err 0 drop 0 | CENTER 37mm avg 38 [36-41] sig 25.25 amb 0.02 n 750 err 18 drop 1 | RIGHT 15mm avg 19 [15-21] sig 22.45 amb 0.01 n 838 err 0 drop 0
+t=83.6s | LEFT 697mm avg 684 [668-697] sig 0.92 amb 0.06 n 841 err 0 drop 0 | CENTER 40mm avg 37 [33-40] sig 23.95 amb 0.02 n 755 err 18 drop 1 | RIGHT 16mm avg 16 [14-19] sig 19.62 amb 0.01 n 843 err 0 drop 0
+t=84.1s | LEFT 687mm avg 695 [687-709] sig 0.92 amb 0.05 n 846 err 0 drop 0 | CENTER 36mm avg 38 [36-40] sig 24.79 amb 0.02 n 760 err 18 drop 1 | RIGHT 15mm avg 17 [15-22] sig 23.60 amb 0.01 n 848 err 0 drop 0
+t=84.6s | LEFT 686mm avg 682 [669-690] sig 0.90 amb 0.04 n 851 err 0 drop 0 | CENTER 36mm avg 35 [34-38] sig 25.21 amb 0.02 n 765 err 18 drop 1 | RIGHT 18mm avg 15 [11-18] sig 27.39 amb 0.02 n 853 err 0 drop 0
+t=85.1s | LEFT 683mm avg 679 [671-683] sig 0.82 amb 0.07 n 856 err 0 drop 0 | CENTER 35mm avg 34 [34-35] sig 25.37 amb 0.02 n 770 err 18 drop 1 | RIGHT 16mm avg 15 [14-20] sig 25.66 amb 0.02 n 859 err 0 drop 0
+t=85.6s | LEFT 673mm avg 680 [673-693] sig 0.89 amb 0.04 n 861 err 0 drop 0 | CENTER 36mm avg 35 [34-37] sig 25.25 amb 0.03 n 775 err 18 drop 1 | RIGHT 15mm avg 15 [15-17] sig 27.26 amb 0.02 n 864 err 0 drop 0
+t=86.1s | LEFT 666mm avg 667 [654-689] sig 0.79 amb 0.06 n 866 err 0 drop 0 | CENTER 37mm avg 37 [36-39] sig 25.60 amb 0.02 n 781 err 18 drop 1 | RIGHT 16mm avg 16 [15-18] sig 26.98 amb 0.02 n 869 err 0 drop 0
+t=86.6s | LEFT 690mm avg 682 [660-701] sig 0.60 amb 0.05 n 871 err 0 drop 0 | CENTER 65mm avg 52 [41-65] sig 22.84 amb 0.03 n 786 err 18 drop 1 | RIGHT 21mm avg 21 [18-25] sig 25.24 amb 0.02 n 874 err 0 drop 0
+t=87.1s | LEFT 784mm avg 756 [711-788] sig 0.42 amb 0.06 n 876 err 0 drop 0 | CENTER 754mm avg 260 [85-754] sig 0.89 amb 0.08 n 791 err 18 drop 1 | RIGHT 56mm avg 41 [26-56] sig 23.91 amb 0.01 n 879 err 0 drop 0
+t=87.6s | LEFT 774mm avg 794 [774-807] sig 0.42 amb 0.07 n 881 err 0 drop 0 | CENTER 1115mm avg 1108 [1079-1123] sig 0.46 amb 0.11 n 796 err 18 drop 1 | RIGHT 67mm avg 59 [56-67] sig 22.57 amb 0.02 n 884 err 0 drop 0
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 13s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 23s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 33s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 43s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] No data for 53s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] COM6: could not open port 'COM6': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+Reset flags: POWER NRST_PIN 
+Boot: vtor=00000000 syscfg=00000000 at0=20009000 at4=08000AC5 at3C=080000C1 acr=00040600 optr=FFFFFEAA  vectors OK
+Timer: csr=00010007 cvr=0000156B icsr=0400F000
+Starting timer...
+Timer OK (interrupt)
+Idle bus: SCL=1 SDA=1  (1 1 expected)
+Scan with all XSHUT low: none (expected)
+Starting sensors:
+  LEFT (J8) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  LEFT (J8): RUNNING
+  CENTER (J9) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  CENTER (J9): RUNNING
+  RIGHT (J12) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10 step=1 reg=0x13 i2c_error
+  RIGHT (J12): INIT_FAILED - The sensor answered, then setup failed. Suspect a loose wire, supply dip, or bad module.
+t=1.1s | LEFT 304mm avg 302 [298-305] sig 9.40 amb 0.07 n 7 err 0 drop 0 | CENTER 136mm avg 134 [112-142] sig 19.69 amb 0.07 n 7 err 0 drop 0 | RIGHT INIT_FAILED
+t=1.6s | LEFT 302mm avg 303 [302-307] sig 9.46 amb 0.06 n 12 err 0 drop 0 | CENTER 124mm avg 124 [124-126] sig 16.82 amb 0.07 n 12 err 0 drop 0 | RIGHT INIT_FAILED
+t=2.1s | LEFT 302mm avg 301 [298-304] sig 9.50 amb 0.05 n 17 err 0 drop 0 | CENTER 112mm avg 120 [112-126] sig 13.66 amb 0.07 n 17 err 0 drop 0 | RIGHT INIT_FAILED
+t=3.0s | LEFT 269mm avg 263 [198-302] sig 12.64 amb 0.06 n 23 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.16 amb 0.04 n 23 err 0 drop 0 | RIGHT INIT_FAILED
+t=3.5s | LEFT 259mm avg 260 [259-262] sig 13.07 amb 0.06 n 28 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.03 n 28 err 0 drop 0 | RIGHT INIT_FAILED
+t=4.0s | LEFT 255mm avg 257 [255-262] sig 13.31 amb 0.06 n 33 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.17 amb 0.04 n 33 err 0 drop 0 | RIGHT INIT_FAILED
+t=4.5s | LEFT 253mm avg 253 [252-255] sig 13.36 amb 0.06 n 38 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.15 amb 0.04 n 39 err 0 drop 0 | RIGHT INIT_FAILED
+t=5.4s | LEFT 252mm avg 254 [252-257] sig 13.46 amb 0.07 n 44 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.13 amb 0.08 n 44 err 0 drop 0 | RIGHT INIT_FAILED
+t=5.9s | LEFT 254mm avg 252 [248-254] sig 13.55 amb 0.05 n 49 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.14 amb 0.07 n 49 err 0 drop 0 | RIGHT INIT_FAILED
+t=6.4s | LEFT 256mm avg 259 [253-270] sig 13.24 amb 0.07 n 54 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.06 n 54 err 0 drop 0 | RIGHT INIT_FAILED
+t=6.9s | LEFT 66mm avg 101 [66-194] sig 23.00 amb 0.02 n 59 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.04 n 59 err 0 drop 0 | RIGHT INIT_FAILED
+t=7.8s | LEFT 53mm avg 55 [53-59] sig 23.08 amb 0.02 n 65 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.14 amb 0.05 n 65 err 0 drop 0 | RIGHT INIT_FAILED
+t=8.3s | LEFT 64mm avg 57 [54-64] sig 23.48 amb 0.02 n 71 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.11 amb 0.05 n 70 err 0 drop 0 | RIGHT INIT_FAILED
+t=8.8s | LEFT 21mm avg 40 [21-55] sig 31.36 amb 0.03 n 76 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.04 n 76 err 0 drop 0 | RIGHT INIT_FAILED
+t=9.3s | LEFT 17mm avg 19 [15-24] sig 27.48 amb 0.02 n 81 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.04 n 81 err 0 drop 0 | RIGHT INIT_FAILED
+t=10.2s | LEFT 49mm avg 28 [21-49] sig 17.20 amb 0.01 n 87 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 9) sig 0.34 amb 0.04 n 86 err 0 drop 0 | RIGHT INIT_FAILED
+t=10.7s | LEFT 306mm avg 305 [299-310] sig 9.28 amb 0.08 n 93 err 0 drop 0 | CENTER 81mm avg 104 [81-141] sig 23.42 amb 0.03 n 92 err 0 drop 0 | RIGHT INIT_FAILED
+t=11.2s | LEFT 290mm avg 295 [288-301] sig 10.02 amb 0.06 n 98 err 0 drop 0 | CENTER 54mm avg 61 [54-75] sig 25.24 amb 0.02 n 97 err 0 drop 0 | RIGHT INIT_FAILED
+t=11.7s | LEFT 279mm avg 287 [279-290] sig 10.52 amb 0.05 n 103 err 0 drop 0 | CENTER 51mm avg 54 [51-56] sig 23.54 amb 0.01 n 102 err 0 drop 0 | RIGHT INIT_FAILED
+t=12.5s | LEFT 251mm avg 263 [251-273] sig 11.92 amb 0.05 n 109 err 0 drop 0 | CENTER 30mm avg 38 [30-43] sig 27.82 amb 0.02 n 108 err 0 drop 0 | RIGHT INIT_FAILED
+t=13.0s | LEFT 247mm avg 247 [247-248] sig 12.07 amb 0.06 n 114 err 0 drop 0 | CENTER 28mm avg 29 [28-31] sig 26.94 amb 0.02 n 113 err 0 drop 0 | RIGHT INIT_FAILED
+t=13.5s | LEFT 281mm avg 261 [251-281] sig 10.55 amb 0.05 n 119 err 0 drop 0 | CENTER 29mm avg 26 [24-29] sig 22.40 amb 0.02 n 118 err 0 drop 0 | RIGHT INIT_FAILED
+t=14.1s | LEFT 317mm avg 312 [298-324] sig 8.41 amb 0.06 n 124 err 0 drop 0 | CENTER 40mm avg 60 [37-90] sig 27.14 amb 0.02 n 124 err 0 drop 0 | RIGHT INIT_FAILED
+t=14.9s | LEFT 279mm avg 257 [229-279] sig 9.82 amb 0.07 n 130 err 0 drop 0 | CENTER 22mm avg 26 [21-32] sig 23.34 amb 0.01 n 129 err 0 drop 0 | RIGHT INIT_FAILED
+t=15.4s | LEFT 316mm avg 297 [276-316] sig 8.64 amb 0.06 n 136 err 0 drop 0 | CENTER 20mm avg 19 [18-22] sig 21.71 amb 0.02 n 135 err 0 drop 0 | RIGHT INIT_FAILED
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): INIT_FAILED - The sensor answered, then setup failed. Suspect a loose wire, supply dip, or bad module.
+t=15.9s | LEFT 387mm avg 319 [238-387] sig 5.38 amb 0.05 n 141 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.17 amb 0.05 n 140 err 0 drop 0 | RIGHT INIT_FAILED
+t=16.4s | LEFT 358mm avg 366 [354-383] sig 6.10 amb 0.06 n 146 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.14 amb 0.06 n 145 err 0 drop 0 | RIGHT INIT_FAILED
+t=17.3s | LEFT 338mm avg 346 [338-355] sig 5.78 amb 0.06 n 152 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.04 n 151 err 0 drop 0 | RIGHT INIT_FAILED
+t=17.8s | LEFT 337mm avg 336 [332-342] sig 5.67 amb 0.05 n 157 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.14 amb 0.05 n 156 err 0 drop 0 | RIGHT INIT_FAILED
+t=18.3s | LEFT 339mm avg 338 [336-341] sig 5.89 amb 0.06 n 162 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.14 amb 0.04 n 161 err 0 drop 0 | RIGHT INIT_FAILED
+t=18.8s | LEFT 329mm avg 337 [329-342] sig 8.04 amb 0.06 n 167 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.18 amb 0.04 n 167 err 0 drop 0 | RIGHT INIT_FAILED
+t=19.7s | LEFT 124mm avg 209 [124-294] sig 23.38 amb 0.03 n 173 err 0 drop 0 | CENTER 194mm avg 166 [127-194] sig 20.75 amb 0.04 n 172 err 0 drop 0 | RIGHT INIT_FAILED
+t=20.2s | LEFT 144mm avg 134 [125-144] sig 22.81 amb 0.03 n 178 err 0 drop 0 | CENTER 211mm avg 201 [195-211] sig 18.01 amb 0.07 n 178 err 0 drop 0 | RIGHT INIT_FAILED
+t=20.7s | LEFT 120mm avg 139 [120-151] sig 23.23 amb 0.04 n 183 err 0 drop 0 | CENTER 173mm avg 188 [173-208] sig 21.99 amb 0.04 n 183 err 0 drop 0 | RIGHT INIT_FAILED
+t=21.2s | LEFT 142mm avg 127 [119-142] sig 22.13 amb 0.05 n 188 err 0 drop 0 | CENTER 229mm avg 200 [174-229] sig 14.93 amb 0.07 n 188 err 0 drop 0 | RIGHT INIT_FAILED
+t=22.1s | LEFT 241mm avg 187 [154-241] sig 12.47 amb 0.05 n 194 err 0 drop 0 | CENTER 324mm avg 278 [243-324] sig 9.26 amb 0.06 n 194 err 0 drop 0 | RIGHT INIT_FAILED
+t=22.6s | LEFT 236mm avg 197 [175-236] sig 14.60 amb 0.07 n 199 err 0 drop 0 | CENTER 273mm avg 232 [192-273] sig 11.26 amb 0.04 n 199 err 0 drop 0 | RIGHT INIT_FAILED
+t=23.1s | LEFT 201mm avg 234 [201-251] sig 19.50 amb 0.07 n 204 err 0 drop 0 | CENTER 242mm avg 268 [242-281] sig 14.45 amb 0.05 n 204 err 0 drop 0 | RIGHT INIT_FAILED
+t=23.6s | LEFT 123mm avg 145 [123-176] sig 22.95 amb 0.02 n 209 err 0 drop 0 | CENTER 171mm avg 196 [171-225] sig 22.53 amb 0.04 n 209 err 0 drop 0 | RIGHT INIT_FAILED
+t=24.4s | LEFT 173mm avg 130 [120-173] sig 21.42 amb 0.04 n 215 err 0 drop 0 | CENTER 153mm avg 150 [139-160] sig 22.06 amb 0.03 n 215 err 0 drop 0 | RIGHT INIT_FAILED
+t=24.9s | LEFT 146mm avg 155 [146-166] sig 22.50 amb 0.04 n 220 err 0 drop 0 | CENTER 138mm avg 142 [138-153] sig 22.60 amb 0.02 n 220 err 0 drop 0 | RIGHT INIT_FAILED
+t=25.5s | LEFT 139mm avg 139 [136-142] sig 21.88 amb 0.03 n 225 err 0 drop 0 | CENTER 130mm avg 129 [126-135] sig 22.96 amb 0.03 n 226 err 0 drop 0 | RIGHT INIT_FAILED
+t=26.0s | LEFT 145mm avg 144 [142-145] sig 21.31 amb 0.05 n 230 err 0 drop 0 | CENTER 134mm avg 133 [132-135] sig 22.90 amb 0.04 n 231 err 0 drop 0 | RIGHT INIT_FAILED
+t=26.8s | LEFT 163mm avg 151 [146-163] sig 21.96 amb 0.05 n 236 err 0 drop 0 | CENTER 140mm avg 136 [133-140] sig 21.72 amb 0.04 n 237 err 0 drop 0 | RIGHT INIT_FAILED
+t=27.3s | LEFT 199mm avg 182 [164-199] sig 20.32 amb 0.06 n 241 err 0 drop 0 | CENTER 157mm avg 152 [147-157] sig 21.32 amb 0.06 n 242 err 0 drop 0 | RIGHT INIT_FAILED
+t=27.8s | LEFT 213mm avg 209 [206-213] sig 19.39 amb 0.05 n 246 err 0 drop 0 | CENTER 176mm avg 176 [163-193] sig 22.15 amb 0.06 n 247 err 0 drop 0 | RIGHT INIT_FAILED
+t=28.3s | LEFT 84mm avg 148 [84-238] sig 23.64 amb 0.02 n 251 err 0 drop 0 | CENTER 142mm avg 163 [131-192] sig 23.55 amb 0.03 n 252 err 0 drop 0 | RIGHT INIT_FAILED
+t=29.2s | LEFT 130mm avg 86 [43-130] sig 22.28 amb 0.04 n 257 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.14 amb 0.05 n 258 err 0 drop 0 | RIGHT INIT_FAILED
+t=29.7s | LEFT 141mm avg 140 [137-143] sig 21.85 amb 0.03 n 262 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.04 n 263 err 0 drop 0 | RIGHT INIT_FAILED
+t=30.2s | LEFT 142mm avg 143 [140-146] sig 22.11 amb 0.03 n 267 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.16 amb 0.05 n 269 err 0 drop 0 | RIGHT INIT_FAILED
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): INIT_FAILED - The sensor answered, then setup failed. Suspect a loose wire, supply dip, or bad module.
+t=30.7s | LEFT 138mm avg 135 [132-138] sig 22.30 amb 0.04 n 272 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.04 n 274 err 0 drop 0 | RIGHT INIT_FAILED
+t=31.6s | LEFT 142mm avg 137 [135-142] sig 21.80 amb 0.04 n 278 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.16 amb 0.06 n 280 err 0 drop 0 | RIGHT INIT_FAILED
+t=32.1s | LEFT 140mm avg 137 [136-140] sig 21.67 amb 0.03 n 283 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.16 amb 0.05 n 285 err 0 drop 0 | RIGHT INIT_FAILED
+t=32.6s | LEFT 139mm avg 137 [135-139] sig 22.46 amb 0.04 n 288 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.04 n 290 err 0 drop 0 | RIGHT INIT_FAILED
+t=33.1s | LEFT 135mm avg 137 [135-140] sig 21.85 amb 0.03 n 293 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.18 amb 0.04 n 295 err 0 drop 0 | RIGHT INIT_FAILED
+t=34.0s | LEFT 169mm avg 142 [135-169] sig 17.12 amb 0.07 n 299 err 0 drop 0 | CENTER NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.04 n 301 err 0 drop 0 | RIGHT INIT_FAILED
+t=34.5s | LEFT 218mm avg 196 [185-218] sig 16.32 amb 0.06 n 304 err 0 drop 0 | CENTER OUT_OF_RANGE(raw 8190,st 6) sig 0.21 amb 0.03 n 306 err 0 drop 0 | RIGHT INIT_FAILED
+t=35.0s | LEFT 299mm avg 300 [245-332] sig 9.71 amb 0.06 n 309 err 0 drop 0 | CENTER 404mm avg 279 [155-404] sig 0.58 amb 0.04 n 312 err 0 drop 0 | RIGHT INIT_FAILED
+t=35.5s | LEFT 240mm avg 259 [240-279] sig 15.25 amb 0.07 n 314 err 0 drop 0 | CENTER 296mm avg 331 [296-363] sig 7.02 amb 0.07 n 317 err 0 drop 0 | RIGHT INIT_FAILED
+t=36.3s | LEFT 91mm avg 178 [91-224] sig 23.14 amb 0.03 n 320 err 0 drop 0 | CENTER 118mm avg 219 [118-276] sig 24.12 amb 0.04 n 323 err 0 drop 0 | RIGHT INIT_FAILED
+t=36.9s | LEFT 79mm avg 87 [79-95] sig 22.58 amb 0.03 n 325 err 0 drop 0 | CENTER 115mm avg 113 [111-115] sig 21.89 amb 0.04 n 328 err 0 drop 0 | RIGHT INIT_FAILED
+t=37.4s | LEFT 122mm avg 104 [85-122] sig 22.44 amb 0.03 n 330 err 0 drop 0 | CENTER 173mm avg 167 [159-173] sig 21.97 amb 0.05 n 333 err 0 drop 0 | RIGHT INIT_FAILED
+t=37.9s | LEFT 138mm avg 135 [133-138] sig 22.50 amb 0.02 n 335 err 0 drop 0 | CENTER 140mm avg 151 [140-167] sig 22.85 amb 0.03 n 338 err 0 drop 0 | RIGHT INIT_FAILED
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+[monitor] No data for 3s. The port is open, so the USB adapter works. Check: board power (D3 lit, TP6 about 3.37 V to TP5), J4-1 to adapter GND, J4-2 to adapter RX, HEX flashed with Verify + Run, then press SW1.
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+Reset flags: POWER NRST_PIN 
+Boot: vtor=00000000 syscfg=00000000 at0=20009000 at4=08000AC5 at3C=080000C1 acr=00040600 optr=FFFFFEAA  vectors OK
+Timer: csr=00010007 cvr=0000156B icsr=0400F000
+Starting timer...
+Timer OK (interrupt)
+Idle bus: SCL=1 SDA=1  (1 1 expected)
+Scan with all XSHUT low: none (expected)
+Starting sensors:
+  LEFT (J8) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  LEFT (J8): RUNNING
+  CENTER (J9) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  CENTER (J9): RUNNING
+  RIGHT (J12) xshut_low=0 xshut_released=1 int_pin=1 id=0xEE 0xAA 0x10
+  RIGHT (J12): RUNNING
+t=0.8s | LEFT 339mm avg 339 [336-342] sig 7.89 amb 0.11 n 6 err 0 drop 0 | CENTER 343mm avg 345 [343-348] sig 7.03 amb 0.10 n 7 err 0 drop 0 | RIGHT 351mm avg 364 [351-373] sig 0.53 amb 0.06 n 5 err 0 drop 0
+t=1.3s | LEFT 339mm avg 340 [337-345] sig 7.91 amb 0.10 n 11 err 0 drop 0 | CENTER 345mm avg 345 [343-349] sig 7.10 amb 0.07 n 12 err 0 drop 0 | RIGHT 332mm avg 357 [332-385] sig 0.78 amb 0.05 n 10 err 0 drop 0
+t=1.8s | LEFT 334mm avg 339 [334-342] sig 8.03 amb 0.07 n 16 err 0 drop 0 | CENTER 292mm avg 325 [292-345] sig 7.60 amb 0.07 n 17 err 0 drop 0 | RIGHT 306mm avg 325 [301-348] sig 0.89 amb 0.04 n 16 err 0 drop 0
+t=2.3s | LEFT 338mm avg 338 [338-339] sig 7.86 amb 0.05 n 21 err 0 drop 0 | CENTER 298mm avg 322 [298-341] sig 7.07 amb 0.07 n 22 err 0 drop 0 | RIGHT 102mm avg 116 [102-135] sig 23.44 amb 0.04 n 21 err 0 drop 0
+t=2.8s | LEFT 320mm avg 330 [320-336] sig 8.46 amb 0.04 n 26 err 0 drop 0 | CENTER 213mm avg 246 [213-277] sig 11.57 amb 0.06 n 27 err 0 drop 0 | RIGHT 47mm avg 66 [47-88] sig 24.64 amb 0.02 n 26 err 0 drop 0
+t=3.4s | LEFT 320mm avg 321 [320-323] sig 8.57 amb 0.06 n 31 err 0 drop 0 | CENTER 167mm avg 189 [167-206] sig 15.75 amb 0.06 n 32 err 0 drop 0 | RIGHT 33mm avg 39 [33-47] sig 26.19 amb 0.01 n 31 err 0 drop 0
+t=3.9s | LEFT 325mm avg 322 [321-326] sig 8.46 amb 0.06 n 36 err 0 drop 0 | CENTER 109mm avg 128 [109-153] sig 22.35 amb 0.03 n 38 err 0 drop 0 | RIGHT 28mm avg 30 [28-33] sig 26.80 amb 0.02 n 36 err 0 drop 0
+t=4.4s | LEFT 327mm avg 325 [322-327] sig 8.40 amb 0.06 n 41 err 0 drop 0 | CENTER 127mm avg 111 [105-127] sig 20.71 amb 0.04 n 43 err 0 drop 0 | RIGHT 27mm avg 26 [26-28] sig 27.17 amb 0.02 n 41 err 0 drop 0
+t=4.9s | LEFT 341mm avg 331 [324-341] sig 8.00 amb 0.04 n 46 err 0 drop 0 | CENTER 451mm avg 285 [178-451] sig 2.79 amb 0.08 n 48 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.14 amb 0.08 n 46 err 0 drop 0
+t=5.4s | LEFT 329mm avg 319 [304-329] sig 7.68 amb 0.06 n 51 err 0 drop 0 | CENTER 429mm avg 434 [422-464] sig 3.32 amb 0.08 n 53 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.19 amb 0.07 n 51 err 0 drop 0
+t=5.9s | LEFT 328mm avg 329 [328-331] sig 7.82 amb 0.07 n 56 err 0 drop 0 | CENTER 448mm avg 449 [448-453] sig 2.95 amb 0.11 n 58 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.16 amb 0.08 n 56 err 0 drop 0
+t=6.4s | LEFT 354mm avg 322 [275-354] sig 7.55 amb 0.07 n 61 err 0 drop 0 | CENTER 428mm avg 445 [428-452] sig 2.91 amb 0.09 n 63 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.08 n 61 err 0 drop 0
+t=6.9s | LEFT 356mm avg 354 [350-358] sig 7.24 amb 0.07 n 66 err 0 drop 0 | CENTER 381mm avg 298 [242-381] sig 3.82 amb 0.11 n 69 err 0 drop 0 | RIGHT 210mm avg 210 [210-210] sig 10.20 amb 0.09 n 66 err 0 drop 0
+t=7.4s | LEFT 353mm avg 353 [351-355] sig 7.49 amb 0.06 n 71 err 0 drop 0 | CENTER 373mm avg 375 [371-379] sig 4.27 amb 0.09 n 74 err 0 drop 0 | RIGHT 277mm avg 265 [224-289] sig 2.37 amb 0.09 n 71 err 0 drop 0
+t=7.9s | LEFT 351mm avg 348 [344-352] sig 7.57 amb 0.07 n 77 err 0 drop 0 | CENTER 343mm avg 365 [343-377] sig 6.57 amb 0.09 n 79 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 77 err 0 drop 0
+t=8.4s | LEFT 337mm avg 343 [337-352] sig 8.41 amb 0.05 n 82 err 0 drop 0 | CENTER 335mm avg 272 [163-335] sig 7.78 amb 0.08 n 84 err 0 drop 0 | RIGHT 143mm avg 143 [143-143] sig 0.56 amb 0.08 n 82 err 0 drop 0
+t=8.9s | LEFT 270mm avg 292 [207-340] sig 7.09 amb 0.05 n 87 err 0 drop 0 | CENTER 355mm avg 310 [250-355] sig 7.80 amb 0.07 n 89 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 87 err 0 drop 0
+t=9.4s | LEFT 237mm avg 266 [237-292] sig 7.92 amb 0.06 n 92 err 0 drop 0 | CENTER 376mm avg 372 [363-383] sig 5.74 amb 0.09 n 95 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 92 err 0 drop 0
+t=9.9s | LEFT 176mm avg 190 [166-226] sig 14.39 amb 0.07 n 97 err 0 drop 0 | CENTER 349mm avg 364 [349-375] sig 7.21 amb 0.07 n 100 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.18 amb 0.07 n 97 err 0 drop 0
+t=10.4s | LEFT 213mm avg 210 [162-245] sig 11.03 amb 0.07 n 102 err 0 drop 0 | CENTER 300mm avg 320 [300-346] sig 10.21 amb 0.10 n 105 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.20 amb 0.07 n 102 err 0 drop 0
+t=10.9s | LEFT 326mm avg 277 [194-326] sig 8.49 amb 0.10 n 107 err 0 drop 0 | CENTER 306mm avg 272 [214-306] sig 8.71 amb 0.10 n 110 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.17 amb 0.07 n 107 err 0 drop 0
+t=11.4s | LEFT 319mm avg 323 [319-331] sig 9.05 amb 0.08 n 112 err 0 drop 0 | CENTER 334mm avg 344 [334-356] sig 7.92 amb 0.11 n 115 err 0 drop 0 | RIGHT 226mm avg 232 [226-239] sig 0.98 amb 0.08 n 112 err 0 drop 0
+t=11.9s | LEFT 310mm avg 312 [309-315] sig 9.52 amb 0.07 n 117 err 0 drop 0 | CENTER 326mm avg 326 [324-329] sig 8.35 amb 0.08 n 120 err 0 drop 0 | RIGHT 209mm avg 211 [202-221] sig 2.96 amb 0.07 n 117 err 0 drop 0
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=8.9s | LEFT 227mm avg 183 [153-227] sig 10.46 amb 0.05 n 88 err 0 drop 0 | CENTER NO_ACK | RIGHT 207mm avg 203 [199-207] sig 10.11 amb 0.05 n 88 err 0 drop 0
+t=9.4s | LEFT 273mm avg 274 [258-294] sig 6.93 amb 0.05 n 93 err 0 drop 0 | CENTER NO_ACK | RIGHT 203mm avg 208 [203-213] sig 10.75 amb 0.06 n 93 err 0 drop 0
+t=9.9s | LEFT 355mm avg 310 [271-355] sig 5.82 amb 0.05 n 98 err 0 drop 0 | CENTER NO_ACK | RIGHT 198mm avg 201 [198-205] sig 12.19 amb 0.07 n 98 err 0 drop 0
+t=10.4s | LEFT 389mm avg 378 [353-401] sig 5.83 amb 0.05 n 103 err 0 drop 0 | CENTER NO_ACK | RIGHT 191mm avg 191 [190-195] sig 13.67 amb 0.06 n 103 err 0 drop 0
+t=11.0s | LEFT 392mm avg 371 [310-392] sig 5.85 amb 0.04 n 109 err 0 drop 0 | CENTER NO_ACK | RIGHT 169mm avg 186 [169-194] sig 17.40 amb 0.06 n 108 err 0 drop 0
+t=11.5s | LEFT 398mm avg 396 [394-398] sig 5.67 amb 0.05 n 114 err 0 drop 0 | CENTER NO_ACK | RIGHT 55mm avg 78 [55-92] sig 25.80 amb 0.02 n 114 err 0 drop 0
+t=12.0s | LEFT 395mm avg 397 [394-401] sig 5.71 amb 0.04 n 119 err 0 drop 0 | CENTER NO_ACK | RIGHT 40mm avg 42 [40-46] sig 24.84 amb 0.03 n 119 err 0 drop 0
+t=12.5s | LEFT 395mm avg 394 [392-395] sig 5.77 amb 0.04 n 124 err 0 drop 0 | CENTER NO_ACK | RIGHT 43mm avg 41 [39-44] sig 23.50 amb 0.02 n 124 err 0 drop 0
+t=13.0s | LEFT 395mm avg 396 [393-401] sig 5.71 amb 0.04 n 129 err 0 drop 0 | CENTER NO_ACK | RIGHT 37mm avg 39 [37-42] sig 24.53 amb 0.02 n 129 err 0 drop 0
+t=13.5s | LEFT 399mm avg 397 [390-399] sig 5.64 amb 0.06 n 134 err 0 drop 0 | CENTER NO_ACK | RIGHT 35mm avg 38 [35-42] sig 26.17 amb 0.02 n 134 err 0 drop 0
+t=14.0s | LEFT 401mm avg 397 [391-401] sig 5.71 amb 0.05 n 139 err 0 drop 0 | CENTER NO_ACK | RIGHT 31mm avg 34 [31-36] sig 25.56 amb 0.02 n 139 err 0 drop 0
+t=14.5s | LEFT 394mm avg 394 [391-397] sig 5.77 amb 0.03 n 145 err 0 drop 0 | CENTER NO_ACK | RIGHT 36mm avg 34 [31-36] sig 24.66 amb 0.03 n 144 err 0 drop 0
+t=15.0s | LEFT 395mm avg 396 [391-400] sig 5.79 amb 0.05 n 150 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.24 amb 0.06 n 150 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): NO_ACK - Nothing answers at 0x29. Check VIN, GND, SDA, SCL at this module.
+  RIGHT (J12): RUNNING
+t=15.5s | LEFT 281mm avg 312 [279-390] sig 6.80 amb 0.04 n 155 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 155 err 0 drop 0
+t=16.0s | LEFT 218mm avg 305 [218-367] sig 7.97 amb 0.05 n 160 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 160 err 0 drop 0
+t=16.5s | LEFT 126mm avg 130 [103-142] sig 20.29 amb 0.07 n 165 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 165 err 0 drop 0
+t=17.1s | LEFT 128mm avg 116 [107-128] sig 16.59 amb 0.06 n 170 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.07 n 170 err 0 drop 0
+t=17.6s | LEFT 326mm avg 258 [75-339] sig 4.98 amb 0.03 n 175 err 0 drop 0 | CENTER NO_ACK | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.21 amb 0.06 n 175 err 0 drop 0
+t=18.1s | LEFT 396mm avg 383 [357-399] sig 5.27 amb 0.04 n 180 err 0 drop 0 | CENTER NO_ACK | RIGHT 218mm avg 237 [218-261] sig 4.21 amb 0.07 n 180 err 0 drop 0
+t=18.6s | LEFT 432mm avg 419 [390-436] sig 4.84 amb 0.04 n 186 err 0 drop 0 | CENTER NO_ACK | RIGHT 198mm avg 201 [189-210] sig 5.94 amb 0.06 n 186 err 0 drop 0
+t=19.1s | LEFT 382mm avg 390 [377-413] sig 5.72 amb 0.04 n 191 err 0 drop 0 | CENTER NO_ACK | RIGHT 195mm avg 196 [193-199] sig 6.24 amb 0.05 n 191 err 0 drop 0
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...
+[monitor] Connected to COM6. Now power on the board or press SW1.
+t=13.4s | LEFT 444mm avg 446 [444-449] sig 4.74 amb 0.03 n 132 err 0 drop 0 | CENTER 213mm avg 325 [213-373] sig 14.17 amb 0.05 n 136 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.47 amb 0.03 n 132 err 0 drop 0
+t=13.9s | LEFT 434mm avg 418 [346-440] sig 5.10 amb 0.05 n 137 err 0 drop 0 | CENTER 353mm avg 323 [202-364] sig 7.84 amb 0.05 n 141 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.29 amb 0.04 n 138 err 0 drop 0
+t=14.4s | LEFT 417mm avg 421 [417-425] sig 5.26 amb 0.05 n 142 err 0 drop 0 | CENTER 342mm avg 343 [340-345] sig 7.92 amb 0.05 n 146 err 0 drop 0 | RIGHT NO_TARGET_OR_WEAK(raw 8191,st 4) sig 0.24 amb 0.04 n 143 err 0 drop 0
+t=14.9s | LEFT 417mm avg 238 [73-417] sig 5.20 amb 0.05 n 148 err 0 drop 0 | CENTER 178mm avg 241 [178-336] sig 13.39 amb 0.06 n 151 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.27 amb 0.04 n 148 err 0 drop 0
+
+=== MOPBOT TOF DIAG v2, 115200 8N1, TX only, motors/pump off ===
+J8=LEFT J9=CENTER J12=RIGHT. Pins: 1=3.3V 2=GND 3=SDA 4=SCL 5=XSHUT 6=INT
+  LEFT (J8): RUNNING
+  CENTER (J9): RUNNING
+  RIGHT (J12): RUNNING
+t=15.4s | LEFT 426mm avg 426 [421-433] sig 5.11 amb 0.07 n 153 err 0 drop 0 | CENTER 339mm avg 289 [102-349] sig 7.25 amb 0.07 n 157 err 0 drop 0 | RIGHT 86mm avg 118 [86-169] sig 23.58 amb 0.02 n 153 err 0 drop 0
+t=15.9s | LEFT 426mm avg 426 [426-427] sig 5.17 amb 0.07 n 158 err 0 drop 0 | CENTER 332mm avg 333 [329-336] sig 7.82 amb 0.07 n 162 err 0 drop 0 | RIGHT 49mm avg 57 [48-73] sig 24.59 amb 0.03 n 158 err 0 drop 0
+t=16.4s | LEFT 430mm avg 429 [427-433] sig 5.14 amb 0.07 n 163 err 0 drop 0 | CENTER 336mm avg 332 [328-336] sig 7.71 amb 0.07 n 167 err 0 drop 0 | RIGHT 44mm avg 44 [43-45] sig 25.10 amb 0.02 n 163 err 0 drop 0
+t=16.9s | LEFT 430mm avg 428 [424-431] sig 5.06 amb 0.07 n 168 err 0 drop 0 | CENTER 335mm avg 331 [329-335] sig 7.68 amb 0.07 n 172 err 0 drop 0 | RIGHT 46mm avg 43 [41-46] sig 23.60 amb 0.02 n 168 err 0 drop 0
+t=17.4s | LEFT 424mm avg 425 [422-429] sig 5.12 amb 0.05 n 173 err 0 drop 0 | CENTER 339mm avg 337 [336-339] sig 7.48 amb 0.06 n 177 err 0 drop 0 | RIGHT 45mm avg 47 [45-49] sig 24.25 amb 0.02 n 173 err 0 drop 0
+t=17.9s | LEFT 427mm avg 427 [424-434] sig 5.10 amb 0.04 n 178 err 0 drop 0 | CENTER 335mm avg 335 [334-336] sig 7.60 amb 0.06 n 182 err 0 drop 0 | RIGHT 44mm avg 43 [41-46] sig 25.22 amb 0.02 n 178 err 0 drop 0
+t=18.5s | LEFT 431mm avg 428 [424-432] sig 5.10 amb 0.06 n 183 err 0 drop 0 | CENTER 352mm avg 343 [336-352] sig 7.08 amb 0.05 n 188 err 0 drop 0 | RIGHT 128mm avg 76 [48-128] sig 5.78 amb 0.05 n 184 err 0 drop 0
+t=19.0s | LEFT 431mm avg 429 [426-432] sig 5.07 amb 0.06 n 188 err 0 drop 0 | CENTER 26mm avg 34 [23-59] sig 28.07 amb 0.02 n 193 err 0 drop 0 | RIGHT 341mm avg 348 [339-357] sig 0.47 amb 0.03 n 189 err 0 drop 0
+t=19.5s | LEFT 436mm avg 429 [424-436] sig 5.08 amb 0.03 n 193 err 0 drop 0 | CENTER 29mm avg 23 [20-29] sig 23.97 amb 0.01 n 198 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.40 amb 0.03 n 194 err 0 drop 0
+t=20.0s | LEFT 429mm avg 429 [428-433] sig 5.07 amb 0.05 n 198 err 0 drop 0 | CENTER 25mm avg 23 [23-25] sig 26.96 amb 0.02 n 203 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.38 amb 0.03 n 199 err 0 drop 0
+t=20.5s | LEFT 35mm avg 195 [35-427] sig 25.12 amb 0.02 n 203 err 0 drop 0 | CENTER 185mm avg 116 [42-185] sig 12.68 amb 0.06 n 208 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.39 amb 0.04 n 204 err 0 drop 0
+t=21.0s | LEFT 27mm avg 27 [24-32] sig 28.87 amb 0.02 n 209 err 0 drop 0 | CENTER 188mm avg 186 [181-192] sig 12.60 amb 0.07 n 214 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.46 amb 0.04 n 209 err 0 drop 0
+t=21.5s | LEFT 23mm avg 22 [20-25] sig 26.97 amb 0.02 n 214 err 0 drop 0 | CENTER 186mm avg 189 [186-195] sig 12.58 amb 0.07 n 219 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.45 amb 0.04 n 214 err 0 drop 0
+t=22.0s | LEFT 23mm avg 20 [18-23] sig 21.41 amb 0.01 n 219 err 0 drop 0 | CENTER 207mm avg 192 [186-207] sig 11.11 amb 0.07 n 224 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.42 amb 0.04 n 219 err 0 drop 0
+t=22.5s | LEFT 100mm avg 89 [52-115] sig 25.05 amb 0.03 n 224 err 0 drop 0 | CENTER 274mm avg 291 [274-310] sig 9.99 amb 0.06 n 229 err 0 drop 0 | RIGHT OUT_OF_RANGE(raw 8190,st 9) sig 0.46 amb 0.03 n 224 err 0 drop 0
+[monitor] COM6: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5)) -> another program has it open. Close other monitors or the dashboard.
+[monitor] Waiting and retrying...
+[monitor] No serial ports found. Plug in the USB-UART adapter (try another cable/USB port).
+[monitor] Waiting and retrying...

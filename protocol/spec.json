@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "baud": 115200,
+  "config": [
+    {
+      "id": 0,
+      "name": "speed",
+      "min": 20,
+      "max": 120,
+      "default": 60
+    },
+    {
+      "id": 1,
+      "name": "turn_speed",
+      "min": 20,
+      "max": 80,
+      "default": 40
+    },
+    {
+      "id": 2,
+      "name": "pump",
+      "min": 0,
+      "max": 500,
+      "default": 200
+    },
+    {
+      "id": 3,
+      "name": "max_duty",
+      "min": 100,
+      "max": 600,
+      "default": 350
+    },
+    {
+      "id": 4,
+      "name": "obstacle_mm",
+      "min": 120,
+      "max": 800,
+      "default": 250
+    },
+    {
+      "id": 5,
+      "name": "side_mm",
+      "min": 70,
+      "max": 400,
+      "default": 130
+    },
+    {
+      "id": 6,
+      "name": "turn_ms",
+      "min": 200,
+      "max": 2000,
+      "default": 800
+    },
+    {
+      "id": 7,
+      "name": "battery_stop",
+      "min": 9000,
+      "max": 11500,
+      "default": 10000
+    },
+    {
+      "id": 8,
+      "name": "reference_mv",
+      "min": 3000,
+      "max": 3500,
+      "default": 3370
+    },
+    {
+      "id": 9,
+      "name": "cpr",
+      "min": 500,
+      "max": 30000,
+      "default": 8384
+    },
+    {
+      "id": 10,
+      "name": "wheel_um",
+      "min": 40000,
+      "max": 120000,
+      "default": 80000
+    },
+    {
+      "id": 11,
+      "name": "track_mm",
+      "min": 100,
+      "max": 400,
+      "default": 200
+    },
+    {
+      "id": 12,
+      "name": "left_motor_sign",
+      "min": -1,
+      "max": 1,
+      "default": -1
+    },
+    {
+      "id": 13,
+      "name": "right_motor_sign",
+      "min": -1,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": 14,
+      "name": "left_encoder_sign",
+      "min": -1,
+      "max": 1,
+      "default": -1
+    },
+    {
+      "id": 15,
+      "name": "right_encoder_sign",
+      "min": -1,
+      "max": 1,
+      "default": 1
+    },
+    {
+      "id": 16,
+      "name": "kp",
+      "min": 0,
+      "max": 10,
+      "default": 2
+    },
+    {
+      "id": 17,
+      "name": "ki",
+      "min": 0,
+      "max": 10,
+      "default": 1
+    },
+    {
+      "id": 18,
+      "name": "feedforward",
+      "min": 0,
+      "max": 10,
+      "default": 4
+    },
+    {
+      "id": 19,
+      "name": "accel",
+      "min": 20,
+      "max": 500,
+      "default": 100
+    },
+    {
+      "id": 20,
+      "name": "cliff_ratio",
+      "min": 10,
+      "max": 90,
+      "default": 40
+    },
+    {
+      "id": 21,
+      "name": "cliff_min_delta",
+      "min": 20,
+      "max": 1500,
+      "default": 100
+    },
+    {
+      "id": 22,
+      "name": "floor_left",
+      "min": 0,
+      "max": 4095,
+      "default": 0
+    },
+    {
+      "id": 23,
+      "name": "floor_right",
+      "min": 0,
+      "max": 4095,
+      "default": 0
+    },
+    {
+      "id": 24,
+      "name": "stall_ms",
+      "min": 300,
+      "max": 3000,
+      "default": 1200
+    },
+    {
+      "id": 25,
+      "name": "tilt_raw",
+      "min": 2000,
+      "max": 8000,
+      "default": 4200
+    }
+  ],
+  "states": [
+    "BOOT",
+    "IDLE",
+    "CLEAN",
+    "OBSTACLE_STOP",
+    "TURN",
+    "PAUSED",
+    "MANUAL",
+    "FAULT",
+    "CALIBRATING"
+  ],
+  "faults": {
+    "1": "Laptop heartbeat lost",
+    "2": "Motor/pump driver fault",
+    "4": "Cliff / floor reference",
+    "8": "Battery below cutoff",
+    "16": "ToF invalid or stale",
+    "32": "IMU unavailable/stale",
+    "64": "Magnetometer unavailable/stale",
+    "128": "ADC fault",
+    "256": "Control deadline / exception",
+    "512": "Wheel stalled or encoder sign",
+    "1024": "Tilt / board orientation",
+    "2048": "UART receive error",
+    "4096": "Obstacle / bumper blocked",
+    "8192": "Sensor initialization incomplete",
+    "16384": "Release start/pause button"
+  }
+}
