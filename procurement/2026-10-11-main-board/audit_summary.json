@@ -1,0 +1,14 @@
+{
+  "cart_web_id": "377765794",
+  "share_url": "https://www.digikey.com/short/rn5502n9",
+  "verified_cart_lines": 53,
+  "populated_electrical_refs": 129,
+  "pcb_components_including_holder_per_board": 130,
+  "reference_coverage_complete": true,
+  "cart_quantities_match": true,
+  "components_subtotal_usd": 278.44,
+  "estimated_tariff_usd": 44.27,
+  "estimated_shipping_usd": 8.49,
+  "estimated_total_before_sales_tax_usd": 331.2,
+  "pcb_hash": "e87bf44ba3f7882243dde1002089ff5112ac3028fa41c871f38d2217805302a8"
+}

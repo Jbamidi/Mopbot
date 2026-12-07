@@ -1,0 +1,237 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-20T16:05:51",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "main_stm_board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H2",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 45.0
+                    },
+                    "uuid": "ae7e7e35-04da-4f8d-b23c-407bfac880af"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H2",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 45.0
+                    },
+                    "uuid": "ae7e7e35-04da-4f8d-b23c-407bfac880af"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H4",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 115.0
+                    },
+                    "uuid": "71715961-61ed-42e9-bb1c-b729e952e63b"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H4",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 115.0
+                    },
+                    "uuid": "71715961-61ed-42e9-bb1c-b729e952e63b"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H3",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 115.0
+                    },
+                    "uuid": "c0507a23-64b3-4338-9aa5-1d57efc228ed"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H3",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 115.0
+                    },
+                    "uuid": "c0507a23-64b3-4338-9aa5-1d57efc228ed"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H1",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 45.0
+                    },
+                    "uuid": "0c25b66d-b121-4f26-9c93-95069ddd81a9"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of H1",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 45.0
+                    },
+                    "uuid": "0c25b66d-b121-4f26-9c93-95069ddd81a9"
+                },
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 41.15
+                    },
+                    "uuid": "2f7c3d07-f55c-4763-bca8-25a2aaf2f733"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 83.0
+                    },
+                    "uuid": "424ddd42-2f7b-4283-81cc-3fa66ee8153a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

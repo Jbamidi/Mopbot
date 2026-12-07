@@ -1,0 +1,134 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model NE555DR
+#/6648/2/2.37/8/4/Integrated Circuit
+DEF NE555DR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 600 50 H V L CNN
+F1 "NE555DR" 1050 500 50 H V L CNN
+F2 "SOIC127P600X175-8N" 1050 400 50 H I L CNN
+F3 "http://www.ti.com/lit/ds/symlink/ne555.pdf" 1050 300 50 H I L CNN
+F4 "Single Precision Timer" 1050 200 50 H I L CNN "Description"
+F5 "1.75" 1050 100 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 0 50 H I L CNN "Manufacturer_Name"
+F7 "NE555DR" 1050 -100 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-NE555DR" 1050 -200 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.com/Search/Refine.aspx?Keyword=595-NE555DR" 1050 -300 50 H I L CNN "Mouser Price/Stock"
+F10 "1218414" 1050 -400 50 H I L CNN "RS Part Number"
+F11 "http//uk.rs-online.com/web/p/products/1218414" 1050 -500 50 H I L CNN "RS Price/Stock"
+DRAW
+X GND 1 600 -1000 200 U 50 50 0 0 B
+X TRIG 2 0 -400 200 R 50 50 0 0 B
+X OUT 3 1200 -200 200 L 50 50 0 0 B
+X ~RESET 4 0 0 200 R 50 50 0 0 B
+X CONT 5 500 600 200 D 50 50 0 0 B
+X THRES 6 0 -300 200 R 50 50 0 0 B
+X DISCH 7 0 -100 200 R 50 50 0 0 B
+X VCC 8 700 600 200 D 50 50 0 0 B
+P 5 0 1 6 200 400 1000 400 1000 -800 200 -800 200 400 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model SRP7050WA-100M
+#/17601806/1612802/2.50/2/2/Inductor
+DEF SRP7050WA-100M L 0 30 Y Y 1 F N
+F0 "L" 650 250 50 H V L CNN
+F1 "SRP7050WA-100M" 650 150 50 H V L CNN
+F2 "INDPM7973X540N" 650 50 50 H I L CNN
+F3 "https://g.componentsearchengine.com/Datasheets/0/17601806.pdf" 650 -50 50 H I L CNN
+F4 "Ind,7.9x7.3x5.2mm,10uH+/-20%,7.2A,shd" 650 -150 50 H I L CNN "Description"
+F5 "5.4" 650 -250 50 H I L CNN "Height"
+F6 "652-SRP7050WA-100M" 650 -350 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Bourns/SRP7050WA-100M?qs=9vOqFld9vZXZ0BEPWkWOoA%3D%3D" 650 -450 50 H I L CNN "Mouser Price/Stock"
+F8 "Bourns" 650 -550 50 H I L CNN "Manufacturer_Name"
+F9 "SRP7050WA-100M" 650 -650 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X ~ 1 0 0 200 R 50 50 0 0 P
+X ~ 2 800 0 200 L 50 50 0 0 P
+A 250 -2 50 1777 -23 0 1 6 N 300 0 200 0
+A 350 -2 50 1777 -23 0 1 6 N 400 0 300 0
+A 450 -2 50 1777 -23 0 1 6 N 500 0 400 0
+A 550 -2 50 1777 -23 0 1 6 N 600 0 500 0
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model 3568
+#/12984720/1612802/2.50/4/4/Undefined or Miscellaneous
+DEF 3568 U 0 30 Y Y 1 F N
+F0 "U" 650 300 50 H V L CNN
+F1 "3568" 650 200 50 H V L CNN
+F2 "3568" 650 100 50 H I L CNN
+F3 "https://www.mouser.com/datasheet/2/215/3568-742601.pdf" 650 0 50 H I L CNN
+F4 "Fuse Holder 30A 500V 1 Circuit Blade Through Hole" 650 -100 50 H I L CNN "Description"
+F5 "7.5" 650 -200 50 H I L CNN "Height"
+F6 "Keystone Electronics" 650 -300 50 H I L CNN "Manufacturer_Name"
+F7 "3568" 650 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "534-3568" 650 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/3568?qs=fP5bVVCrK%2Fd7nbA%2FPpwnKw%3D%3D" 650 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "3568" 650 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/3568/keystone-electronics.html?utm_currency=USD&region=europe" 650 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X 1 1 0 -100 200 R 50 50 0 0 P
+X 2 2 0 0 200 R 50 50 0 0 P
+X 3 3 800 -100 200 L 50 50 0 0 P
+X 4 4 800 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 600 100 600 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model KSC223GLFG
+#/19742964/1612802/2.50/4/2/Switch
+DEF KSC223GLFG S 0 30 Y Y 1 F N
+F0 "S" 1050 300 50 H V L CNN
+F1 "KSC223GLFG" 1050 200 50 H V L CNN
+F2 "KSC223GLFG" 1050 100 50 H I L CNN
+F3 "https://www.ckswitches.com/media/1968/ksc2.pdf" 1050 0 50 H I L CNN
+F4 "SWITCH TACTILE SPST-NO 0.01A 32V -40C to 85C" 1050 -100 50 H I L CNN "Description"
+F5 "3.5" 1050 -200 50 H I L CNN "Height"
+F6 "LITTELFUSE" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "KSC223GLFG" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "611-KSC223GLFG" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/CK/KSC223GLFG?qs=8LLMQjkBYsI67AkjE%252Bca2w%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "KSC223GLFG" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ksc223glfg/ck" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X COM_1 1 1200 -100 200 L 50 50 0 0 P
+X NO_1 2 1200 0 200 L 50 50 0 0 P
+X NO_2 3 0 0 200 R 50 50 0 0 P
+X COM_2 4 0 -100 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model TPS2121RUXR
+#/1529748/1612802/2.50/12/3/Integrated Circuit
+DEF TPS2121RUXR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "TPS2121RUXR" 1050 200 50 H V L CNN
+F2 "TPS2121RUXR" 1050 100 50 H I L CNN
+F3 "https://www.ti.com/lit/gpn/TPS2121" 1050 0 50 H I L CNN
+F4 "2.7-22V, 56m, 4.5A, Priority Power MUX with Seamless Switchover" 1050 -100 50 H I L CNN "Description"
+F5 "1" 1050 -200 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "TPS2121RUXR" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-TPS2121RUXR" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2121RUXR?qs=qSfuJ%252Bfl%2Fd7dCYiVnUfngQ%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "TPS2121RUXR" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/tps2121ruxr/texas-instruments.html?utm_currency=USD&region=nac" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X OUT_1 1 0 0 200 R 50 50 0 0 P
+X IN2 2 0 -100 200 R 50 50 0 0 P
+X CP2 3 0 -200 200 R 50 50 0 0 P
+X OV2 4 0 -300 200 R 50 50 0 0 P
+X OV1 5 0 -400 200 R 50 50 0 0 P
+X PR1 6 0 -500 200 R 50 50 0 0 P
+X IN1 7 1200 0 200 L 50 50 0 0 P
+X OUT_2 8 1200 -100 200 L 50 50 0 0 P
+X ST 9 1200 -200 200 L 50 50 0 0 P
+X ILIM 10 1200 -300 200 L 50 50 0 0 P
+X SS 11 1200 -400 200 L 50 50 0 0 P
+X GND 12 1200 -500 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -600 200 -600 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

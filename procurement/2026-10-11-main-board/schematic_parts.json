@@ -1,0 +1,3007 @@
+[
+  {
+    "ref": "H1",
+    "value": "MountingHole",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "fields": {
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "Datasheet": "",
+      "Description": "Mounting Hole without connection"
+    },
+    "properties": {
+      "Sheetname": "Root",
+      "Sheetfile": "main_stm_board.kicad_sch",
+      "exclude_from_bom": "",
+      "ki_keywords": "mounting hole",
+      "ki_fp_filters": "MountingHole*"
+    },
+    "sheet": "/"
+  },
+  {
+    "ref": "H2",
+    "value": "MountingHole",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "fields": {
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "Datasheet": "",
+      "Description": "Mounting Hole without connection"
+    },
+    "properties": {
+      "Sheetname": "Root",
+      "Sheetfile": "main_stm_board.kicad_sch",
+      "exclude_from_bom": "",
+      "ki_keywords": "mounting hole",
+      "ki_fp_filters": "MountingHole*"
+    },
+    "sheet": "/"
+  },
+  {
+    "ref": "H3",
+    "value": "MountingHole",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "fields": {
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "Datasheet": "",
+      "Description": "Mounting Hole without connection"
+    },
+    "properties": {
+      "Sheetname": "Root",
+      "Sheetfile": "main_stm_board.kicad_sch",
+      "exclude_from_bom": "",
+      "ki_keywords": "mounting hole",
+      "ki_fp_filters": "MountingHole*"
+    },
+    "sheet": "/"
+  },
+  {
+    "ref": "H4",
+    "value": "MountingHole",
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "fields": {
+      "Footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "Datasheet": "",
+      "Description": "Mounting Hole without connection"
+    },
+    "properties": {
+      "Sheetname": "Root",
+      "Sheetfile": "main_stm_board.kicad_sch",
+      "exclude_from_bom": "",
+      "ki_keywords": "mounting hole",
+      "ki_fp_filters": "MountingHole*"
+    },
+    "sheet": "/"
+  },
+  {
+    "ref": "C1",
+    "value": "100nF 50V X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "C2",
+    "value": "470\u00b5F, 35 V, low-ESR aluminum electrolytic, 105\u00b0C",
+    "footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+    "fields": {
+      "MPN": "EEU-FM1V471",
+      "Manufacturer": "Panasonic",
+      "Footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+      "Datasheet": "",
+      "Description": "Polarized capacitor"
+    },
+    "properties": {
+      "MPN": "EEU-FM1V471",
+      "Manufacturer": "Panasonic",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "CP_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "C3",
+    "value": "10nF, 16V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "D1",
+    "value": "BZT52C12-TP",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "BZT52C12-TP",
+      "Manufacturer": "Micro Commercial Components",
+      "Footprint": "Diode_SMD:D_SOD-123",
+      "Datasheet": "",
+      "Description": "12 V, 500 mW Zener diode"
+    },
+    "properties": {
+      "MPN": "BZT52C12-TP",
+      "Manufacturer": "Micro Commercial Components",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "diode",
+      "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "D2",
+    "value": "SMBJ15A",
+    "footprint": "Diode_SMD:D_SMB_Handsoldering",
+    "fields": {
+      "MPN": "SMBJ15A",
+      "Manufacturer": "Littelfuse",
+      "Footprint": "Diode_SMD:D_SMB_Handsoldering",
+      "Datasheet": "",
+      "Description": "Zener diode, Littelfuse"
+    },
+    "properties": {
+      "MPN": "SMBJ15A",
+      "Manufacturer": "Littelfuse",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "diode",
+      "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "F1",
+    "value": "3 A, 32 VDC, MINI blade - 0297003.WXNV",
+    "footprint": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+    "fields": {
+      "MPN": "0297003.WXNV",
+      "Holder Manufacturer": "Keystone Electronics",
+      "Holder MPN": "3568",
+      "Manufacturer": "Littelfuse",
+      "Footprint": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+      "Datasheet": "",
+      "Description": "Fuse"
+    },
+    "properties": {
+      "MPN": "0297003.WXNV",
+      "Holder Manufacturer": "Keystone Electronics",
+      "Holder MPN": "3568",
+      "Manufacturer": "Littelfuse",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "fuse",
+      "ki_fp_filters": "*Fuse*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "J1",
+    "value": "BATTERY_IN",
+    "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+    "fields": {
+      "MPN": "1757242",
+      "Manufacturer": "Phoenix Contact",
+      "Footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated"
+    },
+    "properties": {
+      "MPN": "1757242",
+      "Manufacturer": "Phoenix Contact",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "J2",
+    "value": "MAIN_SWITCH",
+    "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+    "fields": {
+      "MPN": "1757242",
+      "Manufacturer": "Phoenix Contact",
+      "Footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated"
+    },
+    "properties": {
+      "MPN": "1757242",
+      "Manufacturer": "Phoenix Contact",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "Q1",
+    "value": "DMP3007LK3-13",
+    "footprint": "Package_TO_SOT_SMD:TO-252-2",
+    "fields": {
+      "MPN": "DMP3007LK3-13",
+      "Manufacturer": "Diodes Incorporated",
+      "Footprint": "Package_TO_SOT_SMD:TO-252-2",
+      "Datasheet": "",
+      "Description": "P-MOSFET transistor, gate/drain/source"
+    },
+    "properties": {
+      "MPN": "DMP3007LK3-13",
+      "Manufacturer": "Diodes Incorporated",
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "transistor PMOS P-MOS P-MOSFET"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "R1",
+    "value": "10K. 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "R2",
+    "value": "100k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "R3",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "TP1",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "TP2",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "TP3",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "TP4",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "TP5",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Power Input",
+      "Sheetfile": "01_power_input.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Power Input/"
+  },
+  {
+    "ref": "C4",
+    "value": "10\u00b5F, 50V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder",
+    "fields": {
+      "MPN": "C5750X7R1H106K230KB",
+      "Manufacturer": "TDK",
+      "Footprint": "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "C5750X7R1H106K230KB",
+      "Manufacturer": "TDK",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C5",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C6",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C7",
+    "value": "22uF 16V X7R, \u00b120%",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+    "fields": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C8",
+    "value": "22uF 16V X7R, \u00b120%",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+    "fields": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C40",
+    "value": "100 pF, 25 V, C0G/NP0, \u00b15%",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "dnp": "",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C45",
+    "value": "10\u00b5F, 50V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder",
+    "fields": {
+      "MPN": "C5750X7R1H106K230KB",
+      "Manufacturer": "TDK",
+      "Footprint": "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "C5750X7R1H106K230KB",
+      "Manufacturer": "TDK",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C46",
+    "value": "22uF 16V X7R, \u00b120%",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+    "fields": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "L1",
+    "value": "6.8 \u00b5H, \u00b120%, shielded",
+    "footprint": "SamacSys_Parts:INDPM7973X540N",
+    "fields": {
+      "MPN": "SRP7050WA-6R8M",
+      "Manufacturer": "Bourns",
+      "Footprint": "SamacSys_Parts:INDPM7973X540N",
+      "Datasheet": "",
+      "Description": "Inductor"
+    },
+    "properties": {
+      "MPN": "SRP7050WA-6R8M",
+      "Manufacturer": "Bourns",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "inductor choke coil reactor magnetic",
+      "ki_fp_filters": "Choke_* *Coil* Inductor_* L_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "R4",
+    "value": "47.5 k\u03a9, \u00b10.1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "MPN": "ERA6ARB4752V",
+      "Manufacturer": "Panasonic",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "MPN": "ERA6ARB4752V",
+      "Manufacturer": "Panasonic",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "R5",
+    "value": "10.2 k\u03a9, \u00b10.1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "MPN": "ERA6ARB1022V",
+      "Manufacturer": "Panasonic",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "MPN": "ERA6ARB1022V",
+      "Manufacturer": "Panasonic",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "R6",
+    "value": "100k, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "R7",
+    "value": "13.3k, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "TP6",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "U1",
+    "value": "LMR51430",
+    "footprint": "Package_TO_SOT_SMD:TSOT-23-6_HandSoldering",
+    "fields": {
+      "MPN": "LMR51430XFDDCR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_TO_SOT_SMD:TSOT-23-6_HandSoldering",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/lmr51430.pdf",
+      "Description": "4.5-V to 36-V, 3-A synchronous buck converter with 40-\u00b5A IQ, SOT-23-6"
+    },
+    "properties": {
+      "MPN": "LMR51430XFDDCR",
+      "Manufacturer": "Texas Instruments",
+      "Sheetname": "3V3 Regulator",
+      "Sheetfile": "02_3v3_regulator.kicad_sch",
+      "ki_keywords": "switching buck converter power-supply voltage regulator",
+      "ki_fp_filters": "SOT?23*"
+    },
+    "sheet": "/3V3 Regulator/"
+  },
+  {
+    "ref": "C9",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "C10",
+    "value": "10uF, 35V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+    "fields": {
+      "MPN": "CL31B106KLHNFNE",
+      "Manufacturer": "Samsung Electro-Mechanics",
+      "Footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "CL31B106KLHNFNE",
+      "Manufacturer": "Samsung Electro-Mechanics",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "C11",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "C12",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "C13",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "C41",
+    "value": "100nF, 10 V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "D3",
+    "value": "LED_RED",
+    "footprint": "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+    "fields": {
+      "Sim.Pins": "1=K 2=A",
+      "MPN": "APT2012LSECK/J3-PRV",
+      "Manufacturer": "Kingbright",
+      "Footprint": "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Light emitting diode"
+    },
+    "properties": {
+      "Sim.Pins": "1=K 2=A",
+      "MPN": "APT2012LSECK/J3-PRV",
+      "Manufacturer": "Kingbright",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "LED diode",
+      "ki_fp_filters": "LED* LED_SMD:* LED_THT:*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "J3",
+    "value": "SWD_DEBUG",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+    "fields": {
+      "MPN": "61300511121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "61300511121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "J4",
+    "value": "UART_DEBUG_3V3",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "fields": {
+      "MPN": "61300311121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "61300311121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "J17",
+    "value": "START_PAUSE_BUTTON",
+    "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B2B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B2B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "R8",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "R9",
+    "value": "2.2k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "R49",
+    "value": "10K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "R50",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "SW1",
+    "value": "RESET_BUTTON",
+    "footprint": "SamacSys_Parts:KSC223GLFG",
+    "fields": {
+      "MPN": "KSC223G LFG",
+      "Manufacturer": "C&K",
+      "Footprint": "SamacSys_Parts:KSC223GLFG",
+      "Datasheet": "",
+      "Description": "Push button switch, generic, two pins"
+    },
+    "properties": {
+      "MPN": "KSC223G LFG",
+      "Manufacturer": "C&K",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "switch normally-open pushbutton push-button"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "TP10",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "U2",
+    "value": "STM32G071RBT6",
+    "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+    "fields": {
+      "MPN": "STM32G071RBT6",
+      "Manufacturer": "STMicroelectronics",
+      "Footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+      "Datasheet": "https://www.st.com/resource/en/datasheet/stm32g071rb.pdf",
+      "Description": "STMicroelectronics Arm Cortex-M0+ MCU, 128KB flash, 36KB RAM, 64 MHz, 1.7-3.6V, 60 GPIO, LQFP64"
+    },
+    "properties": {
+      "MPN": "STM32G071RBT6",
+      "Manufacturer": "STMicroelectronics",
+      "Sheetname": "MCU and Debug",
+      "Sheetfile": "03_mcu_debug.kicad_sch",
+      "ki_keywords": "Arm Cortex-M0+ STM32G0 STM32G0x1",
+      "ki_fp_filters": "LQFP*10x10mm*P0.5mm*"
+    },
+    "sheet": "/MCU and Debug/"
+  },
+  {
+    "ref": "C14",
+    "value": "22uF 16V X7R, \u00b120%",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+    "fields": {
+      "Manufacturer": "",
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Manufacturer": "",
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C15",
+    "value": "1uF, 25V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "MPN": "GRM219R71E105KA88D",
+      "Manufacturer": "Murata",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "GRM219R71E105KA88D",
+      "Manufacturer": "Murata",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C16",
+    "value": "22\u00b5F, 16V, X7R, \u00b120%",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+    "fields": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "CGA6P1X7R1C226M250AC",
+      "Manufacturer": "TDK",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C17",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C18",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C19",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C42",
+    "value": "1uF, 25V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "MPN": "GRM219R71E105KA88D",
+      "Manufacturer": "Murata",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "MPN": "GRM219R71E105KA88D",
+      "Manufacturer": "Murata",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "R10",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "R11",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "R51",
+    "value": "100K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "R52",
+    "value": "100, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "TP13",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "TP14",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "TP15",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "TP16",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "TP17",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "TP19",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "U3",
+    "value": "MMC5983MA",
+    "footprint": "Package_LGA:LGA-16_3x3mm_P0.5mm",
+    "fields": {
+      "Manufacturer": "MEMSIC",
+      "MPN": "MMC5983MA",
+      "Footprint": "Package_LGA:LGA-16_3x3mm_P0.5mm",
+      "Datasheet": "https://www.memsic.com/Public/Uploads/uploadfile/files/20220119/MMC5983MADatasheetRevA.pdf",
+      "Description": "3-axis magnetometer; 16-pin LGA; I2C or SPI; CAP needs at least 10 uF effective capacitance"
+    },
+    "properties": {
+      "Manufacturer": "MEMSIC",
+      "MPN": "MMC5983MA",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "U4",
+    "value": "BMI270",
+    "footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+    "fields": {
+      "Manufacturer": "Bosch Sensortec",
+      "MPN": "BMI270",
+      "Footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+      "Datasheet": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi270-ds000.pdf",
+      "Description": "6-axis accelerometer and gyroscope; 14-pin LGA; I2C or SPI; configuration upload required"
+    },
+    "properties": {
+      "Manufacturer": "Bosch Sensortec",
+      "MPN": "BMI270",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "U8",
+    "value": "TPS22919DCK",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "fields": {
+      "MPN": "TPS22919DCKR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/tps22919.pdf",
+      "Description": "1.6V to 5.5 V, 1.5 A, 90-m\u03a9 Self-Protected Load Switch with Controlled Rise Time, SC-70-6"
+    },
+    "properties": {
+      "MPN": "TPS22919DCKR",
+      "Manufacturer": "Texas Instruments",
+      "Sheetname": "IMU",
+      "Sheetfile": "07_imu.kicad_sch",
+      "ki_keywords": "high-side power distribution switch",
+      "ki_fp_filters": "SOT?363*"
+    },
+    "sheet": "/IMU/"
+  },
+  {
+    "ref": "C20",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C21",
+    "value": "220 \u00b5F, 35 V, low-ESR aluminum electrolytic, 105\u00b0C",
+    "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+    "fields": {
+      "MPN": "EEU-FR1V221BJ",
+      "Manufacturer": "Panasonic",
+      "Footprint": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "Datasheet": "",
+      "Description": "Polarized capacitor"
+    },
+    "properties": {
+      "MPN": "EEU-FR1V221BJ",
+      "Manufacturer": "Panasonic",
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "CP_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C22",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C23",
+    "value": "22nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C24",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C25",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C26",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C27",
+    "value": "220 \u00b5F, 35 V, low-ESR aluminum electrolytic, 105\u00b0C",
+    "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+    "fields": {
+      "MPN": "EEU-FR1V221BJ",
+      "Manufacturer": "Panasonic",
+      "Footprint": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "Datasheet": "",
+      "Description": "Polarized capacitor"
+    },
+    "properties": {
+      "MPN": "EEU-FR1V221BJ",
+      "Manufacturer": "Panasonic",
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "CP_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C28",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C29",
+    "value": "22nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C37",
+    "value": "10nF, 10 V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C38",
+    "value": "10nF, 10 V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "J5",
+    "value": "Conn_01x06",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "fields": {
+      "MPN": "61300611121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "61300611121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "J6",
+    "value": "Conn_01x06",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "fields": {
+      "MPN": "61300611121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "61300611121",
+      "Manufacturer": "W\u00fcrth Elektronik",
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R12",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R13",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R14",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R15",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R16",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R17",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R18",
+    "value": "1.5K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R19",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R20",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R21",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R22",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R23",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R24",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R25",
+    "value": "1.5K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R38",
+    "value": "4.7K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R39",
+    "value": "4.7K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R40",
+    "value": "4.7K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R41",
+    "value": "4.7K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R42",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R43",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R44",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R45",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R46",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "R47",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP20",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP21",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP22",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP23",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP26",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP27",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP28",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP29",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP30",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP33",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP34",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP40",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP41",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP42",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "TP43",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "U5",
+    "value": "DRV8876PWPR",
+    "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+    "fields": {
+      "MPN": "DRV8876PWPR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/drv8876.pdf",
+      "Description": "DRV8876 H-bridge, PWP HTSSOP-16 exposed pad; footprint assignment pending"
+    },
+    "properties": {
+      "MPN": "DRV8876PWPR",
+      "Manufacturer": "Texas Instruments",
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "U6",
+    "value": "DRV8876PWPR",
+    "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+    "fields": {
+      "MPN": "DRV8876PWPR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/drv8876.pdf",
+      "Description": "DRV8876 H-bridge, PWP HTSSOP-16 exposed pad; footprint assignment pending"
+    },
+    "properties": {
+      "MPN": "DRV8876PWPR",
+      "Manufacturer": "Texas Instruments",
+      "Sheetname": "Wheel Motor Drivers",
+      "Sheetfile": "04_wheel_motor_drivers.kicad_sch"
+    },
+    "sheet": "/Wheel Motor Drivers/"
+  },
+  {
+    "ref": "C30",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "C31",
+    "value": "100nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "C32",
+    "value": "100uF 50V, low-ESR, 105\u00b0C",
+    "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+    "fields": {
+      "MPN": "EEU-FR1H101",
+      "Manufacturer": "Panasonic",
+      "Footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+      "Datasheet": "",
+      "Description": "Polarized capacitor"
+    },
+    "properties": {
+      "MPN": "EEU-FR1H101",
+      "Manufacturer": "Panasonic",
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "CP_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "C33",
+    "value": "100nF, 16V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "C34",
+    "value": "22nF, 50V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "C39",
+    "value": "10nF, 10 V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "J7",
+    "value": "PUMP",
+    "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+    "fields": {
+      "MPN": "1757242",
+      "Manufacturer": "Phoenix Contact",
+      "Footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "1757242",
+      "Manufacturer": "Phoenix Contact",
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R26",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R28",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R29",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R30",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R31",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R32",
+    "value": "2.2K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "R48",
+    "value": "1K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "TP35",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "TP44",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "TP45",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "TP46",
+    "value": "~",
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "Datasheet": "",
+      "Description": "test point"
+    },
+    "properties": {
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch",
+      "ki_keywords": "test point tp",
+      "ki_fp_filters": "Pin* Test*"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "U7",
+    "value": "DRV8876PWPR",
+    "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+    "fields": {
+      "MPN": "DRV8876PWPR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/drv8876.pdf",
+      "Description": "DRV8876 H-bridge, PWP HTSSOP-16 exposed pad; footprint assignment pending"
+    },
+    "properties": {
+      "MPN": "DRV8876PWPR",
+      "Manufacturer": "Texas Instruments",
+      "Sheetname": "Pump Driver",
+      "Sheetfile": "05_pump_driver.kicad_sch"
+    },
+    "sheet": "/Pump Driver/"
+  },
+  {
+    "ref": "J8",
+    "value": "TOF_LEFT",
+    "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B6B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B6B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "ToF Interfaces",
+      "Sheetfile": "08_tof_interfaces.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/ToF Interfaces/"
+  },
+  {
+    "ref": "J9",
+    "value": "TOF_CENTER",
+    "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B6B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B6B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "ToF Interfaces",
+      "Sheetfile": "08_tof_interfaces.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/ToF Interfaces/"
+  },
+  {
+    "ref": "J12",
+    "value": "TOF_RIGHT",
+    "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B6B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B6B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "ToF Interfaces",
+      "Sheetfile": "08_tof_interfaces.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/ToF Interfaces/"
+  },
+  {
+    "ref": "R27",
+    "value": "2.2K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "ToF Interfaces",
+      "Sheetfile": "08_tof_interfaces.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/ToF Interfaces/"
+  },
+  {
+    "ref": "R33",
+    "value": "2.2K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "ToF Interfaces",
+      "Sheetfile": "08_tof_interfaces.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/ToF Interfaces/"
+  },
+  {
+    "ref": "C43",
+    "value": "10nF, 16 V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Cliff Sensors",
+      "Sheetfile": "09_cliff_interfaces.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Cliff Sensors/"
+  },
+  {
+    "ref": "C44",
+    "value": "10nF, 16 V, X7R, \u00b110%",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Cliff Sensors",
+      "Sheetfile": "09_cliff_interfaces.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Cliff Sensors/"
+  },
+  {
+    "ref": "J13",
+    "value": "CLIFF_LEFT",
+    "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B4B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B4B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "Cliff Sensors",
+      "Sheetfile": "09_cliff_interfaces.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Cliff Sensors/"
+  },
+  {
+    "ref": "J14",
+    "value": "CLIFF_RIGHT",
+    "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B4B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B4B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "Cliff Sensors",
+      "Sheetfile": "09_cliff_interfaces.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Cliff Sensors/"
+  },
+  {
+    "ref": "R53",
+    "value": "100K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Cliff Sensors",
+      "Sheetfile": "09_cliff_interfaces.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Cliff Sensors/"
+  },
+  {
+    "ref": "R54",
+    "value": "100K, 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Cliff Sensors",
+      "Sheetfile": "09_cliff_interfaces.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Cliff Sensors/"
+  },
+  {
+    "ref": "C35",
+    "value": "100 nF, 10 V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "C36",
+    "value": "100 nF, 10 V, X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor"
+    },
+    "properties": {
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "cap capacitor",
+      "ki_fp_filters": "C_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "J15",
+    "value": "BUMPER_LEFT",
+    "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B2B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B2B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "J16",
+    "value": "BUMPER_RIGHT",
+    "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+    "fields": {
+      "MPN": "B2B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    },
+    "properties": {
+      "MPN": "B2B-XH-A(LF)(SN)",
+      "Manufacturer": "JST",
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "connector",
+      "ki_fp_filters": "Connector*:*_1x??_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "R34",
+    "value": "10K",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "R35",
+    "value": "10K",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "R36",
+    "value": "1K",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  },
+  {
+    "ref": "R37",
+    "value": "1K",
+    "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "Datasheet": "",
+      "Description": "Resistor"
+    },
+    "properties": {
+      "Sheetname": "Bumper Inputs",
+      "Sheetfile": "10_bumper_inputs.kicad_sch",
+      "ki_keywords": "R res resistor",
+      "ki_fp_filters": "R_*"
+    },
+    "sheet": "/Bumper Inputs/"
+  }
+]

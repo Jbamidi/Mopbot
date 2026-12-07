@@ -1,0 +1,6945 @@
+{
+  "board_sha256": "e87bf44ba3f7882243dde1002089ff5112ac3028fa41c871f38d2217805302a8",
+  "footprints": 166,
+  "all_footprint_identifiers_match": true,
+  "details": [
+    {
+      "ref": "U6",
+      "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+      "x": 154.0,
+      "y": 63.5,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 155.325,
+          "y": 64.05,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 155.325,
+          "y": 62.95,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 154.55,
+          "y": 64.825,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 154.55,
+          "y": 64.05,
+          "w": 0.85,
+          "h": 0.8,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 154.55,
+          "y": 62.95,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 154.55,
+          "y": 62.175,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 154.0,
+          "y": 63.5,
+          "w": 3.0,
+          "h": 3.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 153.45,
+          "y": 64.825,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 153.45,
+          "y": 64.05,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 153.45,
+          "y": 62.95,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 153.45,
+          "y": 62.175,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 152.675,
+          "y": 64.05,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 152.675,
+          "y": 62.95,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_PWM",
+          "x": 156.775,
+          "y": 65.775,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/RIGHT_MOTOR_DIR",
+          "x": 156.775,
+          "y": 65.125,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 156.775,
+          "y": 64.475,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "/RIGHT_MOTOR_nFAULT",
+          "x": 156.775,
+          "y": 63.825,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "Net-(U6-VREF)",
+          "x": 156.775,
+          "y": 63.175,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "/Wheel Motor Drivers/RIGHT_CURRENT_RAW",
+          "x": 156.775,
+          "y": 62.525,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "7",
+          "net": "unconnected-(U6-IMODE-Pad7)",
+          "x": 156.775,
+          "y": 61.875,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "8",
+          "net": "/Wheel Motor Drivers/RIGHT_OUT1",
+          "x": 156.775,
+          "y": 61.225,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "9",
+          "net": "GND",
+          "x": 151.225,
+          "y": 61.225,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "10",
+          "net": "/Wheel Motor Drivers/RIGHT_OUT2",
+          "x": 151.225,
+          "y": 61.875,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "11",
+          "net": "/VBAT_PROTECTED",
+          "x": 151.225,
+          "y": 62.525,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "12",
+          "net": "Net-(U6-VCP)",
+          "x": 151.225,
+          "y": 63.175,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "13",
+          "net": "Net-(U6-CPH)",
+          "x": 151.225,
+          "y": 63.825,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "14",
+          "net": "Net-(U6-CPL)",
+          "x": 151.225,
+          "y": 64.475,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "15",
+          "net": "GND",
+          "x": 151.225,
+          "y": 65.125,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "16",
+          "net": "GND",
+          "x": 151.225,
+          "y": 65.775,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 155.1,
+          "y": 65.7,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 155.1,
+          "y": 64.6,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 155.1,
+          "y": 63.5,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 155.1,
+          "y": 62.4,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 155.1,
+          "y": 61.3,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 65.7,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 64.6,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 63.5,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 63.5,
+          "w": 3.4,
+          "h": 5.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 63.5,
+          "w": 3.4,
+          "h": 5.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 62.4,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 154.0,
+          "y": 61.3,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 152.9,
+          "y": 65.7,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 152.9,
+          "y": 64.6,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 152.9,
+          "y": 63.5,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 152.9,
+          "y": 62.4,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 152.9,
+          "y": 61.3,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        }
+      ]
+    },
+    {
+      "ref": "R47",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 159.5,
+      "y": 53.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/RIGHT_CURRENT_RAW",
+          "x": 159.5,
+          "y": 54.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/RIGHT_CURRENT_SENSE",
+          "x": 159.5,
+          "y": 52.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP21",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 134.0,
+      "y": 69.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_DIR",
+          "x": 134.0,
+          "y": 69.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP5",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 72.05,
+      "y": 91.1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 72.05,
+          "y": 91.1,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R9",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 84.5,
+      "y": 100.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 84.5,
+          "y": 101.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(D3-A)",
+          "x": 84.5,
+          "y": 99.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R25",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 157.5,
+      "y": 53.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/RIGHT_CURRENT_RAW",
+          "x": 157.5,
+          "y": 54.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 157.5,
+          "y": 52.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R17",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 128.0,
+      "y": 61.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U5-VREF)",
+          "x": 127.0,
+          "y": 61.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 129.0,
+          "y": 61.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP46",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 160.05,
+      "y": 90.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PUMP_CURRENT_SENSE",
+          "x": 160.05,
+          "y": 90.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C41",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 122.0,
+      "y": 91.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 123.0375,
+          "y": 91.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/MCU and Debug/START_PAUSE",
+          "x": 120.9625,
+          "y": 91.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J2",
+      "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+      "x": 71.2225,
+      "y": 73.545,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Power Input/VBAT_FUSED",
+          "x": 71.2225,
+          "y": 73.545,
+          "w": 2.08,
+          "h": 3.6,
+          "drill_x": 1.4,
+          "drill_y": 1.4
+        },
+        {
+          "number": "2",
+          "net": "/Power Input/VBAT_SWITCHED",
+          "x": 71.2225,
+          "y": 68.465,
+          "w": 2.08,
+          "h": 3.6,
+          "drill_x": 1.4,
+          "drill_y": 1.4
+        }
+      ]
+    },
+    {
+      "ref": "C17",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 149.0,
+      "y": 98.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 149.0,
+          "y": 99.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU/IMU_3V3",
+          "x": 149.0,
+          "y": 97.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "D1",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "x": 95.0,
+      "y": 64.65,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 95.0,
+          "y": 63.0,
+          "w": 0.9,
+          "h": 1.2,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(D1-A)",
+          "x": 95.0,
+          "y": 66.3,
+          "w": 0.9,
+          "h": 1.2,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C9",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 101.9625,
+      "y": 82.25,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 103.0,
+          "y": 82.25,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 100.925,
+          "y": 82.25,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP16",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 131.5,
+      "y": 92.55,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/MAG_DRDY",
+          "x": 131.5,
+          "y": 92.55,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+      "x": 111.175,
+      "y": 81.25,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/TOF_RIGHT_XSHUT",
+          "x": 105.5,
+          "y": 77.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU_PWR_EN",
+          "x": 105.5,
+          "y": 78.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "unconnected-(U2-PC13-Pad3)",
+          "x": 105.5,
+          "y": 78.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "unconnected-(U2-PC14-Pad4)",
+          "x": 105.5,
+          "y": 79.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "unconnected-(U2-PC15-Pad5)",
+          "x": 105.5,
+          "y": 79.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "+3.3V",
+          "x": 105.5,
+          "y": 80.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "7",
+          "net": "+3.3V",
+          "x": 105.5,
+          "y": 80.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "8",
+          "net": "+3.3V",
+          "x": 105.5,
+          "y": 81.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "9",
+          "net": "GND",
+          "x": 105.5,
+          "y": 81.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "10",
+          "net": "unconnected-(U2-PF0-Pad10)",
+          "x": 105.5,
+          "y": 82.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "11",
+          "net": "unconnected-(U2-PF1-Pad11)",
+          "x": 105.5,
+          "y": 82.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "12",
+          "net": "/MCU and Debug/MCU_NRST",
+          "x": 105.5,
+          "y": 83.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "13",
+          "net": "/CLIFF_LEFT_LED_EN",
+          "x": 105.5,
+          "y": 83.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "14",
+          "net": "/CLIFF_RIGHT_LED_EN",
+          "x": 105.5,
+          "y": 84.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "15",
+          "net": "/BUMPER_LEFT",
+          "x": 105.5,
+          "y": 84.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "16",
+          "net": "/BUMPER_RIGHT",
+          "x": 105.5,
+          "y": 85.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "/LEFT_ENCODER_A",
+          "x": 107.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "18",
+          "net": "/LEFT_ENCODER_B",
+          "x": 107.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "19",
+          "net": "/CLIFF_LEFT_OUT",
+          "x": 108.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "20",
+          "net": "/CLIFF_RIGHT_OUT",
+          "x": 108.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "21",
+          "net": "unconnected-(U2-PA4-Pad21)",
+          "x": 109.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "22",
+          "net": "/LEFT_CURRENT_SENSE",
+          "x": 109.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "23",
+          "net": "/RIGHT_ENCODER_A",
+          "x": 110.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "24",
+          "net": "/RIGHT_ENCODER_B",
+          "x": 110.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "25",
+          "net": "/RIGHT_CURRENT_SENSE",
+          "x": 111.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "26",
+          "net": "/PUMP_CURRENT_SENSE",
+          "x": 111.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "27",
+          "net": "/TOF_LEFT_INT",
+          "x": 112.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "28",
+          "net": "/TOF_CENTER_INT",
+          "x": 112.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "29",
+          "net": "unconnected-(U2-PB2-Pad29)",
+          "x": 113.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "30",
+          "net": "/TOF_SCL",
+          "x": 113.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "31",
+          "net": "/TOF_SDA",
+          "x": 114.425,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "32",
+          "net": "/BATTERY_SENSE",
+          "x": 114.925,
+          "y": 86.925,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "33",
+          "net": "/LEFT_MOTOR_nFAULT",
+          "x": 116.85,
+          "y": 85.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "34",
+          "net": "unconnected-(U2-PB14-Pad34)",
+          "x": 116.85,
+          "y": 84.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "35",
+          "net": "unconnected-(U2-PB15-Pad35)",
+          "x": 116.85,
+          "y": 84.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "36",
+          "net": "/LEFT_MOTOR_PWM",
+          "x": 116.85,
+          "y": 83.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "37",
+          "net": "/RIGHT_MOTOR_PWM",
+          "x": 116.85,
+          "y": 83.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "38",
+          "net": "/IMU_INT1",
+          "x": 116.85,
+          "y": 82.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "39",
+          "net": "/MAG_DRDY",
+          "x": 116.85,
+          "y": 82.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "40",
+          "net": "/PUMP_nFAULT",
+          "x": 116.85,
+          "y": 81.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "41",
+          "net": "/MCU and Debug/START_PAUSE",
+          "x": 116.85,
+          "y": 81.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "42",
+          "net": "/PUMP_PWM",
+          "x": 116.85,
+          "y": 80.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "43",
+          "net": "unconnected-(U2-PA9{slash}PA11-Pad43)",
+          "x": 116.85,
+          "y": 80.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "44",
+          "net": "unconnected-(U2-PA10{slash}PA12-Pad44)",
+          "x": 116.85,
+          "y": 79.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "45",
+          "net": "/MCU and Debug/SWDIO",
+          "x": 116.85,
+          "y": 79.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "46",
+          "net": "/MCU and Debug/SWCLK",
+          "x": 116.85,
+          "y": 78.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "47",
+          "net": "unconnected-(U2-PA15-Pad47)",
+          "x": 116.85,
+          "y": 78.0,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "48",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 116.85,
+          "y": 77.5,
+          "w": 1.55,
+          "h": 0.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "49",
+          "net": "/TOF_LEFT_XSHUT",
+          "x": 114.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "50",
+          "net": "/LEFT_MOTOR_DIR",
+          "x": 114.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "51",
+          "net": "/RIGHT_MOTOR_DIR",
+          "x": 113.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "52",
+          "net": "unconnected-(U2-PD2-Pad52)",
+          "x": 113.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "53",
+          "net": "unconnected-(U2-PD3-Pad53)",
+          "x": 112.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "54",
+          "net": "/RIGHT_MOTOR_nFAULT",
+          "x": 112.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "55",
+          "net": "/MCU and Debug/UART_TX",
+          "x": 111.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "56",
+          "net": "/MCU and Debug/UART_RX",
+          "x": 111.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "57",
+          "net": "unconnected-(U2-PB3-Pad57)",
+          "x": 110.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "58",
+          "net": "unconnected-(U2-PB4-Pad58)",
+          "x": 110.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "59",
+          "net": "/TOF_RIGHT_INT",
+          "x": 109.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "60",
+          "net": "unconnected-(U2-PB6-Pad60)",
+          "x": 109.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "61",
+          "net": "unconnected-(U2-PB7-Pad61)",
+          "x": 108.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "62",
+          "net": "/IMU_SCL",
+          "x": 108.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "63",
+          "net": "/IMU_SDA",
+          "x": 107.925,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "64",
+          "net": "/TOF_CENTER_XSHUT",
+          "x": 107.425,
+          "y": 75.575,
+          "w": 0.3,
+          "h": 1.55,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP20",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 132.0,
+      "y": 64.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_PWM",
+          "x": 132.0,
+          "y": 64.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C25",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 154.0,
+      "y": 68.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U6-VREF)",
+          "x": 154.0,
+          "y": 67.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 154.0,
+          "y": 69.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP10",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 120.0,
+      "y": 95.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/MCU and Debug/START_PAUSE",
+          "x": 120.0,
+          "y": 95.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R23",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 161.5,
+      "y": 55.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 161.5,
+          "y": 54.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U6-VREF)",
+          "x": 161.5,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 89.0,
+      "y": 70.4,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(D1-A)",
+          "x": 90.0,
+          "y": 70.4,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 88.0,
+          "y": 70.4,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP13",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 130.5,
+      "y": 84.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU_SCL",
+          "x": 130.5,
+          "y": 84.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP41",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 153.5,
+      "y": 53.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_ENCODER_B",
+          "x": 153.5,
+          "y": 53.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C36",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 102.0375,
+      "y": 91.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 101.0,
+          "y": 91.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/BUMPER_RIGHT",
+          "x": 103.075,
+          "y": 91.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP35",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 168.5,
+      "y": 90.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PUMP_PWM",
+          "x": 168.5,
+          "y": 90.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP45",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 172.55,
+      "y": 90.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Pump Driver/PUMP_CURRENT_RAW",
+          "x": 172.55,
+          "y": 90.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J9",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "x": 191.5,
+      "y": 73.275,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 191.5,
+          "y": 73.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 191.5,
+          "y": 75.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "3",
+          "net": "/TOF_SDA",
+          "x": 191.5,
+          "y": 78.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "4",
+          "net": "/TOF_SCL",
+          "x": 191.5,
+          "y": 80.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "5",
+          "net": "/TOF_CENTER_XSHUT",
+          "x": 191.5,
+          "y": 83.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "6",
+          "net": "/TOF_CENTER_INT",
+          "x": 191.5,
+          "y": 85.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "x": 65.0,
+      "y": 45.0,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 65.0,
+          "y": 45.0,
+          "w": 3.2,
+          "h": 3.2,
+          "drill_x": 3.2,
+          "drill_y": 3.2
+        }
+      ]
+    },
+    {
+      "ref": "R37",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 106.5,
+      "y": 94.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BUMPER_RIGHT",
+          "x": 106.5,
+          "y": 93.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(J16-Pin_1)",
+          "x": 106.5,
+          "y": 95.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+      "x": 104.0,
+      "y": 58.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 104.0,
+          "y": 58.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 104.0,
+          "y": 53.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "C13",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 102.0,
+      "y": 86.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/MCU and Debug/MCU_NRST",
+          "x": 102.0,
+          "y": 85.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 102.0,
+          "y": 87.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C32",
+      "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+      "x": 152.0,
+      "y": 74.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 152.0,
+          "y": 74.0,
+          "w": 1.6,
+          "h": 1.6,
+          "drill_x": 0.8,
+          "drill_y": 0.8
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 148.5,
+          "y": 74.0,
+          "w": 1.6,
+          "h": 1.6,
+          "drill_x": 0.8,
+          "drill_y": 0.8
+        }
+      ]
+    },
+    {
+      "ref": "U4",
+      "footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+      "x": 137.2625,
+      "y": 88.75,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 136.0,
+          "y": 88.0,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "unconnected-(U4-ASDx-Pad2)",
+          "x": 136.0,
+          "y": 88.5,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "unconnected-(U4-ASCx-Pad3)",
+          "x": 136.0,
+          "y": 89.0,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "/IMU_INT1",
+          "x": 136.0,
+          "y": 89.5,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "/IMU/IMU_3V3",
+          "x": 136.7625,
+          "y": 89.7625,
+          "w": 0.25,
+          "h": 0.675,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "GND",
+          "x": 137.2625,
+          "y": 89.7625,
+          "w": 0.25,
+          "h": 0.675,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "7",
+          "net": "GND",
+          "x": 137.7625,
+          "y": 89.7625,
+          "w": 0.25,
+          "h": 0.675,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "8",
+          "net": "/IMU/IMU_3V3",
+          "x": 138.525,
+          "y": 89.5,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "9",
+          "net": "unconnected-(U4-INT2-Pad9)",
+          "x": 138.525,
+          "y": 89.0,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "10",
+          "net": "unconnected-(U4-OCSB-Pad10)",
+          "x": 138.525,
+          "y": 88.5,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "11",
+          "net": "unconnected-(U4-OSDO-Pad11)",
+          "x": 138.525,
+          "y": 88.0,
+          "w": 0.675,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "12",
+          "net": "/IMU/IMU_3V3",
+          "x": 137.7625,
+          "y": 87.7375,
+          "w": 0.25,
+          "h": 0.675,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "13",
+          "net": "/IMU_SCL",
+          "x": 137.2625,
+          "y": 87.7375,
+          "w": 0.25,
+          "h": 0.675,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "14",
+          "net": "/IMU_SDA",
+          "x": 136.7625,
+          "y": 87.7375,
+          "w": 0.25,
+          "h": 0.675,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP17",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 138.6,
+      "y": 84.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU_PWR_EN",
+          "x": 138.6,
+          "y": 84.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R42",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 125.0,
+      "y": 56.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_ENCODER_A",
+          "x": 124.0,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/Wheel Motor Drivers/LEFT_ENCODER_A_RAW",
+          "x": 126.0,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R13",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 128.5,
+      "y": 74.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 128.5,
+          "y": 73.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 128.5,
+          "y": 75.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP14",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 131.5,
+      "y": 88.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU_SDA",
+          "x": 131.5,
+          "y": 88.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C6",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 74.5,
+      "y": 86.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1-CB)",
+          "x": 74.5,
+          "y": 84.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-SW)",
+          "x": 74.5,
+          "y": 87.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 103.0,
+      "y": 63.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 102.0,
+          "y": 63.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/BATTERY_SENSE",
+          "x": 104.0,
+          "y": 63.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R54",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 183.0,
+      "y": 96.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 183.0,
+          "y": 95.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/CLIFF_RIGHT_OUT",
+          "x": 183.0,
+          "y": 97.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C27",
+      "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "x": 141.902651,
+      "y": 63.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 141.902651,
+          "y": 63.5,
+          "w": 1.6,
+          "h": 1.6,
+          "drill_x": 0.8,
+          "drill_y": 0.8
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 136.902651,
+          "y": 63.5,
+          "w": 1.6,
+          "h": 1.6,
+          "drill_x": 0.8,
+          "drill_y": 0.8
+        }
+      ]
+    },
+    {
+      "ref": "TP4",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 124.0,
+      "y": 85.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BATTERY_SENSE",
+          "x": 124.0,
+          "y": 85.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C40",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 72.0,
+      "y": 83.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1-FB)",
+          "x": 72.0,
+          "y": 81.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 72.0,
+          "y": 84.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R21",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 163.5,
+      "y": 55.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_nFAULT",
+          "x": 163.5,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 163.5,
+          "y": 54.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R39",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 125.0,
+      "y": 58.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/LEFT_ENCODER_B_RAW",
+          "x": 124.0,
+          "y": 58.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 126.0,
+          "y": 58.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R31",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 172.9,
+      "y": 84.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U7-VREF)",
+          "x": 172.9,
+          "y": 83.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 172.9,
+          "y": 85.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R26",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 177.15,
+      "y": 70.3,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PUMP_PWM",
+          "x": 177.15,
+          "y": 71.3,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 177.15,
+          "y": 69.3,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R48",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 167.9,
+      "y": 84.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Pump Driver/PUMP_CURRENT_RAW",
+          "x": 167.9,
+          "y": 83.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/PUMP_CURRENT_SENSE",
+          "x": 167.9,
+          "y": 85.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R36",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 97.0,
+      "y": 94.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J15-Pin_1)",
+          "x": 97.0,
+          "y": 95.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/BUMPER_LEFT",
+          "x": 97.0,
+          "y": 93.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP40",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 144.5,
+      "y": 55.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_ENCODER_A",
+          "x": 144.5,
+          "y": 55.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R53",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 175.5,
+      "y": 96.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 175.5,
+          "y": 95.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/CLIFF_LEFT_OUT",
+          "x": 175.5,
+          "y": 97.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R41",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 140.5,
+      "y": 58.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/RIGHT_ENCODER_B_RAW",
+          "x": 139.5,
+          "y": 58.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 141.5,
+          "y": 58.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J5",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "x": 124.04,
+      "y": 50.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/LEFT_OUT1",
+          "x": 124.04,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "/Wheel Motor Drivers/LEFT_OUT2",
+          "x": 121.5,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "3",
+          "net": "GND",
+          "x": 118.96,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "4",
+          "net": "+3.3V",
+          "x": 116.42,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "5",
+          "net": "/Wheel Motor Drivers/LEFT_ENCODER_A_RAW",
+          "x": 113.88,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "6",
+          "net": "/Wheel Motor Drivers/LEFT_ENCODER_B_RAW",
+          "x": 111.34,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "C16",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "x": 143.5,
+      "y": 96.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU/IMU_3V3",
+          "x": 143.5,
+          "y": 94.4375,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 143.5,
+          "y": 97.5625,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J8",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "x": 191.5,
+      "y": 54.775,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 191.5,
+          "y": 54.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 191.5,
+          "y": 57.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "3",
+          "net": "/TOF_SDA",
+          "x": 191.5,
+          "y": 59.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "4",
+          "net": "/TOF_SCL",
+          "x": 191.5,
+          "y": 62.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "5",
+          "net": "/TOF_LEFT_XSHUT",
+          "x": 191.5,
+          "y": 64.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "6",
+          "net": "/TOF_LEFT_INT",
+          "x": 191.5,
+          "y": 67.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C43",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 168.0,
+      "y": 96.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 168.0,
+          "y": 95.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/CLIFF_LEFT_OUT",
+          "x": 168.0,
+          "y": 97.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP28",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 166.5,
+      "y": 65.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_PWM",
+          "x": 166.5,
+          "y": 65.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "H3",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "x": 65.0,
+      "y": 115.0,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 65.0,
+          "y": 115.0,
+          "w": 3.2,
+          "h": 3.2,
+          "drill_x": 3.2,
+          "drill_y": 3.2
+        }
+      ]
+    },
+    {
+      "ref": "R18",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 121.5,
+      "y": 70.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/LEFT_CURRENT_RAW",
+          "x": 121.5,
+          "y": 69.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 121.5,
+          "y": 71.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R12",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 128.5,
+      "y": 70.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_nFAULT",
+          "x": 128.5,
+          "y": 69.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 128.5,
+          "y": 71.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C23",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 116.5,
+      "y": 66.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U5-CPL)",
+          "x": 116.5,
+          "y": 67.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U5-CPH)",
+          "x": 116.5,
+          "y": 64.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C22",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 113.5,
+      "y": 66.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U5-VCP)",
+          "x": 114.5375,
+          "y": 66.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 112.4625,
+          "y": 66.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "D3",
+      "footprint": "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 81.5,
+      "y": 100.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 81.5,
+          "y": 101.525,
+          "w": 1.15,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(D3-A)",
+          "x": 81.5,
+          "y": 99.475,
+          "w": 1.15,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J16",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "x": 102.75,
+      "y": 102.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J16-Pin_1)",
+          "x": 102.75,
+          "y": 102.5,
+          "w": 1.7,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 100.25,
+          "y": 102.5,
+          "w": 1.7,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "TP26",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 124.5,
+      "y": 75.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_CURRENT_SENSE",
+          "x": 124.5,
+          "y": 75.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R33",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 181.0,
+      "y": 72.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 180.0,
+          "y": 72.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/TOF_SDA",
+          "x": 182.0,
+          "y": 72.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R24",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 158.0,
+      "y": 56.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U6-VREF)",
+          "x": 159.0,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 157.0,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R40",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 144.5,
+      "y": 58.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 143.5,
+          "y": 58.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/Wheel Motor Drivers/RIGHT_ENCODER_A_RAW",
+          "x": 145.5,
+          "y": 58.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 79.0,
+      "y": 79.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 80.0,
+          "y": 79.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-EN)",
+          "x": 78.0,
+          "y": 79.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP22",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 134.0,
+      "y": 75.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_nFAULT",
+          "x": 134.0,
+          "y": 75.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "U8",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "x": 147.5,
+      "y": 85.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 146.6625,
+          "y": 84.35,
+          "w": 1.025,
+          "h": 0.35,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 146.6625,
+          "y": 85.0,
+          "w": 1.025,
+          "h": 0.35,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "/IMU_PWR_EN",
+          "x": 146.6625,
+          "y": 85.65,
+          "w": 1.025,
+          "h": 0.35,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "unconnected-(U8-NC-Pad4)",
+          "x": 148.3375,
+          "y": 85.65,
+          "w": 1.025,
+          "h": 0.35,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "Net-(U8-QOD)",
+          "x": 148.3375,
+          "y": 85.0,
+          "w": 1.025,
+          "h": 0.35,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "/IMU/IMU_3V3",
+          "x": 148.3375,
+          "y": 84.35,
+          "w": 1.025,
+          "h": 0.35,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R32",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 170.4,
+      "y": 84.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Pump Driver/PUMP_CURRENT_RAW",
+          "x": 170.4,
+          "y": 83.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 170.4,
+          "y": 85.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C28",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 146.0,
+      "y": 65.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U6-VCP)",
+          "x": 146.0,
+          "y": 66.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 146.0,
+          "y": 64.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C42",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 144.0,
+      "y": 83.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 142.9625,
+          "y": 83.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 145.0375,
+          "y": 83.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R51",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 145.5,
+      "y": 87.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU_PWR_EN",
+          "x": 146.5,
+          "y": 87.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 144.5,
+          "y": 87.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP19",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 131.5,
+      "y": 96.6,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU/IMU_3V3",
+          "x": 131.5,
+          "y": 96.6,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "H4",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "x": 195.0,
+      "y": 115.0,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 195.0,
+          "y": 115.0,
+          "w": 3.2,
+          "h": 3.2,
+          "drill_x": 3.2,
+          "drill_y": 3.2
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "footprint": "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder",
+      "x": 86.0,
+      "y": 75.35,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 86.0,
+          "y": 72.7125,
+          "w": 1.975,
+          "h": 5.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 86.0,
+          "y": 77.9875,
+          "w": 1.975,
+          "h": 5.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C31",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 164.05,
+      "y": 75.25,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 164.05,
+          "y": 74.2125,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 164.05,
+          "y": 76.2875,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C39",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 116.2625,
+      "y": 89.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PUMP_CURRENT_SENSE",
+          "x": 115.225,
+          "y": 89.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 117.3,
+          "y": 89.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J6",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "x": 141.65,
+      "y": 50.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/RIGHT_OUT1",
+          "x": 141.65,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "/Wheel Motor Drivers/RIGHT_OUT2",
+          "x": 144.19,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "3",
+          "net": "GND",
+          "x": 146.73,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "4",
+          "net": "+3.3V",
+          "x": 149.27,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "5",
+          "net": "/Wheel Motor Drivers/RIGHT_ENCODER_A_RAW",
+          "x": 151.81,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "6",
+          "net": "/Wheel Motor Drivers/RIGHT_ENCODER_B_RAW",
+          "x": 154.35,
+          "y": 50.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "TP30",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 163.0,
+      "y": 66.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_nFAULT",
+          "x": 163.0,
+          "y": 66.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R45",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 153.5,
+      "y": 56.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/RIGHT_ENCODER_B_RAW",
+          "x": 152.5,
+          "y": 56.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/RIGHT_ENCODER_B",
+          "x": 154.5,
+          "y": 56.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP3",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 94.4,
+      "y": 70.1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Power Input/VBAT_SWITCHED",
+          "x": 94.4,
+          "y": 70.1,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R27",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 181.0,
+      "y": 75.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 180.0,
+          "y": 75.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/TOF_SCL",
+          "x": 182.0,
+          "y": 75.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP15",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 134.55,
+      "y": 84.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU_INT1",
+          "x": 134.55,
+          "y": 84.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP23",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 158.0,
+      "y": 79.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 158.0,
+          "y": 79.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "U7",
+      "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+      "x": 169.4,
+      "y": 77.6,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 170.725,
+          "y": 78.15,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 170.725,
+          "y": 77.05,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 169.95,
+          "y": 78.925,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 169.95,
+          "y": 78.15,
+          "w": 0.85,
+          "h": 0.8,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 169.95,
+          "y": 77.05,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 169.95,
+          "y": 76.275,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 169.4,
+          "y": 77.6,
+          "w": 3.0,
+          "h": 3.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 168.85,
+          "y": 78.925,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 168.85,
+          "y": 78.15,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 168.85,
+          "y": 77.05,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 168.85,
+          "y": 76.275,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 168.075,
+          "y": 78.15,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 168.075,
+          "y": 77.05,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "1",
+          "net": "/PUMP_PWM",
+          "x": 172.175,
+          "y": 79.875,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 172.175,
+          "y": 79.225,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 172.175,
+          "y": 78.575,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "/PUMP_nFAULT",
+          "x": 172.175,
+          "y": 77.925,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "Net-(U7-VREF)",
+          "x": 172.175,
+          "y": 77.275,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "/Pump Driver/PUMP_CURRENT_RAW",
+          "x": 172.175,
+          "y": 76.625,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "7",
+          "net": "unconnected-(U7-IMODE-Pad7)",
+          "x": 172.175,
+          "y": 75.975,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "8",
+          "net": "/Pump Driver/PUMP_OUT1",
+          "x": 172.175,
+          "y": 75.325,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "9",
+          "net": "GND",
+          "x": 166.625,
+          "y": 75.325,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "10",
+          "net": "/Pump Driver/PUMP_OUT2",
+          "x": 166.625,
+          "y": 75.975,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "11",
+          "net": "/VBAT_PROTECTED",
+          "x": 166.625,
+          "y": 76.625,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "12",
+          "net": "Net-(U7-VCP)",
+          "x": 166.625,
+          "y": 77.275,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "13",
+          "net": "Net-(U7-CPH)",
+          "x": 166.625,
+          "y": 77.925,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "14",
+          "net": "Net-(U7-CPL)",
+          "x": 166.625,
+          "y": 78.575,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "15",
+          "net": "GND",
+          "x": 166.625,
+          "y": 79.225,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "16",
+          "net": "GND",
+          "x": 166.625,
+          "y": 79.875,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 170.5,
+          "y": 79.8,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 170.5,
+          "y": 78.7,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 170.5,
+          "y": 77.6,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 170.5,
+          "y": 76.5,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 170.5,
+          "y": 75.4,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 79.8,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 78.7,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 77.6,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 77.6,
+          "w": 3.4,
+          "h": 5.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 77.6,
+          "w": 3.4,
+          "h": 5.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 76.5,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 169.4,
+          "y": 75.4,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 168.3,
+          "y": 79.8,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 168.3,
+          "y": 78.7,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 168.3,
+          "y": 77.6,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 168.3,
+          "y": 76.5,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 168.3,
+          "y": 75.4,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        }
+      ]
+    },
+    {
+      "ref": "R34",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 94.5,
+      "y": 94.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J15-Pin_1)",
+          "x": 94.5,
+          "y": 95.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 94.5,
+          "y": 93.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C7",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "x": 76.5,
+      "y": 95.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 74.9375,
+          "y": 95.5,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 78.0625,
+          "y": 95.5,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C44",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 178.5,
+      "y": 96.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 178.5,
+          "y": 95.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/CLIFF_RIGHT_OUT",
+          "x": 178.5,
+          "y": 97.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R29",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 177.9,
+      "y": 83.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 177.9,
+          "y": 82.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 177.9,
+          "y": 84.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J14",
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "x": 175.0,
+      "y": 104.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 175.0,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 177.5,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "3",
+          "net": "/CLIFF_RIGHT_OUT",
+          "x": 180.0,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "4",
+          "net": "/CLIFF_RIGHT_LED_EN",
+          "x": 182.5,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C21",
+      "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "x": 112.5,
+      "y": 62.902651,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 112.5,
+          "y": 62.902651,
+          "w": 1.6,
+          "h": 1.6,
+          "drill_x": 0.8,
+          "drill_y": 0.8
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 112.5,
+          "y": 57.902651,
+          "w": 1.6,
+          "h": 1.6,
+          "drill_x": 0.8,
+          "drill_y": 0.8
+        }
+      ]
+    },
+    {
+      "ref": "TP43",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 112.0,
+      "y": 54.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_ENCODER_B",
+          "x": 112.0,
+          "y": 54.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP1",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 83.5,
+      "y": 69.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Power Input/VBAT_RAW",
+          "x": 83.5,
+          "y": 69.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "Q1",
+      "footprint": "Package_TO_SOT_SMD:TO-252-2",
+      "x": 87.0,
+      "y": 64.025,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 87.415,
+          "y": 65.55,
+          "w": 3.05,
+          "h": 2.75,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 87.415,
+          "y": 62.5,
+          "w": 3.05,
+          "h": 2.75,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 84.065,
+          "y": 65.55,
+          "w": 3.05,
+          "h": 2.75,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 84.065,
+          "y": 62.5,
+          "w": 3.05,
+          "h": 2.75,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "1",
+          "net": "Net-(D1-A)",
+          "x": 92.04,
+          "y": 66.305,
+          "w": 2.2,
+          "h": 1.2,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/Power Input/VBAT_SWITCHED",
+          "x": 85.74,
+          "y": 64.025,
+          "w": 6.4,
+          "h": 5.8,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "/VBAT_PROTECTED",
+          "x": 92.04,
+          "y": 61.745,
+          "w": 2.2,
+          "h": 1.2,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C12",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 98.9625,
+      "y": 78.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 98.9625,
+          "y": 79.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 98.9625,
+          "y": 76.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 81.0,
+      "y": 82.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 81.0,
+          "y": 83.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 81.0,
+          "y": 80.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R15",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 129.0,
+      "y": 66.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_PWM",
+          "x": 130.0,
+          "y": 66.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 128.0,
+          "y": 66.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R11",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 155.5,
+      "y": 94.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU/IMU_3V3",
+          "x": 155.5,
+          "y": 95.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU_SDA",
+          "x": 155.5,
+          "y": 93.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R50",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 116.5,
+      "y": 92.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J17-Pin_1)",
+          "x": 116.5,
+          "y": 93.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/MCU and Debug/START_PAUSE",
+          "x": 116.5,
+          "y": 91.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C15",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 146.5,
+      "y": 96.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 146.5,
+          "y": 97.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU/IMU_3V3",
+          "x": 146.5,
+          "y": 94.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R43",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 121.0,
+      "y": 56.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/LEFT_ENCODER_B_RAW",
+          "x": 120.0,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/LEFT_ENCODER_B",
+          "x": 122.0,
+          "y": 56.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C37",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 111.5,
+      "y": 89.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_CURRENT_SENSE",
+          "x": 110.4625,
+          "y": 89.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 112.5375,
+          "y": 89.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C33",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 162.4,
+      "y": 79.0375,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U7-VCP)",
+          "x": 162.4,
+          "y": 78.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 162.4,
+          "y": 80.075,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 105.0,
+      "y": 70.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BATTERY_SENSE",
+          "x": 106.0,
+          "y": 70.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 104.0,
+          "y": 70.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R5",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 71.0,
+      "y": 79.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 70.0,
+          "y": 79.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-FB)",
+          "x": 72.0,
+          "y": 79.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R16",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 128.05,
+      "y": 63.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 129.05,
+          "y": 63.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U5-VREF)",
+          "x": 127.05,
+          "y": 63.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP29",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 167.0,
+      "y": 58.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_DIR",
+          "x": 167.0,
+          "y": 58.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP34",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 169.0,
+      "y": 69.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/RIGHT_CURRENT_RAW",
+          "x": 169.0,
+          "y": 69.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C24",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 129.0,
+      "y": 58.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U5-VREF)",
+          "x": 127.9625,
+          "y": 58.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 130.0375,
+          "y": 58.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP44",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 156.0,
+      "y": 90.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PUMP_nFAULT",
+          "x": 156.0,
+          "y": 90.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J13",
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "x": 161.25,
+      "y": 103.975,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 161.25,
+          "y": 103.975,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 163.75,
+          "y": 103.975,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "3",
+          "net": "/CLIFF_LEFT_OUT",
+          "x": 166.25,
+          "y": 103.975,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "4",
+          "net": "/CLIFF_LEFT_LED_EN",
+          "x": 168.75,
+          "y": 103.975,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C29",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 149.15,
+      "y": 66.25,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U6-CPL)",
+          "x": 149.15,
+          "y": 67.2875,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U6-CPH)",
+          "x": 149.15,
+          "y": 65.2125,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C3",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 107.5,
+      "y": 65.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BATTERY_SENSE",
+          "x": 107.5,
+          "y": 64.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 107.5,
+          "y": 66.5375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP42",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 127.5,
+      "y": 52.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_ENCODER_A",
+          "x": 127.5,
+          "y": 52.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C10",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "x": 98.4625,
+      "y": 82.75,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 98.4625,
+          "y": 81.1875,
+          "w": 1.325,
+          "h": 1.8,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 98.4625,
+          "y": 84.3125,
+          "w": 1.325,
+          "h": 1.8,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 97.5,
+      "y": 60.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 96.4625,
+          "y": 60.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 98.5375,
+          "y": 60.5,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R22",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 158.0,
+      "y": 58.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 157.0,
+          "y": 58.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 159.0,
+          "y": 58.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R44",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 149.65,
+      "y": 54.25,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_ENCODER_A",
+          "x": 148.65,
+          "y": 54.25,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/Wheel Motor Drivers/RIGHT_ENCODER_A_RAW",
+          "x": 150.65,
+          "y": 54.25,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C34",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 164.45,
+      "y": 80.6,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U7-CPL)",
+          "x": 164.45,
+          "y": 81.6375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U7-CPH)",
+          "x": 164.45,
+          "y": 79.5625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C18",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 140.5125,
+      "y": 90.9625,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 140.5125,
+          "y": 92.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU/IMU_3V3",
+          "x": 140.5125,
+          "y": 89.925,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "SW1",
+      "footprint": "SamacSys_Parts:KSC223GLFG",
+      "x": 122.0,
+      "y": 101.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/MCU and Debug/MCU_NRST",
+          "x": 117.55,
+          "y": 103.5,
+          "w": 1.0,
+          "h": 3.1,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "1",
+          "net": "/MCU and Debug/MCU_NRST",
+          "x": 126.45,
+          "y": 103.5,
+          "w": 1.0,
+          "h": 3.1,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 117.55,
+          "y": 99.5,
+          "w": 1.0,
+          "h": 3.1,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 126.45,
+          "y": 99.5,
+          "w": 1.0,
+          "h": 3.1,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J1",
+      "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+      "x": 71.2225,
+      "y": 60.045,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Power Input/VBAT_RAW",
+          "x": 71.2225,
+          "y": 60.045,
+          "w": 2.08,
+          "h": 3.6,
+          "drill_x": 1.4,
+          "drill_y": 1.4
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 71.2225,
+          "y": 54.965,
+          "w": 2.08,
+          "h": 3.6,
+          "drill_x": 1.4,
+          "drill_y": 1.4
+        }
+      ]
+    },
+    {
+      "ref": "J3",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "x": 131.58,
+      "y": 104.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 131.58,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "/MCU and Debug/SWDIO",
+          "x": 134.12,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "3",
+          "net": "GND",
+          "x": 136.66,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "4",
+          "net": "/MCU and Debug/SWCLK",
+          "x": 139.2,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "5",
+          "net": "/MCU and Debug/MCU_NRST",
+          "x": 141.74,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "J17",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "x": 111.5,
+      "y": 102.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J17-Pin_1)",
+          "x": 111.5,
+          "y": 102.5,
+          "w": 1.7,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 109.0,
+          "y": 102.5,
+          "w": 1.7,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "TP6",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 87.5,
+      "y": 96.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 87.5,
+          "y": 96.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C14",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "x": 153.5,
+      "y": 98.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U3-CAP)",
+          "x": 153.5,
+          "y": 96.9375,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 153.5,
+          "y": 100.0625,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C38",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 106.5,
+      "y": 89.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_CURRENT_SENSE",
+          "x": 107.5375,
+          "y": 89.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 105.4625,
+          "y": 89.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "x": 195.0,
+      "y": 45.0,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 195.0,
+          "y": 45.0,
+          "w": 3.2,
+          "h": 3.2,
+          "drill_x": 3.2,
+          "drill_y": 3.2
+        }
+      ]
+    },
+    {
+      "ref": "C30",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 175.4,
+      "y": 85.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U7-VREF)",
+          "x": 175.4,
+          "y": 83.9625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 175.4,
+          "y": 86.0375,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J12",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "x": 191.5,
+      "y": 92.275,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 191.5,
+          "y": 92.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 191.5,
+          "y": 94.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "3",
+          "net": "/TOF_SDA",
+          "x": 191.5,
+          "y": 97.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "4",
+          "net": "/TOF_SCL",
+          "x": 191.5,
+          "y": 99.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "5",
+          "net": "/TOF_RIGHT_XSHUT",
+          "x": 191.5,
+          "y": 102.275,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        },
+        {
+          "number": "6",
+          "net": "/TOF_RIGHT_INT",
+          "x": 191.5,
+          "y": 104.775,
+          "w": 1.7,
+          "h": 1.95,
+          "drill_x": 0.95,
+          "drill_y": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R35",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 103.0,
+      "y": 94.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 103.0,
+          "y": 93.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(J16-Pin_1)",
+          "x": 103.0,
+          "y": 95.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C8",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "x": 82.5,
+      "y": 95.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 84.0625,
+          "y": 95.5,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 80.9375,
+          "y": 95.5,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "U5",
+      "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias",
+      "x": 121.55,
+      "y": 63.05,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "x": 122.875,
+          "y": 63.6,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 122.875,
+          "y": 62.5,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 122.1,
+          "y": 64.375,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 122.1,
+          "y": 63.6,
+          "w": 0.85,
+          "h": 0.8,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 122.1,
+          "y": 62.5,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 122.1,
+          "y": 61.725,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 121.55,
+          "y": 63.05,
+          "w": 3.0,
+          "h": 3.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 121.0,
+          "y": 64.375,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 121.0,
+          "y": 63.6,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 121.0,
+          "y": 62.5,
+          "w": 0.85,
+          "h": 0.85,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 121.0,
+          "y": 61.725,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 120.225,
+          "y": 63.6,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "",
+          "net": "",
+          "x": 120.225,
+          "y": 62.5,
+          "w": 0.8,
+          "h": 0.25,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_PWM",
+          "x": 124.325,
+          "y": 65.325,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/LEFT_MOTOR_DIR",
+          "x": 124.325,
+          "y": 64.675,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "/ACTUATORS_ENABLE",
+          "x": 124.325,
+          "y": 64.025,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "/LEFT_MOTOR_nFAULT",
+          "x": 124.325,
+          "y": 63.375,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "Net-(U5-VREF)",
+          "x": 124.325,
+          "y": 62.725,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "/Wheel Motor Drivers/LEFT_CURRENT_RAW",
+          "x": 124.325,
+          "y": 62.075,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "7",
+          "net": "unconnected-(U5-IMODE-Pad7)",
+          "x": 124.325,
+          "y": 61.425,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "8",
+          "net": "/Wheel Motor Drivers/LEFT_OUT1",
+          "x": 124.325,
+          "y": 60.775,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "9",
+          "net": "GND",
+          "x": 118.775,
+          "y": 60.775,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "10",
+          "net": "/Wheel Motor Drivers/LEFT_OUT2",
+          "x": 118.775,
+          "y": 61.425,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "11",
+          "net": "/VBAT_PROTECTED",
+          "x": 118.775,
+          "y": 62.075,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "12",
+          "net": "Net-(U5-VCP)",
+          "x": 118.775,
+          "y": 62.725,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "13",
+          "net": "Net-(U5-CPH)",
+          "x": 118.775,
+          "y": 63.375,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "14",
+          "net": "Net-(U5-CPL)",
+          "x": 118.775,
+          "y": 64.025,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "15",
+          "net": "GND",
+          "x": 118.775,
+          "y": 64.675,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "16",
+          "net": "GND",
+          "x": 118.775,
+          "y": 65.325,
+          "w": 1.05,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 122.65,
+          "y": 65.25,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 122.65,
+          "y": 64.15,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 122.65,
+          "y": 63.05,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 122.65,
+          "y": 61.95,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 122.65,
+          "y": 60.85,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 65.25,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 64.15,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 63.05,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 63.05,
+          "w": 3.4,
+          "h": 5.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 63.05,
+          "w": 3.4,
+          "h": 5.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 61.95,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 121.55,
+          "y": 60.85,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 120.45,
+          "y": 65.25,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 120.45,
+          "y": 64.15,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 120.45,
+          "y": 63.05,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 120.45,
+          "y": 61.95,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        },
+        {
+          "number": "17",
+          "net": "GND",
+          "x": 120.45,
+          "y": 60.85,
+          "w": 0.6,
+          "h": 0.6,
+          "drill_x": 0.3,
+          "drill_y": 0.3
+        }
+      ]
+    },
+    {
+      "ref": "R38",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 115.9,
+      "y": 53.75,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 116.9,
+          "y": 53.75,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/Wheel Motor Drivers/LEFT_ENCODER_A_RAW",
+          "x": 114.9,
+          "y": 53.75,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "U1",
+      "footprint": "Package_TO_SOT_SMD:TSOT-23-6_HandSoldering",
+      "x": 76.5,
+      "y": 82.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 78.21,
+          "y": 82.95,
+          "w": 2.0,
+          "h": 0.65,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-SW)",
+          "x": 78.21,
+          "y": 82.0,
+          "w": 2.0,
+          "h": 0.65,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "/VBAT_PROTECTED",
+          "x": 78.21,
+          "y": 81.05,
+          "w": 2.0,
+          "h": 0.65,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "Net-(U1-FB)",
+          "x": 74.79,
+          "y": 81.05,
+          "w": 2.0,
+          "h": 0.65,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "Net-(U1-EN)",
+          "x": 74.79,
+          "y": 82.0,
+          "w": 2.0,
+          "h": 0.65,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "Net-(U1-CB)",
+          "x": 74.79,
+          "y": 82.95,
+          "w": 2.0,
+          "h": 0.65,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R52",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 150.5,
+      "y": 84.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU/IMU_3V3",
+          "x": 150.5,
+          "y": 83.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U8-QOD)",
+          "x": 150.5,
+          "y": 85.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R14",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 126.5,
+      "y": 70.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/LEFT_MOTOR_DIR",
+          "x": 126.5,
+          "y": 69.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 126.5,
+          "y": 71.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C35",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 93.0,
+      "y": 91.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 91.9625,
+          "y": 91.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/BUMPER_LEFT",
+          "x": 94.0375,
+          "y": 91.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "L1",
+      "footprint": "SamacSys_Parts:INDPM7973X540N",
+      "x": 79.5,
+      "y": 89.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(U1-SW)",
+          "x": 79.5,
+          "y": 86.0,
+          "w": 3.0,
+          "h": 3.5,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 79.5,
+          "y": 92.0,
+          "w": 3.0,
+          "h": 3.5,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J15",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "x": 94.25,
+      "y": 102.525,
+      "pads": [
+        {
+          "number": "1",
+          "net": "Net-(J15-Pin_1)",
+          "x": 94.25,
+          "y": 102.525,
+          "w": 1.7,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 91.75,
+          "y": 102.525,
+          "w": 1.7,
+          "h": 2.0,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "R10",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 158.0,
+      "y": 94.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU/IMU_3V3",
+          "x": 158.0,
+          "y": 95.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU_SCL",
+          "x": 158.0,
+          "y": 93.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP27",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 134.0,
+      "y": 72.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/LEFT_CURRENT_RAW",
+          "x": 134.0,
+          "y": 72.0,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R8",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 98.0,
+      "y": 87.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 97.0,
+          "y": 87.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/MCU and Debug/MCU_NRST",
+          "x": 99.0,
+          "y": 87.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R49",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 114.0,
+      "y": 92.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 114.0,
+          "y": 93.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(J17-Pin_1)",
+          "x": 114.0,
+          "y": 91.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C46",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",
+      "x": 76.5,
+      "y": 99.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 74.9375,
+          "y": 99.0,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 78.0625,
+          "y": 99.0,
+          "w": 1.325,
+          "h": 2.7,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C11",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 101.9625,
+      "y": 80.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 103.0,
+          "y": 80.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 100.925,
+          "y": 80.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R19",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 165.0,
+      "y": 62.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_PWM",
+          "x": 165.0,
+          "y": 61.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 165.0,
+          "y": 63.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "footprint": "Package_LGA:LGA-16_3x3mm_P0.5mm",
+      "x": 150.0,
+      "y": 94.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/IMU_SCL",
+          "x": 148.725,
+          "y": 93.75,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU/IMU_3V3",
+          "x": 148.725,
+          "y": 94.25,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "3",
+          "net": "unconnected-(U3-NC-Pad3)",
+          "x": 148.725,
+          "y": 94.75,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "4",
+          "net": "/IMU/IMU_3V3",
+          "x": 148.725,
+          "y": 95.25,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "5",
+          "net": "GND",
+          "x": 149.25,
+          "y": 95.775,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "6",
+          "net": "unconnected-(U3-NC-Pad6)",
+          "x": 149.75,
+          "y": 95.775,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "7",
+          "net": "unconnected-(U3-NC-Pad7)",
+          "x": 150.25,
+          "y": 95.775,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "8",
+          "net": "unconnected-(U3-NC-Pad8)",
+          "x": 150.75,
+          "y": 95.775,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "9",
+          "net": "GND",
+          "x": 151.275,
+          "y": 95.25,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "10",
+          "net": "Net-(U3-CAP)",
+          "x": 151.275,
+          "y": 94.75,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "11",
+          "net": "GND",
+          "x": 151.275,
+          "y": 94.25,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "12",
+          "net": "unconnected-(U3-NC-Pad12)",
+          "x": 151.275,
+          "y": 93.75,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "13",
+          "net": "/IMU/IMU_3V3",
+          "x": 150.75,
+          "y": 93.225,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "14",
+          "net": "unconnected-(U3-NC-Pad14)",
+          "x": 150.25,
+          "y": 93.225,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "15",
+          "net": "/MAG_DRDY",
+          "x": 149.75,
+          "y": 93.225,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "16",
+          "net": "/IMU_SDA",
+          "x": 149.25,
+          "y": 93.225,
+          "w": 0.3,
+          "h": 0.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C45",
+      "footprint": "Capacitor_SMD:C_2220_5750Metric_Pad1.97x5.40mm_HandSolder",
+      "x": 87.6,
+      "y": 82.25,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 90.2375,
+          "y": 82.25,
+          "w": 1.975,
+          "h": 5.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 84.9625,
+          "y": 82.25,
+          "w": 1.975,
+          "h": 5.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R30",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 177.9,
+      "y": 79.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 177.9,
+          "y": 80.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U7-VREF)",
+          "x": 177.9,
+          "y": 78.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R20",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 163.0,
+      "y": 62.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_MOTOR_DIR",
+          "x": 163.0,
+          "y": 61.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 163.0,
+          "y": 63.5,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J7",
+      "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+      "x": 177.955,
+      "y": 53.7225,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Pump Driver/PUMP_OUT1",
+          "x": 177.955,
+          "y": 53.7225,
+          "w": 2.08,
+          "h": 3.6,
+          "drill_x": 1.4,
+          "drill_y": 1.4
+        },
+        {
+          "number": "2",
+          "net": "/Pump Driver/PUMP_OUT2",
+          "x": 183.035,
+          "y": 53.7225,
+          "w": 2.08,
+          "h": 3.6,
+          "drill_x": 1.4,
+          "drill_y": 1.4
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 70.0,
+      "y": 83.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "x": 70.0,
+          "y": 84.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-FB)",
+          "x": 70.0,
+          "y": 82.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C20",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 119.0,
+      "y": 59.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 120.0375,
+          "y": 59.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 117.9625,
+          "y": 59.0,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "D2",
+      "footprint": "Diode_SMD:D_SMB_Handsoldering",
+      "x": 100.6,
+      "y": 70.1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 100.6,
+          "y": 67.4,
+          "w": 3.5,
+          "h": 2.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "x": 100.6,
+          "y": 72.8,
+          "w": 3.5,
+          "h": 2.3,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP33",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 124.0,
+      "y": 88.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RIGHT_CURRENT_SENSE",
+          "x": 124.0,
+          "y": 88.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R46",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 123.5,
+      "y": 70.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Wheel Motor Drivers/LEFT_CURRENT_RAW",
+          "x": 123.5,
+          "y": 69.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/LEFT_CURRENT_SENSE",
+          "x": 123.5,
+          "y": 71.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 75.0,
+      "y": 79.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 74.0,
+          "y": 79.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "Net-(U1-EN)",
+          "x": 76.0,
+          "y": 79.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "TP2",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "x": 93.0,
+      "y": 73.5,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/VBAT_PROTECTED",
+          "x": 93.0,
+          "y": 73.5,
+          "w": 2.0,
+          "h": 2.0,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "F1",
+      "footprint": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+      "x": 85.54,
+      "y": 53.3,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/Power Input/VBAT_RAW",
+          "x": 85.54,
+          "y": 53.3,
+          "w": 2.78,
+          "h": 2.78,
+          "drill_x": 1.78,
+          "drill_y": 1.78
+        },
+        {
+          "number": "1",
+          "net": "/Power Input/VBAT_RAW",
+          "x": 85.54,
+          "y": 56.7,
+          "w": 2.78,
+          "h": 2.78,
+          "drill_x": 1.78,
+          "drill_y": 1.78
+        },
+        {
+          "number": "2",
+          "net": "/Power Input/VBAT_FUSED",
+          "x": 95.46,
+          "y": 53.3,
+          "w": 2.78,
+          "h": 2.78,
+          "drill_x": 1.78,
+          "drill_y": 1.78
+        },
+        {
+          "number": "2",
+          "net": "/Power Input/VBAT_FUSED",
+          "x": 95.46,
+          "y": 56.7,
+          "w": 2.78,
+          "h": 2.78,
+          "drill_x": 1.78,
+          "drill_y": 1.78
+        }
+      ]
+    },
+    {
+      "ref": "R28",
+      "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "x": 176.5,
+      "y": 75.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PUMP_nFAULT",
+          "x": 176.5,
+          "y": 76.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "x": 176.5,
+          "y": 74.0,
+          "w": 1.2,
+          "h": 1.4,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "C26",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 148.35,
+      "y": 61.65,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 148.35,
+          "y": 60.6125,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/VBAT_PROTECTED",
+          "x": 148.35,
+          "y": 62.6875,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "J4",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "x": 145.5,
+      "y": 104.0,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 145.5,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "2",
+          "net": "/MCU and Debug/UART_TX",
+          "x": 148.04,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        },
+        {
+          "number": "3",
+          "net": "/MCU and Debug/UART_RX",
+          "x": 150.58,
+          "y": 104.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill_x": 1.0,
+          "drill_y": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "C19",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+      "x": 137.5125,
+      "y": 91.4625,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "x": 138.55,
+          "y": 91.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        },
+        {
+          "number": "2",
+          "net": "/IMU/IMU_3V3",
+          "x": 136.475,
+          "y": 91.4625,
+          "w": 1.175,
+          "h": 1.45,
+          "drill_x": 0.0,
+          "drill_y": 0.0
+        }
+      ]
+    }
+  ]
+}

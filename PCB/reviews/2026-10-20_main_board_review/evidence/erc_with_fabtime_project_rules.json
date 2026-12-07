@@ -1,0 +1,133 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-20T16:07:09",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936",
+            "violations": []
+        },
+        {
+            "path": "/Power Input/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/7e16ee99-a60d-4540-93ea-d78e8d1fceb0",
+            "violations": []
+        },
+        {
+            "path": "/3V3 Regulator/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/dd36d959-80d7-4113-b7f6-7850e5ef7f85",
+            "violations": []
+        },
+        {
+            "path": "/MCU and Debug/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/45c4e2c5-b9d4-47ea-a9cb-efa488f79d46",
+            "violations": []
+        },
+        {
+            "path": "/IMU/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/f35baf81-74ae-4b98-a1d9-834a77cbbf04",
+            "violations": [
+                {
+                    "comment": "BMI270 uses I2C. Pin 1 SDO is grounded to select address 0x68, datasheet section 6.5.",
+                    "description": "Conflict problem between pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [SDO, Bidirectional, Line]",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 67.31
+                            },
+                            "uuid": "cf3a6a9c-1f5c-47d6-88df-a89224119a55"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 135.89,
+                                "y": 30.48
+                            },
+                            "uuid": "9f080cf7-e7a6-4173-ad7a-25bfad875639"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "comment": "MMC5983MA uses I2C. Pin 5 SPI_SDO is grounded per the manufacturer reference circuit, datasheet page 10.",
+                    "description": "Conflict problem between pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 5 [SPI_SDO, Output, Line]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 69.85
+                            },
+                            "uuid": "4467cb5e-e8eb-4382-8cae-254ba23c48e2"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 135.89,
+                                "y": 30.48
+                            },
+                            "uuid": "9f080cf7-e7a6-4173-ad7a-25bfad875639"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Wheel Motor Drivers/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/4307bb5c-25f0-4673-8f85-08b1f796b21a",
+            "violations": []
+        },
+        {
+            "path": "/Pump Driver/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/fcba3a97-6350-4290-8d85-62501f81c331",
+            "violations": []
+        },
+        {
+            "path": "/ToF Interfaces/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/031e8798-c040-4014-ac2b-456d2e098360",
+            "violations": []
+        },
+        {
+            "path": "/Cliff Sensors/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/64d6670f-ce5c-4927-8337-f2cb25148a21",
+            "violations": []
+        },
+        {
+            "path": "/Bumper Inputs/",
+            "uuid_path": "/fd7a33eb-073c-47fb-aef9-ff9d9c932936/f0befa8c-7f3c-4681-8b57-4b3c11de7a72",
+            "violations": []
+        }
+    ],
+    "source": "main_stm_board.kicad_sch"
+}

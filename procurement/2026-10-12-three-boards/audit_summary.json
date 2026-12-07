@@ -1,0 +1,15 @@
+{
+  "web_id": "377765794",
+  "share_url": "https://www.digikey.com/short/bmq2h7m5",
+  "lines": 53,
+  "required_boards": 3,
+  "populated_references_per_board": 129,
+  "pieces_per_board_with_holder": 130,
+  "all_three_board_requirements_covered": true,
+  "all_12_saved_source_hashes_unchanged": true,
+  "backorder_lines": 0,
+  "subtotal": 206.95,
+  "tariff_estimate": 33.63,
+  "shipping_estimate": 4.99,
+  "total_estimate": 245.57
+}

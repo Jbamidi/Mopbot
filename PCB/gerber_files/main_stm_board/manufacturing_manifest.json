@@ -1,0 +1,86 @@
+{
+  "status": "Verified fabrication artwork; user visual CAM review and final options/order pending",
+  "source_board": {
+    "sha256": "e87bf44ba3f7882243dde1002089ff5112ac3028fa41c871f38d2217805302a8",
+    "saved_local": "2026-10-11T22:09:11.815496",
+    "bytes": 2213902
+  },
+  "source_project": {
+    "sha256": "4f7bec9c1cb8f2f3d5e6de47f67d96482db191960fd29139b64a7de0fbff4c43",
+    "saved_local": "2026-10-11T17:16:41.743608"
+  },
+  "exports": [
+    {
+      "name": "main_stm_board-B_Cu.gbl",
+      "bytes": 381319,
+      "sha256": "ca2b044f4bf6591b4a26934b59affa72bbfabe43a777e219211d735ac7683ef4"
+    },
+    {
+      "name": "main_stm_board-B_Mask.gbs",
+      "bytes": 4825,
+      "sha256": "da261f7e41a0774de51e3b7c526d969911a840d1a6a32667d6a528f3d8d04717"
+    },
+    {
+      "name": "main_stm_board-B_Paste.gbp",
+      "bytes": 474,
+      "sha256": "adce3ab5427c0eb27784ac0aaa6b19db5876912e66e279884719a0f97791e591"
+    },
+    {
+      "name": "main_stm_board-B_Silkscreen.gbo",
+      "bytes": 4837,
+      "sha256": "9f76cdcabe0cf3c9da82a06ae195b6cc7ce511e774174d42be1770b4fb684f39"
+    },
+    {
+      "name": "main_stm_board-Edge_Cuts.gm1",
+      "bytes": 636,
+      "sha256": "a69a5d875a572d695fd01998a8ea7ea8156f9b885b7da66c8ff79903a2cad9a6"
+    },
+    {
+      "name": "main_stm_board-F_Cu.gtl",
+      "bytes": 653630,
+      "sha256": "3e191811b66c3dd5303ebfde415a29995a5b8508adadb818f7b467acbaadc029"
+    },
+    {
+      "name": "main_stm_board-F_Mask.gts",
+      "bytes": 21428,
+      "sha256": "7ff0d09f421395064d29f934c4174094f1c353f65ef648732f7b1d6a7439c33b"
+    },
+    {
+      "name": "main_stm_board-F_Paste.gtp",
+      "bytes": 17043,
+      "sha256": "4b6ded13472afa0fd4281b0f66acf25086242e5cf1dcb59d20b6f5e177df828e"
+    },
+    {
+      "name": "main_stm_board-F_Silkscreen.gto",
+      "bytes": 192796,
+      "sha256": "4073f64fcf0e376e14b3624d98c4c5cb134468e6d37a94fa038fc3cd65808d85"
+    },
+    {
+      "name": "main_stm_board-job.gbrjob",
+      "bytes": 2876,
+      "sha256": "8c1a98407ba40a514e009caa908fb8466e7243a5628d8ba8058dfca2252759a1"
+    },
+    {
+      "name": "main_stm_board-NPTH.drl",
+      "bytes": 399,
+      "sha256": "b65e9b5bf3638ab2efda4c7327965006d179126f21a1156608257d6d40d16298"
+    },
+    {
+      "name": "main_stm_board-PTH.drl",
+      "bytes": 8426,
+      "sha256": "5a19cce7d0cab8481ab555d4d1c0e2d0249166f517fd2504c3d0637438781414"
+    }
+  ],
+  "archives": {
+    "Mopbot_Main_Fab_2026-10-11.zip": {
+      "entries": 12,
+      "bytes": 292931,
+      "sha256": "7e27fea3aec562d569198c7a9bfdfbd40bdd27fc09841bf82a2ba12c489b03d9"
+    },
+    "Mopbot_Main_Stencil_2026-10-11.zip": {
+      "entries": 2,
+      "bytes": 4092,
+      "sha256": "a7a21a404b37a033608790f1a9265569f1d4cdbac5cf5b5172d9a41d466ef7ca"
+    }
+  }
+}

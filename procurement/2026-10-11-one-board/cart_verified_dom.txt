@@ -1,0 +1,2308 @@
+- document
+- banner:
+  - text: 
+  - img "DigiKey - Electronic Components Distributor"
+  - 'searchbox "Enter keyword or part #"'
+  - button "Search":  
+  - button " Upload a List"
+  - link "Account":
+    - /url: /MyDigiKey?site=US&lang=en
+    - generic: Hello, Jashwanth Bamidi
+    - generic: Account & Lists 
+  - text: 
+  - link "Edit Settings":
+    - /url: "#"
+    - img "Edit Settings"
+  - link "Shopping Cart":
+    - /url: /ordering/shoppingcart?lang=en
+    - text:  53 item(s) 
+- text: 
+- list:
+  - link "Products ":
+    - /url: /en/products
+  - text:                 
+  - link "Manufacturers ":
+    - /url: /en/supplier-centers
+  - text:                
+  - generic: Resources 
+  - text:    
+  - link "Request a Quote":
+    - /url: /en/mylists/
+- link "Tariff Resource Updates":
+  - /url: /en/resources/tariff-resources
+- text:  
+- generic: 
+- generic: Attention - Due to high order volume, orders may require an additional business day to process.
+- heading "Shopping Cart" [level=1]
+- textbox "Name This Cart": Mopbot main - 1 board plus spares
+- option "Add Parts From" [selected]
+- option
+- option "Carts & Orders"
+- option "Quotes"
+- option "Lists"
+- generic: Add Parts From
+- generic: 
+- listbox:
+  - option
+  - text: Carts & Orders
+  - option "Carts & Orders":
+    - generic: Carts & Orders
+  - text: Quotes
+  - option "Quotes":
+    - generic: Quotes
+  - text: Lists
+  - option "Lists":
+    - generic: Lists
+- generic: 
+- text: Share Copy
+- generic: 
+- text: Download
+- text:  
+- generic: 
+- text: Product(s) in your cart will require an additional day of processing.
+- link "Learn More":
+  - /url: "#"
+- text: 
+- table:
+  - rowgroup:
+    - row "Product Details Quantity Availability Unit Price Extended Price":
+      - columnheader:
+        - checkbox
+      - columnheader
+      - columnheader "Product Details"
+      - columnheader "Quantity"
+      - columnheader "Availability"
+      - columnheader "Unit Price"
+      - columnheader "Extended Price"
+  - rowgroup:
+    - row "1 296-LMR51430XFDDCRCT-ND 296-LMR51430XFDDCRCT-ND LMR51430XFDDCR Texas Instruments IC REG BUCK ADJ 3A SOT23-6 U1 2 Cut Tape (CT) Immediate 2.08000 $4.16":
+      - cell "1":
+        - checkbox
+        - text: "1"
+      - cell "296-LMR51430XFDDCRCT-ND":
+        - img "296-LMR51430XFDDCRCT-ND"
+      - cell "296-LMR51430XFDDCRCT-ND LMR51430XFDDCR Texas Instruments IC REG BUCK ADJ 3A SOT23-6 U1":
+        - link "296-LMR51430XFDDCRCT-ND":
+          - /url: /en/products/detail/texas-instruments/LMR51430XFDDCR/17878356
+        - generic: LMR51430XFDDCR
+        - generic: Texas Instruments
+        - generic: IC REG BUCK ADJ 3A SOT23-6
+        - textbox "Customer Reference": U1
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "2.08000":
+        - generic: ": 2.08000"
+      - cell "$4.16":
+        - generic: ": $4.16"
+    - row "2 497-18341-ND 497-18341-ND STM32G071RBT6 STMicroelectronics IC MCU 32BIT 128KB FLASH 64LQFP U2 2 Immediate 4.36000 $8.72":
+      - cell "2":
+        - checkbox
+        - text: "2"
+      - cell "497-18341-ND":
+        - img "497-18341-ND"
+      - cell "497-18341-ND STM32G071RBT6 STMicroelectronics IC MCU 32BIT 128KB FLASH 64LQFP U2":
+        - link "497-18341-ND":
+          - /url: /en/products/detail/stmicroelectronics/STM32G071RBT6/9749146
+        - generic: STM32G071RBT6
+        - generic: STMicroelectronics
+        - generic: IC MCU 32BIT 128KB FLASH 64LQFP
+        - textbox "Customer Reference": U2
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "4.36000":
+        - generic: ": 4.36000"
+      - cell "$8.72":
+        - generic: ": $8.72"
+    - 'row "Estimated Tariff:  0.88652 $1.77"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.88652":
+        - generic: "0.88652"
+      - cell "$1.77":
+        - generic: $1.77
+    - row "3 1267-MMC5983MACT-ND 1267-MMC5983MACT-ND MMC5983MA Memsic Inc. SEN MR I2C/SPI 16-LGA U3 2 Cut Tape (CT) Immediate 3.32000 $6.64":
+      - cell "3":
+        - checkbox
+        - text: "3"
+      - cell "1267-MMC5983MACT-ND":
+        - img "1267-MMC5983MACT-ND"
+      - cell "1267-MMC5983MACT-ND MMC5983MA Memsic Inc. SEN MR I2C/SPI 16-LGA U3":
+        - link "1267-MMC5983MACT-ND":
+          - /url: /en/products/detail/memsic-inc/MMC5983MA/10452795
+        - generic: MMC5983MA
+        - generic: Memsic Inc.
+        - generic: SEN MR I2C/SPI 16-LGA
+        - textbox "Customer Reference": U3
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "3.32000":
+        - generic: ": 3.32000"
+      - cell "$6.64":
+        - generic: ": $6.64"
+    - 'row "Estimated Tariff:  1.24500 $2.49"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "1.24500":
+        - generic: "1.24500"
+      - cell "$2.49":
+        - generic: $2.49
+    - row "4 828-1091-1-ND 828-1091-1-ND BMI270 Bosch Sensortec IMU ACCEL/GYRO I2C/SPI 14LGA U4 2 Cut Tape (CT) Immediate 4.23000 $8.46":
+      - cell "4":
+        - checkbox
+        - text: "4"
+      - cell "828-1091-1-ND":
+        - img "828-1091-1-ND"
+      - cell "828-1091-1-ND BMI270 Bosch Sensortec IMU ACCEL/GYRO I2C/SPI 14LGA U4":
+        - link "828-1091-1-ND":
+          - /url: /en/products/detail/bosch-sensortec/BMI270/9974486
+        - generic: BMI270
+        - generic: Bosch Sensortec
+        - generic: IMU ACCEL/GYRO I2C/SPI 14LGA
+        - textbox "Customer Reference": U4
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "4.23000":
+        - generic: ": 4.23000"
+      - cell "$8.46":
+        - generic: ": $8.46"
+    - 'row "Estimated Tariff:  0.33840 $0.68"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.33840":
+        - generic: "0.33840"
+      - cell "$0.68":
+        - generic: $0.68
+    - row "5 296-53515-1-ND 296-53515-1-ND DRV8876PWPR Texas Instruments IC MOTOR DRIVER DC 5.5V 16HTSSOP U5 U6 U7 5 Cut Tape (CT) Immediate 2.07000 $10.35":
+      - cell "5":
+        - checkbox
+        - text: "5"
+      - cell "296-53515-1-ND":
+        - img "296-53515-1-ND"
+      - cell "296-53515-1-ND DRV8876PWPR Texas Instruments IC MOTOR DRIVER DC 5.5V 16HTSSOP U5 U6 U7":
+        - link "296-53515-1-ND":
+          - /url: /en/products/detail/texas-instruments/DRV8876PWPR/10270191
+        - generic: DRV8876PWPR
+        - generic: Texas Instruments
+        - generic: IC MOTOR DRIVER DC 5.5V 16HTSSOP
+        - textbox "Customer Reference": U5 U6 U7
+      - cell "5 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "5"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "2.07000":
+        - generic: ": 2.07000"
+      - cell "$10.35":
+        - generic: ": $10.35"
+    - row "6 296-TPS22919DCKRCT-ND 296-TPS22919DCKRCT-ND TPS22919DCKR Texas Instruments IC POWER SW SC-70-6 U8 3 Cut Tape (CT) Immediate 0.25000 $0.75":
+      - cell "6":
+        - checkbox
+        - text: "6"
+      - cell "296-TPS22919DCKRCT-ND":
+        - img "296-TPS22919DCKRCT-ND"
+      - cell "296-TPS22919DCKRCT-ND TPS22919DCKR Texas Instruments IC POWER SW SC-70-6 U8":
+        - link "296-TPS22919DCKRCT-ND":
+          - /url: /en/products/detail/texas-instruments/TPS22919DCKR/10434801
+        - generic: TPS22919DCKR
+        - generic: Texas Instruments
+        - generic: IC POWER SW SC-70-6
+        - textbox "Customer Reference": U8
+      - cell "3 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "3"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.25000":
+        - generic: ": 0.25000"
+      - cell "$0.75":
+        - generic: ": $0.75"
+    - row "7 445-5723-1-ND 445-5723-1-ND CGA6P1X7R1C226M250AC TDK CAP CER 22UF 16V X7R 1210 C7 C8 C14 C16 C46 10 Cut Tape (CT) Immediate 0.80200 $8.02":
+      - cell "7":
+        - checkbox
+        - text: "7"
+      - cell "445-5723-1-ND":
+        - img "445-5723-1-ND"
+      - cell "445-5723-1-ND CGA6P1X7R1C226M250AC TDK CAP CER 22UF 16V X7R 1210 C7 C8 C14 C16 C46":
+        - link "445-5723-1-ND":
+          - /url: /en/products/detail/tdk/CGA6P1X7R1C226M250AC/2443201
+        - generic: CGA6P1X7R1C226M250AC
+        - generic: TDK
+        - generic: CAP CER 22UF 16V X7R 1210
+        - textbox "Customer Reference": C7 C8 C14 C16 C46
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.80200":
+        - generic: ": 0.80200"
+      - cell "$8.02":
+        - generic: ": $8.02"
+    - 'row "Estimated Tariff:  0.06416 $0.64"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.06416":
+        - generic: "0.06416"
+      - cell "$0.64":
+        - generic: $0.64
+    - row "8 445-3492-1-ND 445-3492-1-ND C5750X7R1H106K230KB TDK CAP CER 10UF 50V X7R 2220 C4 C45 3 Cut Tape (CT) Immediate 2.05000 $6.15":
+      - cell "8":
+        - checkbox
+        - text: "8"
+      - cell "445-3492-1-ND":
+        - img "445-3492-1-ND"
+      - cell "445-3492-1-ND C5750X7R1H106K230KB TDK CAP CER 10UF 50V X7R 2220 C4 C45":
+        - link "445-3492-1-ND":
+          - /url: /en/products/detail/tdk/C5750X7R1H106K230KB/1834528
+        - generic: C5750X7R1H106K230KB
+        - generic: TDK
+        - generic: CAP CER 10UF 50V X7R 2220
+        - textbox "Customer Reference": C4 C45
+      - cell "3 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "3"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "2.05000":
+        - generic: ": 2.05000"
+      - cell "$6.15":
+        - generic: ": $6.15"
+    - 'row "Estimated Tariff:  0.16400 $0.49"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.16400":
+        - generic: "0.16400"
+      - cell "$0.49":
+        - generic: $0.49
+    - row "9 36-3568-ND 36-3568-ND 3568 Keystone Electronics FUSE HOLDER BLADE 500V 30A PCB F1 holder 2 Immediate 1.31000 $2.62":
+      - cell "9":
+        - checkbox
+        - text: "9"
+      - cell "36-3568-ND":
+        - img "36-3568-ND"
+      - cell "36-3568-ND 3568 Keystone Electronics FUSE HOLDER BLADE 500V 30A PCB F1 holder":
+        - link "36-3568-ND":
+          - /url: /en/products/detail/keystone-electronics/3568/2137306
+        - generic: "3568"
+        - generic: Keystone Electronics
+        - generic: FUSE HOLDER BLADE 500V 30A PCB
+        - textbox "Customer Reference": F1 holder
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "1.31000":
+        - generic: ": 1.31000"
+      - cell "$2.62":
+        - generic: ": $2.62"
+    - row "10 311-1140-1-ND 311-1140-1-ND CC0805KRX7R9BB104 YAGEO CAP CER 0.1UF 50V X7R 0805 100nF 50V 0805 30 Cut Tape (CT) Immediate 0.09800 $2.94":
+      - cell "10":
+        - checkbox
+        - text: "10"
+      - cell "311-1140-1-ND":
+        - img "311-1140-1-ND"
+      - cell "311-1140-1-ND CC0805KRX7R9BB104 YAGEO CAP CER 0.1UF 50V X7R 0805 100nF 50V 0805":
+        - link "311-1140-1-ND":
+          - /url: /en/products/detail/yageo/CC0805KRX7R9BB104/302874
+        - generic: CC0805KRX7R9BB104
+        - generic: YAGEO
+        - generic: CAP CER 0.1UF 50V X7R 0805
+        - textbox "Customer Reference": 100nF 50V 0805
+      - cell "30 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "30"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.09800":
+        - generic: ": 0.09800"
+      - cell "$2.94":
+        - generic: ": $2.94"
+    - 'row "Estimated Tariff:  0.02757 $0.83"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.02757":
+        - generic: "0.02757"
+      - cell "$0.83":
+        - generic: $0.83
+    - row "11 311-1136-1-ND 311-1136-1-ND CC0805KRX7R9BB103 YAGEO CAP CER 10000PF 50V X7R 0805 10nF 50V 0805 10 Cut Tape (CT) Immediate 0.07800 $0.78":
+      - cell "11":
+        - checkbox
+        - text: "11"
+      - cell "311-1136-1-ND":
+        - img "311-1136-1-ND"
+      - cell "311-1136-1-ND CC0805KRX7R9BB103 YAGEO CAP CER 10000PF 50V X7R 0805 10nF 50V 0805":
+        - link "311-1136-1-ND":
+          - /url: /en/products/detail/yageo/CC0805KRX7R9BB103/302870
+        - generic: CC0805KRX7R9BB103
+        - generic: YAGEO
+        - generic: CAP CER 10000PF 50V X7R 0805
+        - textbox "Customer Reference": 10nF 50V 0805
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.07800":
+        - generic: ": 0.07800"
+      - cell "$0.78":
+        - generic: ": $0.78"
+    - 'row "Estimated Tariff:  0.00944 $0.09"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00944":
+        - generic: "0.00944"
+      - cell "$0.09":
+        - generic: $0.09
+    - row "12 490-5899-1-ND 490-5899-1-ND GRM219R71E105KA88D Murata Electronics CAP CER 1UF 25V X7R 0805 C15 C42 5 Cut Tape (CT) Immediate 0.26000 $1.30":
+      - cell "12":
+        - checkbox
+        - text: "12"
+      - cell "490-5899-1-ND":
+        - img "490-5899-1-ND"
+      - cell "490-5899-1-ND GRM219R71E105KA88D Murata Electronics CAP CER 1UF 25V X7R 0805 C15 C42":
+        - link "490-5899-1-ND":
+          - /url: /en/products/detail/murata-electronics/GRM219R71E105KA88D/2546469
+        - generic: GRM219R71E105KA88D
+        - generic: Murata Electronics
+        - generic: CAP CER 1UF 25V X7R 0805
+        - textbox "Customer Reference": C15 C42
+      - cell "5 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "5"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.26000":
+        - generic: ": 0.26000"
+      - cell "$1.30":
+        - generic: ": $1.30"
+    - row "13 1276-3102-1-ND 1276-3102-1-ND CL31B106KLHNFNE Samsung Electro-Mechanics CAP CER 10UF 35V X7R 1206 C10 2 Cut Tape (CT) Immediate 0.96000 $1.92":
+      - cell "13":
+        - checkbox
+        - text: "13"
+      - cell "1276-3102-1-ND":
+        - img "1276-3102-1-ND"
+      - cell "1276-3102-1-ND CL31B106KLHNFNE Samsung Electro-Mechanics CAP CER 10UF 35V X7R 1206 C10":
+        - link "1276-3102-1-ND":
+          - /url: /en/products/detail/samsung-electro-mechanics/CL31B106KLHNFNE/3888760
+        - generic: CL31B106KLHNFNE
+        - generic: Samsung Electro-Mechanics
+        - generic: CAP CER 10UF 35V X7R 1206
+        - textbox "Customer Reference": C10
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.96000":
+        - generic: ": 0.96000"
+      - cell "$1.92":
+        - generic: ": $1.92"
+    - 'row "Estimated Tariff:  0.27005 $0.54"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.27005":
+        - generic: "0.27005"
+      - cell "$0.54":
+        - generic: $0.54
+    - row "14 P12415-ND P12415-ND EEU-FM1V471 Panasonic Industry CAP ALUM 470UF 20% 35V RADIAL TH C2 2 Immediate 1.07000 $2.14":
+      - cell "14":
+        - checkbox
+        - text: "14"
+      - cell "P12415-ND":
+        - img "P12415-ND"
+      - cell "P12415-ND EEU-FM1V471 Panasonic Industry CAP ALUM 470UF 20% 35V RADIAL TH C2":
+        - link "P12415-ND":
+          - /url: /en/products/detail/panasonic-industry/EEU-FM1V471/613776
+        - generic: EEU-FM1V471
+        - generic: Panasonic Industry
+        - generic: CAP ALUM 470UF 20% 35V RADIAL TH
+        - textbox "Customer Reference": C2
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "1.07000":
+        - generic: ": 1.07000"
+      - cell "$2.14":
+        - generic: ": $2.14"
+    - 'row "Estimated Tariff:  0.10012 $0.20"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.10012":
+        - generic: "0.10012"
+      - cell "$0.20":
+        - generic: $0.20
+    - row "15 10-EEU-FR1V221BJCT-ND 10-EEU-FR1V221BJCT-ND EEU-FR1V221BJ Panasonic Industry CAP ALUM 220UF 20% 35V RADIAL TH C21 C27 3 Cut Tape (CT) Immediate 0.72000 $2.16":
+      - cell "15":
+        - checkbox
+        - text: "15"
+      - cell "10-EEU-FR1V221BJCT-ND":
+        - img "10-EEU-FR1V221BJCT-ND"
+      - cell "10-EEU-FR1V221BJCT-ND EEU-FR1V221BJ Panasonic Industry CAP ALUM 220UF 20% 35V RADIAL TH C21 C27":
+        - link "10-EEU-FR1V221BJCT-ND":
+          - /url: /en/products/detail/panasonic-industry/EEU-FR1V221BJ/14113901
+        - generic: EEU-FR1V221BJ
+        - generic: Panasonic Industry
+        - generic: CAP ALUM 220UF 20% 35V RADIAL TH
+        - textbox "Customer Reference": C21 C27
+      - cell "3 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "3"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Tape & Box"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.72000":
+        - generic: ": 0.72000"
+      - cell "$2.16":
+        - generic: ": $2.16"
+    - 'row "Estimated Tariff:  0.05400 $0.16"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.05400":
+        - generic: "0.05400"
+      - cell "$0.16":
+        - generic: $0.16
+    - row "16 P14454-ND P14454-ND EEU-FR1H101 Panasonic Industry CAP ALUM 100UF 20% 50V RADIAL TH C32 2 Immediate 0.71000 $1.42":
+      - cell "16":
+        - checkbox
+        - text: "16"
+      - cell "P14454-ND":
+        - img "P14454-ND"
+      - cell "P14454-ND EEU-FR1H101 Panasonic Industry CAP ALUM 100UF 20% 50V RADIAL TH C32":
+        - link "P14454-ND":
+          - /url: /en/products/detail/panasonic-industry/EEU-FR1H101/2433588
+        - generic: EEU-FR1H101
+        - generic: Panasonic Industry
+        - generic: CAP ALUM 100UF 20% 50V RADIAL TH
+        - textbox "Customer Reference": C32
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.71000":
+        - generic: ": 0.71000"
+      - cell "$1.42":
+        - generic: ": $1.42"
+    - 'row "Estimated Tariff:  0.06871 $0.14"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.06871":
+        - generic: "0.06871"
+      - cell "$0.14":
+        - generic: $0.14
+    - row "17 YAG1906CT-ND YAG1906CT-ND RT0805BRD0747K5L YAGEO RES SMD 47.5K OHM 0.1% 1/8W 0805 R4 47.5k 0.1pct 5 Cut Tape (CT) Immediate 0.10000 $0.50":
+      - cell "17":
+        - checkbox
+        - text: "17"
+      - cell "YAG1906CT-ND":
+        - img "YAG1906CT-ND"
+      - cell "YAG1906CT-ND RT0805BRD0747K5L YAGEO RES SMD 47.5K OHM 0.1% 1/8W 0805 R4 47.5k 0.1pct":
+        - link "YAG1906CT-ND":
+          - /url: /en/products/detail/yageo/RT0805BRD0747K5L/1075916
+        - generic: RT0805BRD0747K5L
+        - generic: YAGEO
+        - generic: RES SMD 47.5K OHM 0.1% 1/8W 0805
+        - textbox "Customer Reference": R4 47.5k 0.1pct
+      - cell "5 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "5"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.10000":
+        - generic: ": 0.10000"
+      - cell "$0.50":
+        - generic: ": $0.50"
+    - 'row "Estimated Tariff:  0.00750 $0.04"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00750":
+        - generic: "0.00750"
+      - cell "$0.04":
+        - generic: $0.04
+    - row "18 YAG4819CT-ND YAG4819CT-ND RT0805BRD0710K2L YAGEO RES SMD 10.2K OHM 0.1% 1/8W 0805 R5 10.2k 0.1pct 5 Cut Tape (CT) Immediate 0.10000 $0.50":
+      - cell "18":
+        - checkbox
+        - text: "18"
+      - cell "YAG4819CT-ND":
+        - img "YAG4819CT-ND"
+      - cell "YAG4819CT-ND RT0805BRD0710K2L YAGEO RES SMD 10.2K OHM 0.1% 1/8W 0805 R5 10.2k 0.1pct":
+        - link "YAG4819CT-ND":
+          - /url: /en/products/detail/yageo/RT0805BRD0710K2L/1075547
+        - generic: RT0805BRD0710K2L
+        - generic: YAGEO
+        - generic: RES SMD 10.2K OHM 0.1% 1/8W 0805
+        - textbox "Customer Reference": R5 10.2k 0.1pct
+      - cell "5 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "5"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.10000":
+        - generic: ": 0.10000"
+      - cell "$0.50":
+        - generic: ": $0.50"
+    - 'row "Estimated Tariff:  0.01600 $0.08"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.01600":
+        - generic: "0.01600"
+      - cell "$0.08":
+        - generic: $0.08
+    - row "19 311-10.0KCRCT-ND 311-10.0KCRCT-ND RC0805FR-0710KL YAGEO RES 10K OHM 1% 1/8W 0805 10k 0805 30 Cut Tape (CT) Immediate 0.02560 $0.77":
+      - cell "19":
+        - checkbox
+        - text: "19"
+      - cell "311-10.0KCRCT-ND":
+        - img "311-10.0KCRCT-ND"
+      - cell "311-10.0KCRCT-ND RC0805FR-0710KL YAGEO RES 10K OHM 1% 1/8W 0805 10k 0805":
+        - link "311-10.0KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-0710KL/727535
+        - generic: RC0805FR-0710KL
+        - generic: YAGEO
+        - generic: RES 10K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": 10k 0805
+      - cell "30 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "30"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.02560":
+        - generic: ": 0.02560"
+      - cell "$0.77":
+        - generic: ": $0.77"
+    - 'row "Estimated Tariff:  0.00499 $0.15"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00499":
+        - generic: "0.00499"
+      - cell "$0.15":
+        - generic: $0.15
+    - row "20 311-13.3KCRCT-ND 311-13.3KCRCT-ND RC0805FR-0713K3L YAGEO RES 13.3K OHM 1% 1/8W 0805 R7 10 Cut Tape (CT) Immediate 0.03600 $0.36":
+      - cell "20":
+        - checkbox
+        - text: "20"
+      - cell "311-13.3KCRCT-ND":
+        - img "311-13.3KCRCT-ND"
+      - cell "311-13.3KCRCT-ND RC0805FR-0713K3L YAGEO RES 13.3K OHM 1% 1/8W 0805 R7":
+        - link "311-13.3KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-0713K3L/727586
+        - generic: RC0805FR-0713K3L
+        - generic: YAGEO
+        - generic: RES 13.3K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": R7
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03600":
+        - generic: ": 0.03600"
+      - cell "$0.36":
+        - generic: ": $0.36"
+    - 'row "Estimated Tariff:  0.00676 $0.07"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00676":
+        - generic: "0.00676"
+      - cell "$0.07":
+        - generic: $0.07
+    - row "21 311-100CRCT-ND 311-100CRCT-ND RC0805FR-07100RL YAGEO RES 100 OHM 1% 1/8W 0805 R52 10 Cut Tape (CT) Immediate 0.03400 $0.34":
+      - cell "21":
+        - checkbox
+        - text: "21"
+      - cell "311-100CRCT-ND":
+        - img "311-100CRCT-ND"
+      - cell "311-100CRCT-ND RC0805FR-07100RL YAGEO RES 100 OHM 1% 1/8W 0805 R52":
+        - link "311-100CRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-07100RL/727543
+        - generic: RC0805FR-07100RL
+        - generic: YAGEO
+        - generic: RES 100 OHM 1% 1/8W 0805
+        - textbox "Customer Reference": R52
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03400":
+        - generic: ": 0.03400"
+      - cell "$0.34":
+        - generic: ": $0.34"
+    - 'row "Estimated Tariff:  0.00662 $0.07"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00662":
+        - generic: "0.00662"
+      - cell "$0.07":
+        - generic: $0.07
+    - row "22 311-4.70KCRCT-ND 311-4.70KCRCT-ND RC0805FR-074K7L YAGEO RES 4.7K OHM 1% 1/8W 0805 4.7k 0805 10 Cut Tape (CT) Immediate 0.03400 $0.34":
+      - cell "22":
+        - checkbox
+        - text: "22"
+      - cell "311-4.70KCRCT-ND":
+        - img "311-4.70KCRCT-ND"
+      - cell "311-4.70KCRCT-ND RC0805FR-074K7L YAGEO RES 4.7K OHM 1% 1/8W 0805 4.7k 0805":
+        - link "311-4.70KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-074K7L/727929
+        - generic: RC0805FR-074K7L
+        - generic: YAGEO
+        - generic: RES 4.7K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": 4.7k 0805
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03400":
+        - generic: ": 0.03400"
+      - cell "$0.34":
+        - generic: ": $0.34"
+    - 'row "Estimated Tariff:  0.00598 $0.06"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00598":
+        - generic: "0.00598"
+      - cell "$0.06":
+        - generic: $0.06
+    - row "23 311-2.20KCRCT-ND 311-2.20KCRCT-ND RC0805FR-072K2L YAGEO RES 2.2K OHM 1% 1/8W 0805 2.2k 0805 10 Cut Tape (CT) Immediate 0.03400 $0.34":
+      - cell "23":
+        - checkbox
+        - text: "23"
+      - cell "311-2.20KCRCT-ND":
+        - img "311-2.20KCRCT-ND"
+      - cell "311-2.20KCRCT-ND RC0805FR-072K2L YAGEO RES 2.2K OHM 1% 1/8W 0805 2.2k 0805":
+        - link "311-2.20KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-072K2L/727676
+        - generic: RC0805FR-072K2L
+        - generic: YAGEO
+        - generic: RES 2.2K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": 2.2k 0805
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03400":
+        - generic: ": 0.03400"
+      - cell "$0.34":
+        - generic: ": $0.34"
+    - 'row "Estimated Tariff:  0.00669 $0.07"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00669":
+        - generic: "0.00669"
+      - cell "$0.07":
+        - generic: $0.07
+    - row "24 311-1.00KCRCT-ND 311-1.00KCRCT-ND RC0805FR-071KL YAGEO RES 1K OHM 1% 1/8W 0805 1k 0805 15 Cut Tape (CT) Immediate 0.03400 $0.51":
+      - cell "24":
+        - checkbox
+        - text: "24"
+      - cell "311-1.00KCRCT-ND":
+        - img "311-1.00KCRCT-ND"
+      - cell "311-1.00KCRCT-ND RC0805FR-071KL YAGEO RES 1K OHM 1% 1/8W 0805 1k 0805":
+        - link "311-1.00KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-071KL/727444
+        - generic: RC0805FR-071KL
+        - generic: YAGEO
+        - generic: RES 1K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": 1k 0805
+      - cell "15 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "15"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03400":
+        - generic: ": 0.03400"
+      - cell "$0.51":
+        - generic: ": $0.51"
+    - 'row "Estimated Tariff:  0.00670 $0.10"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00670":
+        - generic: "0.00670"
+      - cell "$0.10":
+        - generic: $0.10
+    - row "25 F987-ND F987-ND 0297003.WXNV Littelfuse Inc. FUSE AUTOMOTIVE 3A 32VDC BLADE F1 fuse 5 Immediate 0.34600 $1.73":
+      - cell "25":
+        - checkbox
+        - text: "25"
+      - cell "F987-ND":
+        - img "F987-ND"
+      - cell "F987-ND 0297003.WXNV Littelfuse Inc. FUSE AUTOMOTIVE 3A 32VDC BLADE F1 fuse":
+        - link "F987-ND":
+          - /url: /en/products/detail/littelfuse-inc/0297003-WXNV/146575
+        - generic: 0297003.WXNV
+        - generic: Littelfuse Inc.
+        - generic: FUSE AUTOMOTIVE 3A 32VDC BLADE
+        - textbox "Customer Reference": F1 fuse
+      - cell "5":
+        - text: ":"
+        - textbox: "5"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.34600":
+        - generic: ": 0.34600"
+      - cell "$1.73":
+        - generic: ": $1.73"
+    - 'row "Estimated Tariff:  0.05290 $0.26"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.05290":
+        - generic: "0.05290"
+      - cell "$0.26":
+        - generic: $0.26
+    - row "26 BZT52C12-TPMSCT-ND BZT52C12-TPMSCT-ND BZT52C12-TP MCC (Micro Commercial Components) DIODE ZENER 12V 500MW SOD123 D1 5 Cut Tape (CT) Immediate 0.14000 $0.70":
+      - cell "26":
+        - checkbox
+        - text: "26"
+      - cell "BZT52C12-TPMSCT-ND":
+        - img "BZT52C12-TPMSCT-ND"
+      - cell "BZT52C12-TPMSCT-ND BZT52C12-TP MCC (Micro Commercial Components) DIODE ZENER 12V 500MW SOD123 D1":
+        - link "BZT52C12-TPMSCT-ND":
+          - /url: /en/products/detail/mcc-micro-commercial-components/BZT52C12-TP/806054
+        - generic: BZT52C12-TP
+        - generic: MCC (Micro Commercial Components)
+        - generic: DIODE ZENER 12V 500MW SOD123
+        - textbox "Customer Reference": D1
+      - cell "5 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "5"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.14000":
+        - generic: ": 0.14000"
+      - cell "$0.70":
+        - generic: ": $0.70"
+    - 'row "Estimated Tariff:  0.01313 $0.07"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.01313":
+        - generic: "0.01313"
+      - cell "$0.07":
+        - generic: $0.07
+    - row "27 SMBJ15ALFCT-ND SMBJ15ALFCT-ND SMBJ15A Littelfuse Inc. TVS DIODE 15VWM 24.4VC DO214AA D2 3 Cut Tape (CT) Immediate 0.49000 $1.47":
+      - cell "27":
+        - checkbox
+        - text: "27"
+      - cell "SMBJ15ALFCT-ND":
+        - img "SMBJ15ALFCT-ND"
+      - cell "SMBJ15ALFCT-ND SMBJ15A Littelfuse Inc. TVS DIODE 15VWM 24.4VC DO214AA D2":
+        - link "SMBJ15ALFCT-ND":
+          - /url: /en/products/detail/littelfuse-inc/SMBJ15A/285980
+        - generic: SMBJ15A
+        - generic: Littelfuse Inc.
+        - generic: TVS DIODE 15VWM 24.4VC DO214AA
+        - textbox "Customer Reference": D2
+      - cell "3 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "3"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.49000":
+        - generic: ": 0.49000"
+      - cell "$1.47":
+        - generic: ": $1.47"
+    - 'row "Estimated Tariff:  0.11548 $0.35"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.11548":
+        - generic: "0.11548"
+      - cell "$0.35":
+        - generic: $0.35
+    - row "28 754-1935-1-ND 754-1935-1-ND APT2012LSECK/J3-PRV Kingbright LED RED CLEAR 2SMD D3 3 Cut Tape (CT) Immediate 0.47000 $1.41":
+      - cell "28":
+        - checkbox
+        - text: "28"
+      - cell "754-1935-1-ND":
+        - img "754-1935-1-ND"
+      - cell "754-1935-1-ND APT2012LSECK/J3-PRV Kingbright LED RED CLEAR 2SMD D3":
+        - link "754-1935-1-ND":
+          - /url: /en/products/detail/kingbright/APT2012LSECK-J3-PRV/5177436
+        - generic: APT2012LSECK/J3-PRV
+        - generic: Kingbright
+        - generic: LED RED CLEAR 2SMD
+        - textbox "Customer Reference": D3
+      - cell "3 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "3"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.47000":
+        - generic: ": 0.47000"
+      - cell "$1.41":
+        - generic: ": $1.41"
+    - 'row "Estimated Tariff:  0.10760 $0.32"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.10760":
+        - generic: "0.10760"
+      - cell "$0.32":
+        - generic: $0.32
+    - row "29 311-100KCRCT-ND 311-100KCRCT-ND RC0805FR-07100KL YAGEO RES 100K OHM 1% 1/8W 0805 100k 0805 10 Cut Tape (CT) Immediate 0.03600 $0.36":
+      - cell "29":
+        - checkbox
+        - text: "29"
+      - cell "311-100KCRCT-ND":
+        - img "311-100KCRCT-ND"
+      - cell "311-100KCRCT-ND RC0805FR-07100KL YAGEO RES 100K OHM 1% 1/8W 0805 100k 0805":
+        - link "311-100KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-07100KL/727544
+        - generic: RC0805FR-07100KL
+        - generic: YAGEO
+        - generic: RES 100K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": 100k 0805
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03600":
+        - generic: ": 0.03600"
+      - cell "$0.36":
+        - generic: ": $0.36"
+    - 'row "Estimated Tariff:  0.00707 $0.07"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00707":
+        - generic: "0.00707"
+      - cell "$0.07":
+        - generic: $0.07
+    - row "30 311-1.50KCRCT-ND 311-1.50KCRCT-ND RC0805FR-071K5L YAGEO RES 1.5K OHM 1% 1/8W 0805 1.5k 0805 10 Cut Tape (CT) Immediate 0.03400 $0.34":
+      - cell "30":
+        - checkbox
+        - text: "30"
+      - cell "311-1.50KCRCT-ND":
+        - img "311-1.50KCRCT-ND"
+      - cell "311-1.50KCRCT-ND RC0805FR-071K5L YAGEO RES 1.5K OHM 1% 1/8W 0805 1.5k 0805":
+        - link "311-1.50KCRCT-ND":
+          - /url: /en/products/detail/yageo/RC0805FR-071K5L/727496
+        - generic: RC0805FR-071K5L
+        - generic: YAGEO
+        - generic: RES 1.5K OHM 1% 1/8W 0805
+        - textbox "Customer Reference": 1.5k 0805
+      - cell "10 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "10"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.03400":
+        - generic: ": 0.03400"
+      - cell "$0.34":
+        - generic: ": $0.34"
+    - 'row "Estimated Tariff:  0.00636 $0.06"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00636":
+        - generic: "0.00636"
+      - cell "$0.06":
+        - generic: $0.06
+    - row "31 118-SRP7050WA-6R8MCT-ND 118-SRP7050WA-6R8MCT-ND SRP7050WA-6R8M Bourns Inc. FIXED IND 6.8UH 8.7A 26.5 MOHM L1 2 Cut Tape (CT) Immediate 1.05000 $2.10":
+      - cell "31":
+        - checkbox
+        - text: "31"
+      - cell "118-SRP7050WA-6R8MCT-ND":
+        - img "118-SRP7050WA-6R8MCT-ND"
+      - cell "118-SRP7050WA-6R8MCT-ND SRP7050WA-6R8M Bourns Inc. FIXED IND 6.8UH 8.7A 26.5 MOHM L1":
+        - link "118-SRP7050WA-6R8MCT-ND":
+          - /url: /en/products/detail/bourns-inc/SRP7050WA-6R8M/18670189
+        - generic: SRP7050WA-6R8M
+        - generic: Bourns Inc.
+        - generic: FIXED IND 6.8UH 8.7A 26.5 MOHM
+        - textbox "Customer Reference": L1
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "1.05000":
+        - generic: ": 1.05000"
+      - cell "$2.10":
+        - generic: ": $2.10"
+    - 'row "Estimated Tariff:  0.24516 $0.49"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.24516":
+        - generic: "0.24516"
+      - cell "$0.49":
+        - generic: $0.49
+    - row "32 108-KSC223GLFGCT-ND 108-KSC223GLFGCT-ND KSC223G LFG C&K SWITCH TACTILE SPST-NO 0.01A 32V SW1 2 Cut Tape (CT) Immediate 1.05000 $2.10":
+      - cell "32":
+        - checkbox
+        - text: "32"
+      - cell "108-KSC223GLFGCT-ND":
+        - img "108-KSC223GLFGCT-ND"
+      - cell "108-KSC223GLFGCT-ND KSC223G LFG C&K SWITCH TACTILE SPST-NO 0.01A 32V SW1":
+        - link "108-KSC223GLFGCT-ND":
+          - /url: /en/products/detail/c-k/KSC223G-LFG/1003823
+        - generic: KSC223G LFG
+        - generic: C&K
+        - generic: SWITCH TACTILE SPST-NO 0.01A 32V
+        - textbox "Customer Reference": SW1
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "1.05000":
+        - generic: ": 1.05000"
+      - cell "$2.10":
+        - generic: ": $2.10"
+    - 'row "Estimated Tariff:  0.07875 $0.16"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.07875":
+        - generic: "0.07875"
+      - cell "$0.16":
+        - generic: $0.16
+    - row "33 399-C0805C223K5RACTUCT-ND 399-C0805C223K5RACTUCT-ND C0805C223K5RACTU KEMET CAP CER 0.022UF 50V X7R 0805 C23 C29 C34 5 Cut Tape (CT) Immediate 0.13000 $0.65":
+      - cell "33":
+        - checkbox
+        - text: "33"
+      - cell "399-C0805C223K5RACTUCT-ND":
+        - img "399-C0805C223K5RACTUCT-ND"
+      - cell "399-C0805C223K5RACTUCT-ND C0805C223K5RACTU KEMET CAP CER 0.022UF 50V X7R 0805 C23 C29 C34":
+        - link "399-C0805C223K5RACTUCT-ND":
+          - /url: /en/products/detail/kemet/C0805C223K5RACTU/411162
+        - generic: C0805C223K5RACTU
+        - generic: KEMET
+        - generic: CAP CER 0.022UF 50V X7R 0805
+        - textbox "Customer Reference": C23 C29 C34
+      - cell "5 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "5"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.13000":
+        - generic: ": 0.13000"
+      - cell "$0.65":
+        - generic: ": $0.65"
+    - row "34 277-1106-ND 277-1106-ND 1757242 Phoenix Contact TERM BLOCK HDR 2POS 5.08MM J1 J2 J7 4 Immediate 0.56000 $2.24":
+      - cell "34":
+        - checkbox
+        - text: "34"
+      - cell "277-1106-ND":
+        - img "277-1106-ND"
+      - cell "277-1106-ND 1757242 Phoenix Contact TERM BLOCK HDR 2POS 5.08MM J1 J2 J7":
+        - link "277-1106-ND":
+          - /url: /en/products/detail/phoenix-contact/1757242/260474
+        - generic: "1757242"
+        - generic: Phoenix Contact
+        - generic: TERM BLOCK HDR 2POS 5.08MM
+        - textbox "Customer Reference": J1 J2 J7
+      - cell "4":
+        - text: ":"
+        - textbox: "4"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.56000":
+        - generic: ": 0.56000"
+      - cell "$2.24":
+        - generic: ": $2.24"
+    - 'row "Estimated Tariff:  0.24391 $0.98"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.24391":
+        - generic: "0.24391"
+      - cell "$0.98":
+        - generic: $0.98
+    - row "35 732-5318-ND 732-5318-ND 61300511121 Würth Elektronik CONN HEADER VERT 5POS 2.54MM J3 2 Immediate 0.25000 $0.50":
+      - cell "35":
+        - checkbox
+        - text: "35"
+      - cell "732-5318-ND":
+        - img "732-5318-ND"
+      - cell "732-5318-ND 61300511121 Würth Elektronik CONN HEADER VERT 5POS 2.54MM J3":
+        - link "732-5318-ND":
+          - /url: /en/products/detail/würth-elektronik/61300511121/4846831
+        - generic: "61300511121"
+        - generic: Würth Elektronik
+        - generic: CONN HEADER VERT 5POS 2.54MM
+        - textbox "Customer Reference": J3
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.25000":
+        - generic: ": 0.25000"
+      - cell "$0.50":
+        - generic: ": $0.50"
+    - 'row "Estimated Tariff:  0.03000 $0.06"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.03000":
+        - generic: "0.03000"
+      - cell "$0.06":
+        - generic: $0.06
+    - row "36 732-5316-ND 732-5316-ND 61300311121 Würth Elektronik CONN HEADER VERT 3POS 2.54MM J4 2 Immediate 0.13000 $0.26":
+      - cell "36":
+        - checkbox
+        - text: "36"
+      - cell "732-5316-ND":
+        - img "732-5316-ND"
+      - cell "732-5316-ND 61300311121 Würth Elektronik CONN HEADER VERT 3POS 2.54MM J4":
+        - link "732-5316-ND":
+          - /url: /en/products/detail/würth-elektronik/61300311121/4846825
+        - generic: "61300311121"
+        - generic: Würth Elektronik
+        - generic: CONN HEADER VERT 3POS 2.54MM
+        - textbox "Customer Reference": J4
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.13000":
+        - generic: ": 0.13000"
+      - cell "$0.26":
+        - generic: ": $0.26"
+    - 'row "Estimated Tariff:  0.01250 $0.02"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.01250":
+        - generic: "0.01250"
+      - cell "$0.02":
+        - generic: $0.02
+    - row "37 732-5319-ND 732-5319-ND 61300611121 Würth Elektronik CONN HEADER VERT 6POS 2.54MM J5 J6 3 Immediate 0.33000 $0.99":
+      - cell "37":
+        - checkbox
+        - text: "37"
+      - cell "732-5319-ND":
+        - img "732-5319-ND"
+      - cell "732-5319-ND 61300611121 Würth Elektronik CONN HEADER VERT 6POS 2.54MM J5 J6":
+        - link "732-5319-ND":
+          - /url: /en/products/detail/würth-elektronik/61300611121/4846833
+        - generic: "61300611121"
+        - generic: Würth Elektronik
+        - generic: CONN HEADER VERT 6POS 2.54MM
+        - textbox "Customer Reference": J5 J6
+      - cell "3":
+        - text: ":"
+        - textbox: "3"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.33000":
+        - generic: ": 0.33000"
+      - cell "$0.99":
+        - generic: ": $0.99"
+    - 'row "Estimated Tariff:  0.03168 $0.10"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.03168":
+        - generic: "0.03168"
+      - cell "$0.10":
+        - generic: $0.10
+    - row "38 455-B6B-XH-A-ND 455-B6B-XH-A-ND B6B-XH-A JST Sales America Inc. CONN HEADER VERT 6POS 2.5MM J8 J9 J12 4 Immediate 0.23000 $0.92":
+      - cell "38":
+        - checkbox
+        - text: "38"
+      - cell "455-B6B-XH-A-ND":
+        - img "455-B6B-XH-A-ND"
+      - cell "455-B6B-XH-A-ND B6B-XH-A JST Sales America Inc. CONN HEADER VERT 6POS 2.5MM J8 J9 J12":
+        - link "455-B6B-XH-A-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/B6B-XH-A/1000381
+        - generic: B6B-XH-A
+        - generic: JST Sales America Inc.
+        - generic: CONN HEADER VERT 6POS 2.5MM
+        - textbox "Customer Reference": J8 J9 J12
+      - cell "4":
+        - text: ":"
+        - textbox: "4"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.23000":
+        - generic: ": 0.23000"
+      - cell "$0.92":
+        - generic: ": $0.92"
+    - 'row "Estimated Tariff:  0.04577 $0.18"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.04577":
+        - generic: "0.04577"
+      - cell "$0.18":
+        - generic: $0.18
+    - row "39 455-B4B-XH-A-ND 455-B4B-XH-A-ND B4B-XH-A JST Sales America Inc. CONN HEADER VERT 4POS 2.5MM J13 J14 3 Immediate 0.17000 $0.51":
+      - cell "39":
+        - checkbox
+        - text: "39"
+      - cell "455-B4B-XH-A-ND":
+        - img "455-B4B-XH-A-ND"
+      - cell "455-B4B-XH-A-ND B4B-XH-A JST Sales America Inc. CONN HEADER VERT 4POS 2.5MM J13 J14":
+        - link "455-B4B-XH-A-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/B4B-XH-A/1651047
+        - generic: B4B-XH-A
+        - generic: JST Sales America Inc.
+        - generic: CONN HEADER VERT 4POS 2.5MM
+        - textbox "Customer Reference": J13 J14
+      - cell "3":
+        - text: ":"
+        - textbox: "3"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.17000":
+        - generic: ": 0.17000"
+      - cell "$0.51":
+        - generic: ": $0.51"
+    - 'row "Estimated Tariff:  0.04782 $0.14"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.04782":
+        - generic: "0.04782"
+      - cell "$0.14":
+        - generic: $0.14
+    - row "40 455-B2B-XH-A-ND 455-B2B-XH-A-ND B2B-XH-A JST Sales America Inc. CONN HEADER VERT 2POS 2.5MM J15 J16 J17 4 Immediate 0.10000 $0.40":
+      - cell "40":
+        - checkbox
+        - text: "40"
+      - cell "455-B2B-XH-A-ND":
+        - img "455-B2B-XH-A-ND"
+      - cell "455-B2B-XH-A-ND B2B-XH-A JST Sales America Inc. CONN HEADER VERT 2POS 2.5MM J15 J16 J17":
+        - link "455-B2B-XH-A-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+        - generic: B2B-XH-A
+        - generic: JST Sales America Inc.
+        - generic: CONN HEADER VERT 2POS 2.5MM
+        - textbox "Customer Reference": J15 J16 J17
+      - cell "4":
+        - text: ":"
+        - textbox: "4"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.10000":
+        - generic: ": 0.10000"
+      - cell "$0.40":
+        - generic: ": $0.40"
+    - 'row "Estimated Tariff:  0.02813 $0.11"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.02813":
+        - generic: "0.02813"
+      - cell "$0.11":
+        - generic: $0.11
+    - row "41 455-2218-ND 455-2218-ND XHP-6 JST Sales America Inc. CONN RCPT HSG 6POS 2.50MM XH6 mating housings 4 Immediate 0.10000 $0.40":
+      - cell "41":
+        - checkbox
+        - text: "41"
+      - cell "455-2218-ND":
+        - img "455-2218-ND"
+      - cell "455-2218-ND XHP-6 JST Sales America Inc. CONN RCPT HSG 6POS 2.50MM XH6 mating housings":
+        - link "455-2218-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/XHP-6/1651016
+        - generic: XHP-6
+        - generic: JST Sales America Inc.
+        - generic: CONN RCPT HSG 6POS 2.50MM
+        - textbox "Customer Reference": XH6 mating housings
+      - cell "4":
+        - text: ":"
+        - textbox: "4"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.10000":
+        - generic: ": 0.10000"
+      - cell "$0.40":
+        - generic: ": $0.40"
+    - 'row "Estimated Tariff:  0.03075 $0.12"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.03075":
+        - generic: "0.03075"
+      - cell "$0.12":
+        - generic: $0.12
+    - row "42 455-2267-ND 455-2267-ND XHP-4 JST Sales America Inc. CONN RCPT HSG 4POS 2.50MM XH4 mating housings 3 Immediate 0.10000 $0.30":
+      - cell "42":
+        - checkbox
+        - text: "42"
+      - cell "455-2267-ND":
+        - img "455-2267-ND"
+      - cell "455-2267-ND XHP-4 JST Sales America Inc. CONN RCPT HSG 4POS 2.50MM XH4 mating housings":
+        - link "455-2267-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/XHP-4/683353
+        - generic: XHP-4
+        - generic: JST Sales America Inc.
+        - generic: CONN RCPT HSG 4POS 2.50MM
+        - textbox "Customer Reference": XH4 mating housings
+      - cell "3":
+        - text: ":"
+        - textbox: "3"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.10000":
+        - generic: ": 0.10000"
+      - cell "$0.30":
+        - generic: ": $0.30"
+    - 'row "Estimated Tariff:  0.03075 $0.09"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.03075":
+        - generic: "0.03075"
+      - cell "$0.09":
+        - generic: $0.09
+    - row "43 455-2266-ND 455-2266-ND XHP-2 JST Sales America Inc. CONN RCPT HSG 2POS 2.50MM XH2 mating housings 4 Immediate 0.10000 $0.40":
+      - cell "43":
+        - checkbox
+        - text: "43"
+      - cell "455-2266-ND":
+        - img "455-2266-ND"
+      - cell "455-2266-ND XHP-2 JST Sales America Inc. CONN RCPT HSG 2POS 2.50MM XH2 mating housings":
+        - link "455-2266-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/XHP-2/555485
+        - generic: XHP-2
+        - generic: JST Sales America Inc.
+        - generic: CONN RCPT HSG 2POS 2.50MM
+        - textbox "Customer Reference": XH2 mating housings
+      - cell "4":
+        - text: ":"
+        - textbox: "4"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.10000":
+        - generic: ": 0.10000"
+      - cell "$0.40":
+        - generic: ": $0.40"
+    - 'row "Estimated Tariff:  0.03075 $0.12"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.03075":
+        - generic: "0.03075"
+      - cell "$0.12":
+        - generic: $0.12
+    - row "44 952-2231-ND 952-2231-ND M20-1060600 Harwin Inc. CONN RCPT HSG 6POS 2.54MM J5 J6 mating housings 3 Immediate 0.28000 $0.84":
+      - cell "44":
+        - checkbox
+        - text: "44"
+      - cell "952-2231-ND":
+        - img "952-2231-ND"
+      - cell "952-2231-ND M20-1060600 Harwin Inc. CONN RCPT HSG 6POS 2.54MM J5 J6 mating housings":
+        - link "952-2231-ND":
+          - /url: /en/products/detail/harwin-inc/M20-1060600/3728195
+        - generic: M20-1060600
+        - generic: Harwin Inc.
+        - generic: CONN RCPT HSG 6POS 2.54MM
+        - textbox "Customer Reference": J5 J6 mating housings
+      - cell "3":
+        - text: ":"
+        - textbox: "3"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.28000":
+        - generic: ": 0.28000"
+      - cell "$0.84":
+        - generic: ": $0.84"
+    - 'row "Estimated Tariff:  0.02100 $0.06"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.02100":
+        - generic: "0.02100"
+      - cell "$0.06":
+        - generic: $0.06
+    - row "45 952-2230-ND 952-2230-ND M20-1060500 Harwin Inc. CONN RCPT HSG 5POS 2.54MM J3 mating housings 2 Immediate 0.24000 $0.48":
+      - cell "45":
+        - checkbox
+        - text: "45"
+      - cell "952-2230-ND":
+        - img "952-2230-ND"
+      - cell "952-2230-ND M20-1060500 Harwin Inc. CONN RCPT HSG 5POS 2.54MM J3 mating housings":
+        - link "952-2230-ND":
+          - /url: /en/products/detail/harwin-inc/M20-1060500/3728194
+        - generic: M20-1060500
+        - generic: Harwin Inc.
+        - generic: CONN RCPT HSG 5POS 2.54MM
+        - textbox "Customer Reference": J3 mating housings
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.24000":
+        - generic: ": 0.24000"
+      - cell "$0.48":
+        - generic: ": $0.48"
+    - 'row "Estimated Tariff:  0.01800 $0.04"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.01800":
+        - generic: "0.01800"
+      - cell "$0.04":
+        - generic: $0.04
+    - row "46 952-2228-ND 952-2228-ND M20-1060300 Harwin Inc. CONN RCPT HSG 3POS 2.54MM J4 mating housings 2 Immediate 0.15000 $0.30":
+      - cell "46":
+        - checkbox
+        - text: "46"
+      - cell "952-2228-ND":
+        - img "952-2228-ND"
+      - cell "952-2228-ND M20-1060300 Harwin Inc. CONN RCPT HSG 3POS 2.54MM J4 mating housings":
+        - link "952-2228-ND":
+          - /url: /en/products/detail/harwin-inc/M20-1060300/3728192
+        - generic: M20-1060300
+        - generic: Harwin Inc.
+        - generic: CONN RCPT HSG 3POS 2.54MM
+        - textbox "Customer Reference": J4 mating housings
+      - cell "2":
+        - text: ":"
+        - textbox: "2"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.15000":
+        - generic: ": 0.15000"
+      - cell "$0.30":
+        - generic: ": $0.30"
+    - 'row "Estimated Tariff:  0.01125 $0.02"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.01125":
+        - generic: "0.01125"
+      - cell "$0.02":
+        - generic: $0.02
+    - row "47 36-25510-ND 36-25510-ND 25510 Keystone Electronics HEX STANDOFF M3 NYLON 10MM M3 nylon standoffs 5 Immediate 0.58000 $2.90":
+      - cell "47":
+        - checkbox
+        - text: "47"
+      - cell "36-25510-ND":
+        - img "36-25510-ND"
+      - cell "36-25510-ND 25510 Keystone Electronics HEX STANDOFF M3 NYLON 10MM M3 nylon standoffs":
+        - link "36-25510-ND":
+          - /url: /en/products/detail/keystone-electronics/25510/1532188
+        - generic: "25510"
+        - generic: Keystone Electronics
+        - generic: HEX STANDOFF M3 NYLON 10MM
+        - textbox "Customer Reference": M3 nylon standoffs
+      - cell "5":
+        - text: ":"
+        - textbox: "5"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.58000":
+        - generic: ": 0.58000"
+      - cell "$2.90":
+        - generic: ": $2.90"
+    - 'row "Estimated Tariff:  0.04350 $0.22"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.04350":
+        - generic: "0.04350"
+      - cell "$0.22":
+        - generic: $0.22
+    - row "48 36-29311-ND 36-29311-ND 29311 Keystone Electronics MACH SCREW PAN HEAD SLOTTED M3 M3x6 screws 10 Immediate 0.35700 $3.57":
+      - cell "48":
+        - checkbox
+        - text: "48"
+      - cell "36-29311-ND":
+        - img "36-29311-ND"
+      - cell "36-29311-ND 29311 Keystone Electronics MACH SCREW PAN HEAD SLOTTED M3 M3x6 screws":
+        - link "36-29311-ND":
+          - /url: /en/products/detail/keystone-electronics/29311/1532208
+        - generic: "29311"
+        - generic: Keystone Electronics
+        - generic: MACH SCREW PAN HEAD SLOTTED M3
+        - textbox "Customer Reference": M3x6 screws
+      - cell "10":
+        - text: ":"
+        - textbox: "10"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.35700":
+        - generic: ": 0.35700"
+      - cell "$3.57":
+        - generic: ": $3.57"
+    - 'row "Estimated Tariff:  0.02678 $0.27"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.02678":
+        - generic: "0.02678"
+      - cell "$0.27":
+        - generic: $0.27
+    - row "49 RPC1552-ND RPC1552-ND MFW030A Essentra Components WASHER FLAT M3 NYLON M3 nylon washers 10 Immediate 0.07200 $0.72":
+      - cell "49":
+        - checkbox
+        - text: "49"
+      - cell "RPC1552-ND":
+        - img "RPC1552-ND"
+      - cell "RPC1552-ND MFW030A Essentra Components WASHER FLAT M3 NYLON M3 nylon washers":
+        - link "RPC1552-ND":
+          - /url: /en/products/detail/essentra-components/MFW030A/4105389
+        - generic: MFW030A
+        - generic: Essentra Components
+        - generic: WASHER FLAT M3 NYLON
+        - textbox "Customer Reference": M3 nylon washers
+      - cell "10":
+        - text: ":"
+        - textbox: "10"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.07200":
+        - generic: ": 0.07200"
+      - cell "$0.72":
+        - generic: ": $0.72"
+    - row "50 952-2158-ND 952-2158-ND M20-1180042 Harwin Inc. CONN SOCKET 22-30AWG CRIMP GOLD 2.54mm gold contacts 30 Immediate 0.12560 $3.77":
+      - cell "50":
+        - checkbox
+        - text: "50"
+      - cell "952-2158-ND":
+        - img "952-2158-ND"
+      - cell "952-2158-ND M20-1180042 Harwin Inc. CONN SOCKET 22-30AWG CRIMP GOLD 2.54mm gold contacts":
+        - link "952-2158-ND":
+          - /url: /en/products/detail/harwin-inc/M20-1180042/3728124
+        - generic: M20-1180042
+        - generic: Harwin Inc.
+        - generic: CONN SOCKET 22-30AWG CRIMP GOLD
+        - textbox "Customer Reference": 2.54mm gold contacts
+      - cell "30":
+        - text: ":"
+        - textbox: "30"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.12560":
+        - generic: ": 0.12560"
+      - cell "$3.77":
+        - generic: ": $3.77"
+    - 'row "Estimated Tariff:  0.00942 $0.28"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.00942":
+        - generic: "0.00942"
+      - cell "$0.28":
+        - generic: $0.28
+    - row "51 277-1040-ND 277-1040-ND 1792249 Phoenix Contact TERM BLOCK PLUG 2POS 5.08MM J1 J2 J7 mating plugs 4 Immediate 2.10000 $8.40":
+      - cell "51":
+        - checkbox
+        - text: "51"
+      - cell "277-1040-ND":
+        - img "277-1040-ND"
+      - cell "277-1040-ND 1792249 Phoenix Contact TERM BLOCK PLUG 2POS 5.08MM J1 J2 J7 mating plugs":
+        - link "277-1040-ND":
+          - /url: /en/products/detail/phoenix-contact/1792249/260408
+        - generic: "1792249"
+        - generic: Phoenix Contact
+        - generic: TERM BLOCK PLUG 2POS 5.08MM
+        - textbox "Customer Reference": J1 J2 J7 mating plugs
+      - cell "4":
+        - text: ":"
+        - textbox: "4"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "2.10000":
+        - generic: ": 2.10000"
+      - cell "$8.40":
+        - generic: ": $8.40"
+    - 'row "Estimated Tariff:  0.90161 $3.61"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.90161":
+        - generic: "0.90161"
+      - cell "$3.61":
+        - generic: $3.61
+    - row "52 DMP3010LK3-13DICT-ND DMP3010LK3-13DICT-ND DMP3010LK3-13 Diodes Incorporated MOSFET P-CH 30V 17A TO252-3 Q1 stock alternative 2 Cut Tape (CT) Immediate 1.45000 $2.90":
+      - cell "52":
+        - checkbox
+        - text: "52"
+      - cell "DMP3010LK3-13DICT-ND":
+        - img "DMP3010LK3-13DICT-ND"
+      - cell "DMP3010LK3-13DICT-ND DMP3010LK3-13 Diodes Incorporated MOSFET P-CH 30V 17A TO252-3 Q1 stock alternative":
+        - link "DMP3010LK3-13DICT-ND":
+          - /url: /en/products/detail/diodes-incorporated/DMP3010LK3-13/3076559
+        - generic: DMP3010LK3-13
+        - generic: Diodes Incorporated
+        - generic: MOSFET P-CH 30V 17A TO252-3
+        - textbox "Customer Reference": Q1 stock alternative
+      - cell "2 Cut Tape (CT)":
+        - text: ":"
+        - textbox: "2"
+        - combobox:
+          - option "Cut Tape (CT)" [selected]
+          - option "Digi-Reel®"
+          - option "Tape & Reel"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "1.45000":
+        - generic: ": 1.45000"
+      - cell "$2.90":
+        - generic: ": $2.90"
+    - 'row "Estimated Tariff:  0.54375 $1.09"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.54375":
+        - generic: "0.54375"
+      - cell "$1.09":
+        - generic: $1.09
+    - row "53 BXH-001T-P0.6-ND BXH-001T-P0.6-ND BXH-001T-P0.6 JST Sales America Inc. CONN SOCKET 22-26AWG CRIMP TIN XH loose contacts 40 Immediate 0.04680 $1.87":
+      - cell "53":
+        - checkbox
+        - text: "53"
+      - cell "BXH-001T-P0.6-ND":
+        - img "BXH-001T-P0.6-ND"
+      - cell "BXH-001T-P0.6-ND BXH-001T-P0.6 JST Sales America Inc. CONN SOCKET 22-26AWG CRIMP TIN XH loose contacts":
+        - link "BXH-001T-P0.6-ND":
+          - /url: /en/products/detail/jst-sales-america-inc/BXH-001T-P0-6/7423881
+        - generic: BXH-001T-P0.6
+        - generic: JST Sales America Inc.
+        - generic: CONN SOCKET 22-26AWG CRIMP TIN
+        - textbox "Customer Reference": XH loose contacts
+      - cell "40":
+        - text: ":"
+        - textbox: "40"
+      - cell "Immediate":
+        - text: ":"
+        - generic: Immediate
+      - cell "0.04680":
+        - generic: ": 0.04680"
+      - cell "$1.87":
+        - generic: ": $1.87"
+    - 'row "Estimated Tariff:  0.01312 $0.52"':
+      - 'cell "Estimated Tariff: "':
+        - text: "Estimated Tariff:"
+        - button ""
+      - cell "0.01312":
+        - generic: "0.01312"
+      - cell "$0.52":
+        - generic: $0.52
+- generic: Add to List
+- generic: Save for Later
+- generic: 
+- text: Delete
+- text:  
+- heading "Manual Entry" [level=2]
+- generic: "Quantity:"
+- textbox "Quantity"
+- generic: "Part Number:"
+- textbox "Part Number"
+- text: 
+- text: "Customer Reference:"
+- generic: 
+- textbox "Customer Reference"
+- generic: Add to Cart
+- generic: 
+- heading "Upload a File" [level=2]
+- generic: 
+- generic: "Upload a File: Drag a file here (.xls, .xlsx, .csv, .txt) or Browse."
+- text:  
+- heading "Bulk Add" [level=2]
+- textbox "One product per line, delimiter must be a comma. (5, P4525-ND, ABC123)"
+- button "Add to Cart" [disabled]
+- generic: "Web ID: 377765794"
+- link " Resume Cart":
+  - /url: ../MyDigiKey/Orders
+  - generic: 
+  - text: Resume Cart
+- link " New Cart":
+  - /url: /ordering/ShoppingCart/ShoppingCart/NewCart
+  - generic: 
+  - text: New Cart
+- generic: Cart Summary
+- text: Subtotal
+- generic: $115.72
+- text: Shipping
+- generic: "* $4.99"
+- text: Tariff
+- button ""
+- generic: "* $18.48"
+- text: Total
+- generic: "* $139.19"
+- generic: "* Estimates "
+- combobox:
+  - option "FedEx Ground | 8.49"
+  - option "UPS Ground | 8.49"
+  - option "FedEx Saver (3-Day Delivery) | 16.99"
+  - option "UPS 3-Day Delivery | 17.99"
+  - option "FedEx Economy (2nd Day Air) | 13.99"
+  - option "UPS 2nd Day Air | 13.99"
+  - option "FedEx Overnight P.M. Delivery | 26.99"
+  - option "UPS Overnight P.M. Delivery | 26.99"
+  - option "FedEx Overnight A.M. Delivery | 29.99"
+  - option "UPS Overnight | 29.99"
+  - option "FedEx First Overnight A.M. Delivery | 149.99"
+  - option "UPS Next Day Air Early A.M. | 149.99"
+  - option "USPS Ground Advantage | 4.99" [selected]
+  - option "Priority Mail | 13.99"
+  - option "Priority Mail Express | 49.99"
+- button "USPS Ground Advantage | 4.99":
+  - generic "USPS Ground Advantage | 4.99"
+- generic: 
+- generic: 
+- text: Checkout
+- img "Icon security"
+- generic: Your data will be encrypted and transmitted securely.
+- text: "Information: By clicking Submit Order you agree to DigiKey’s"
+- link "Terms of Use and Conditions of Order":
+  - /url: ../en/terms-and-conditions
+- text: and
+- link "Privacy Notice":
+  - /url: ../en/help/privacy
+- text: .
+- text:             * *  
+- text:      
+- paragraph
+- text:          
+- text:          Email us  
+- generic:  Need Help?
+- generic:  Feedback
+- generic: Get the latest tech insights
+- textbox "Enter your email"
+- button "Subscribe"
+- text: 
+- checkbox "I agree to receive marketing emails from DigiKey. I understand that I can withdraw consent at any time. Please review our Privacy Notice."
+- text: I agree to receive marketing emails from DigiKey. I understand that I can withdraw consent at any time. Please review our
+- link "Privacy Notice":
+  - /url: /en/help/Privacy
+- text: .
+- text: 
+- heading "Subscribe" [level=4]
+- link "Facebook":
+  - /url: https://www.facebook.com/digikey.electronics
+  - img "Facebook"
+- link "X":
+  - /url: https://www.x.com/digikey
+  - img "X"
+- link "YouTube":
+  - /url: https://www.youtube.com/@digikey
+  - img "YouTube"
+- link "Instagram":
+  - /url: https://www.instagram.com/digikey/
+  - img "Instagram"
+- link "LinkedIn":
+  - /url: https://www.linkedin.com/company/digikey
+  - img "LinkedIn"
+- link "Download on the App Store":
+  - /url: https://itunes.apple.com/us/app/digikey/id352075219?mt=8
+  - img "Download on the App Store"
+- link "Get it on Google Play":
+  - /url: https://play.google.com/store/apps/details?id=com.digikey.mobile
+  - img "Get it on Google Play"
+- heading "Information" [level=4]
+- link "About DigiKey":
+  - /url: /en/resources/about-digikey
+- link "Careers":
+  - /url: /en/resources/human-resources/careers
+- link "Newsroom":
+  - /url: /en/newsroom
+- link "Sell on DigiKey.com":
+  - /url: /en/resources/sell-on-dk
+- link "Site map":
+  - /url: /en/help/site-map
+- link "Tariff information":
+  - /url: /en/resources/tariff-resources
+- heading "Contact and support" [level=4]
+- link "Contact us":
+  - /url: javascript:dk.modal("#helpModal").show()
+- link "Help and support":
+  - /url: /en/help-support
+- link "Order status":
+  - /url: /orderhistory/guest/orderstatus
+- link "Returns and order issues":
+  - /url: /mydigikey/returns
+- link "Shipping rates/options":
+  - /url: /en/help-support/delivery-information/delivery-time-and-cost
+- link "Terms & Conditions":
+  - /url: /en/terms-and-conditions
+- link "Privacy Notice":
+  - /url: /en/help/Privacy
+- link "Trade Compliance":
+  - /url: /en/help/trade-compliance-program
+- link "Accessibility Statement":
+  - /url: /en/help-support/fraud-and-security/accessibility-statement
+- text: Cookie Settings
+- link "Do Not Sell / Do Not Share My Personal Information":
+  - /url: /en/help/optoutsaleshare
+- generic: "Local Support: 701 Brooks Avenue South, Thief River Falls, MN 56701 USA"
+- generic: Copyright © 1995-2026, DigiKey.
+- generic: All Rights Reserved.
+- link:
+  - /url: /en/help/authorized-distributor
+- link:
+  - /url: /en/help/authorized-distributor
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- document
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99
+- textbox "Type to search..."
+- list:
+  - listitem: FedEx Ground | 8.49
+  - listitem: UPS Ground | 8.49
+  - listitem: FedEx Saver (3-Day Delivery) | 16.99
+  - listitem: UPS 3-Day Delivery | 17.99
+  - listitem: FedEx Economy (2nd Day Air) | 13.99
+  - listitem: UPS 2nd Day Air | 13.99
+  - listitem: FedEx Overnight P.M. Delivery | 26.99
+  - listitem: UPS Overnight P.M. Delivery | 26.99
+  - listitem: FedEx Overnight A.M. Delivery | 29.99
+  - listitem: UPS Overnight | 29.99
+  - listitem: FedEx First Overnight A.M. Delivery | 149.99
+  - listitem: UPS Next Day Air Early A.M. | 149.99
+  - listitem: USPS Ground Advantage | 4.99
+  - listitem: Priority Mail | 13.99
+  - listitem: Priority Mail Express | 49.99

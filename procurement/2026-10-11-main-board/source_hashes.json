@@ -1,0 +1,14 @@
+{
+  "PCB/main_stm_board/01_power_input.kicad_sch": "70a4c3e522e654633ae3b6dbe1b7990486419fea1a110ce14fe99f3a4e4de207",
+  "PCB/main_stm_board/02_3v3_regulator.kicad_sch": "72d728801d4ddfeda8fd070b1892fcf5cdfa44fe9e1b9ef0703a37603cc69284",
+  "PCB/main_stm_board/03_mcu_debug.kicad_sch": "538a29fe2b2f4b05ee0e5f5c26f8131832c0dfc07a9f0573701cf6e4ddab5186",
+  "PCB/main_stm_board/04_wheel_motor_drivers.kicad_sch": "8840abd1e6da1332a354ef75001e25d9a2238bf2e02f999a5cc9bedbaaf3bd22",
+  "PCB/main_stm_board/05_pump_driver.kicad_sch": "916137ea475a8148aeec243fda3a2fceb7b296680dcf457070056626c847fe34",
+  "PCB/main_stm_board/07_imu.kicad_sch": "a2e3d563aab659880299e574f822b0f1d2d0b0b7a92a73dec5d20bf6de6ab64e",
+  "PCB/main_stm_board/08_tof_interfaces.kicad_sch": "c4c260a559139712903dbf9f31f0951f80171afa3cbfde37223f0f44f2281fa2",
+  "PCB/main_stm_board/09_cliff_interfaces.kicad_sch": "2416c0232fe905f2769f15cda05c687bc90e9bd3beee9bb81f10fda1907dde25",
+  "PCB/main_stm_board/10_bumper_inputs.kicad_sch": "416dad2626c4c75b4aa496e1f82c86b2b26666a1f86e3a9d86e916283873f88e",
+  "PCB/main_stm_board/main_stm_board.kicad_sch": "2e887fcd7713bddf30d3c7e90d680753f8e68da418b29e4b2989131aeb0a58c9",
+  "PCB/main_stm_board/main_stm_board.kicad_pcb": "e87bf44ba3f7882243dde1002089ff5112ac3028fa41c871f38d2217805302a8",
+  "PCB/main_stm_board/main_stm_board.kicad_pro": "4f7bec9c1cb8f2f3d5e6de47f67d96482db191960fd29139b64a7de0fbff4c43"
+}
