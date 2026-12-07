@@ -1,0 +1,386 @@
+{
+  "created": "2026-10-13",
+  "updated": "2026-10-13",
+  "units": "mm",
+  "quantity_basis": "One robot; not three complete mechanical robots.",
+  "scope": "Source-based component/mounting baseline for future full CAD. No CAD created or physical fit certified.",
+  "selection_authority": "Engineering baseline chosen under user request to finish parts/dimensions; not purchases or delivered-part claims.",
+  "source_sha256": {
+    "PCB\\main_stm_board\\01_power_input.kicad_sch": "dbec8d180cbb038336142813eae0c439ddb528860d03de85cbfcff9764e6efaf",
+    "PCB\\main_stm_board\\02_3v3_regulator.kicad_sch": "4573ee28fdbf3c30fe640e799f056b14d3b2613000d291bf0b09afe0a0b3c0c0",
+    "PCB\\main_stm_board\\03_mcu_debug.kicad_sch": "d428028c3f72d766f3010bfb97b876b683719ded43e6699d27c58a4178acc294",
+    "PCB\\main_stm_board\\04_wheel_motor_drivers.kicad_sch": "6b3941c8519b437f729a512c5c9caaa38ec732a9475a767d52c3af4b7a9fb5cf",
+    "PCB\\main_stm_board\\05_pump_driver.kicad_sch": "f612e65de9d92fa69e42bef76ddeb31f0c18701b76bee467d3945e8e2f843454",
+    "PCB\\main_stm_board\\06_safety_enable.kicad_sch": "3a99c453a7fbe3ed0f5df415e94ff6bc7cdeefa448380e575114addbed8768c6",
+    "PCB\\main_stm_board\\07_imu.kicad_sch": "a09e8f5330bf3f2b94b26be040bb9f5e41c8749fa54a603b573db933f33bcabe",
+    "PCB\\main_stm_board\\08_tof_interfaces.kicad_sch": "2c4338e6e690a4d565a780be94090ccc3a868bf5379cddc47ae84a83ed2138f6",
+    "PCB\\main_stm_board\\09_cliff_interfaces.kicad_sch": "f133d73597fe0241ad0b19d4687f5d18ccf44293e4cca2a9241e475fb9e25dd5",
+    "PCB\\main_stm_board\\10_bumper_inputs.kicad_sch": "5646a50632a1862e9929e0e00e817a8f4f965cb75c065ab6d26eb5d14209fbf7",
+    "PCB\\main_stm_board\\main_stm_board.kicad_sch": "7077b1e3ce07d57e5d83264cc032f85d08907365049d9a884ad64fcca47529b0",
+    "PCB\\main_stm_board\\untitled.kicad_sch": "b5c0f3dcd922b08cd3c8cf080a88cca506a8cdd6a87bbfe31bf2201644f4da38",
+    "PCB\\main_stm_board\\main_stm_board.kicad_pcb": "c920881753dbd800371a36a088ba5d7fdc84c15f8fe14687d0840927e3551a76"
+  },
+  "appearance_reference": "docs/mechanical/appearance_reference.png",
+  "planned_fabrication": {
+    "printer_user_selected": "Bambu Lab H2C",
+    "selection_date": "2026-10-13",
+    "status": "Planned printer; actual nozzle, plate, filament and slicer setup unconfirmed. Supersedes historical Prusa MK4 assumption.",
+    "manufacturer_spec_source": "https://csm.bblcdn.com/hub/eca403f48aee405393afc97adbbf6422.pdf",
+    "published_right_single_nozzle_volume_mm": [305, 320, 325],
+    "published_shared_dual_nozzle_volume_mm": [300, 320, 325],
+    "proposed_part_plus_brim_max_xy_mm": [280, 280],
+    "proposed_material": "Unfilled PETG; clear lid remains separately cut acrylic.",
+    "proposed_nozzle_mm": 0.4,
+    "proposed_layer_height_mm": 0.2,
+    "validation": "240x200 base nominal footprint fits published limits. Future CAD and Bambu Studio must check every oriented part, brim, supports and any purge tower. Small mounting/flexure coupons precede a full chassis print."
+  },
+  "parts": [
+    {
+      "name": "Main PCB",
+      "model": "Current main_stm_board",
+      "quantity": 1,
+      "verified_mm": {
+        "L": 140,
+        "W": 80,
+        "T": 1.6,
+        "hole_diameter": 3.2,
+        "holes_xy": [
+          [
+            5,
+            5
+          ],
+          [
+            135,
+            5
+          ],
+          [
+            5,
+            75
+          ],
+          [
+            135,
+            75
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Motors",
+      "model": "Cytron SPG30E-GR131",
+      "quantity": 2,
+      "verified_mm": {
+        "gearbox_diameter": 37,
+        "rear_diameter": 35,
+        "body_length": 73.5,
+        "rear_to_tip": 94.5,
+        "shaft_diameter": 6,
+        "exposed_shaft_beyond_boss": 15,
+        "shaft_offset": 7,
+        "opposed_mount_spacing": 31
+      }
+    },
+    {
+      "name": "Wheels",
+      "model": "Pololu 1430 black pair",
+      "quantity": 2,
+      "verified_mm": {
+        "diameter": 80,
+        "tread_width": 10,
+        "overall_axial_envelope": 11.8,
+        "hub_bolt_circle": 19.1,
+        "hub_holes": 3.1,
+        "hub_mount_web_thickness": 2.4
+      }
+    },
+    {
+      "name": "Hubs",
+      "model": "Pololu 1999 one two-pack",
+      "quantity": 2,
+      "verified_mm": {
+        "flange_diameter": 25.4,
+        "flange_thickness": 5,
+        "boss_diameter": 12,
+        "boss_height": 4.2,
+        "overall_axial_depth": 9.2,
+        "bore": 6,
+        "six_M3_bolt_circle": 19
+      },
+      "correction": "12 mm is boss diameter, not axial depth."
+    },
+    {
+      "name": "Motor brackets",
+      "model": "Cytron HD-BK-SPG",
+      "quantity": 2,
+      "verified_mm": {
+        "W": 40,
+        "base_depth": 41.069,
+        "H": 42.069,
+        "T": 1.5,
+        "base_hole_diameter": 3.3,
+        "base_holes_xy_from_heel_and_side": [
+          [
+            6.069,
+            4.5
+          ],
+          [
+            16.069,
+            4.5
+          ],
+          [
+            26.069,
+            4.5
+          ],
+          [
+            36.069,
+            4.5
+          ],
+          [
+            6.069,
+            35.5
+          ],
+          [
+            16.069,
+            35.5
+          ],
+          [
+            26.069,
+            35.5
+          ],
+          [
+            36.069,
+            35.5
+          ]
+        ],
+        "motor_face_hole_spacing": 31,
+        "face_hole_center_above_outer_base_bottom": 22.069
+      },
+      "fasteners": "Included M3x4 motor screws; four included M3x10 chassis screws/nuts per bracket."
+    },
+    {
+      "name": "Caster",
+      "model": "Pololu 953",
+      "quantity": 1,
+      "verified_mm": {
+        "overall_length": 20.3,
+        "housing_diameter": 15.2,
+        "height_unspaced": 13.5,
+        "hole_pitch": 14.7,
+        "hole_diameter": 2.3,
+        "flange_T": 2.1
+      },
+      "notes": "M2/#2; replaceable pedestal and shims. Vendor STEP saved."
+    },
+    {
+      "name": "Battery",
+      "model": "Tenergy 31012 protected 3S1P 2200mAh",
+      "quantity": 1,
+      "verified_mm": {
+        "L": 73.5,
+        "W": 56,
+        "T": 19.5
+      },
+      "design_reservation_mm": [
+        80,
+        65,
+        30
+      ],
+      "notes": "150 g, 4 A continuous; strap/foam and lead/insulated disconnect space. No onboard charger."
+    },
+    {
+      "name": "Charger",
+      "model": "Tenergy 01211 TLP2000 0.5A",
+      "quantity": 1,
+      "notes": "Manufacturer-listed matched external charger; disconnected pack charging, not carried on robot."
+    },
+    {
+      "name": "Tank",
+      "model": "DU-BRO 408 8oz/240cc",
+      "quantity": 1,
+      "verified_mm": {
+        "L": 123.83,
+        "W": 58.74,
+        "H": 49.21
+      },
+      "design_reservation_mm": [
+        135,
+        70,
+        60
+      ],
+      "notes": "Removable cradle, vent, stopper, hoses and lifting path. Outer dimensions do not establish fitting compatibility."
+    },
+    {
+      "name": "Pump",
+      "model": "Adafruit 1150",
+      "quantity": 1,
+      "verified_mm": {
+        "motor_diameter": 27,
+        "total_length": 72,
+        "mount_holes": 2.7,
+        "hole_pitch": 50
+      },
+      "design_reservation_mm": [
+        100,
+        80,
+        75
+      ],
+      "notes": "Full head geometry is unverified; dimensions/tubing can vary by batch. Removable M2.5 slotted carrier and adjustable clips."
+    },
+    {
+      "name": "ToF",
+      "model": "Adafruit 3317 current STEMMA QT revision",
+      "quantity": 3,
+      "verified_mm": {
+        "pcb_W": 25.4,
+        "pcb_H": 17.78,
+        "hole_diameter": 2.5,
+        "holes_xy": [
+          [
+            2.54,
+            2.54
+          ],
+          [
+            22.86,
+            2.54
+          ],
+          [
+            2.54,
+            15.24
+          ],
+          [
+            22.86,
+            15.24
+          ]
+        ]
+      },
+      "design_reservation_mm": {
+        "board_and_wire_depth": 8,
+        "rear_cable_service": 15
+      },
+      "notes": "M2 screws/spacers. Fixed frame mount, not moving bumper; verify received revision. Label-based six-wire harness."
+    },
+    {
+      "name": "Cliff",
+      "model": "Pololu QTRX-HD-01A 4401 analog",
+      "quantity": 2,
+      "verified_mm": {
+        "pcb_W": 5.1,
+        "pcb_L": 20,
+        "published_height": 4.4,
+        "hole_diameter": 2.18,
+        "hole_xy_from_sensor_end": [
+          2.5,
+          2.5
+        ]
+      },
+      "design_reservation_mm": {
+        "pocket_W": 5.7,
+        "pocket_L": 20.6,
+        "optical_floor_gap": 10,
+        "gap_adjustment": [
+          8,
+          15
+        ]
+      },
+      "notes": "One M2 screw plus antirotation support; do not obstruct optical face."
+    },
+    {
+      "name": "Main switch",
+      "model": "Carling V1D1S00B-AZC00-000",
+      "quantity": 1,
+      "verified_mm": {
+        "cutout_L": 36.83,
+        "cutout_W": 21.08,
+        "quick_connect_width": 6.35
+      },
+      "design_reservation_mm": {
+        "panel_area": [
+          55,
+          35
+        ],
+        "rear_wiring_depth": 60
+      },
+      "notes": "Nonilluminated maintained SPST. 3 mm replaceable panel. J2.1 to switch2, switch3 to J2.2; verify OFF/ON continuity. Series tech specs cover 20 A at 4-14 V DC."
+    },
+    {
+      "name": "Bumper and start contacts",
+      "model": "NKK GB215AP",
+      "quantity": 3,
+      "verified_mm": {
+        "body_W": 7,
+        "body_depth": 2.7,
+        "drawing_free_height": 7,
+        "terminal_projection": 3.1,
+        "terminal_pitch": 2.54,
+        "pretravel": 0.5,
+        "overtravel": 0.6,
+        "total_travel": 1.1
+      },
+      "design_reservation_mm": [
+        12,
+        8,
+        15
+      ],
+      "notes": "2 bumper +1 printed start cap, suggest1 spare. Gold logic range 0.1mA-0.1A @20mV-28V; nominal force1N. Flying insulated two-wire pigtails and supported case, no new PCB. Bumper 2:1 displacement reduction,2mm stop,0.8-0.9mm effective switch travel."
+    }
+  ],
+  "design_parameters_not_measured": {
+    "base_L": 240,
+    "base_W": 200,
+    "base_T": 3,
+    "base_flat_underside_z": 22,
+    "base_top_z": 25,
+    "max_underbase_rib_depth": 8,
+    "shaft_offset_orientation": "down",
+    "nominal_axle_z": 40.069,
+    "caster_pedestal_drop": 8.5,
+    "dry_deck_top_z": 55,
+    "PCB_standoff": 10,
+    "PCB_bottom_z": 65,
+    "PCB_top_service_clearance_target": 45,
+    "dry_shell_top_target": 110,
+    "wet_deck_top_target": 75,
+    "rear_pump_hose_height_reservation": 150,
+    "front_corner_radius_start": 40,
+    "rear_corner_radius_start": 20,
+    "mop_plate_W": 120,
+    "mop_plate_L": 60,
+    "mop_plate_T": 3,
+    "mop_height_adjustment": [
+      -3,
+      3
+    ],
+    "mop_normal_force_target_N": [
+      0.5,
+      2
+    ],
+    "clear_lid": "3mm clear cast acrylic sheet,1mm closed-cell gasket, broad washers or clamping frame",
+    "printed_material": "PETG,white upper shell/black bumper",
+    "bumper_return": "Replaceable PETG flexures; tune using a coupon",
+    "bumper_travel": 2,
+    "start_face_diameter": 16,
+    "loaded_mass_budget_kg": [
+      1.5,
+      2
+    ],
+    "ToF_optical_height_start": 60,
+    "side_ToF_angle_start_degrees": 30,
+    "Phoenix_connector_service_reservation": [
+      40,
+      30,
+      35
+    ],
+    "power_disconnect_service_reservation": [
+      30,
+      20,
+      15
+    ],
+    "hose_passage_start": 10,
+    "hose_bend_radius_reservation": 25
+  },
+  "remaining_fit_gates": [
+    "Actual pump head/tube dimensions and removable carrier fit remain unverified.",
+    "Actual green header/plug clearance near F1 and any proposed symmetric two-pin rotation must be checked before solder/power.",
+    "Future CAD must verify full parts, harnesses, fasteners, removal paths and printability; these are starting dimensions, not a packed assembly.",
+    "Sensor revision/optical calibration, bumper actuation, wet-pad drag, loaded mass and DRV8876 qualification require physical tests."
+  ]
+}
