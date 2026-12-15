@@ -121,7 +121,8 @@ static unsigned level(unsigned port, unsigned pin) { return (IDR(port)>>pin)&1u;
 /* Sleep first, then zero both duties, then direction low. Safe from any context. */
 static void stop_drive(void) {
     BS(C)=1u<<(8+16);
-    TIM1(0x34)=0; TIM1(0x38)=0;
+    TIM1(0x34)=0;
+    TIM1(0x38)=0;
     BS(A)=0x0700u<<16;
     BS(D)=3u<<16;
 }
@@ -276,7 +277,8 @@ static void set_duty(unsigned permille) {
 }
 static void set_direction(void) {
     const struct step *s=&steps[step_i];
-    TIM1(0x34)=0; TIM1(0x38)=0;
+    TIM1(0x34)=0;
+    TIM1(0x38)=0;
     BS(D)=(s->left*LEFT_MOTOR_SIGN>0?1u:1u<<16)|(s->right*RIGHT_MOTOR_SIGN>0?2u:2u<<16);
 }
 
