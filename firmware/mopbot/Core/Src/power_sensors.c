@@ -27,11 +27,10 @@ void power_sensors_poll(uint32_t now_ms)
   }
   last_poll_ms = now_ms;
   const bool was_armed = motor_output_is_armed();
-  uint16_t raw[4] = {0};
-  bool valid = board_adc_read(16U, &raw[0]) && board_adc_read(BOARD_LEFT_CURRENT_CHANNEL, &raw[1]) &&
-                     board_adc_read(17U, &raw[2]);
+  uint16_t raw[POWER_ADC_COUNT] = {0};
+  bool valid = board_adc_read(BOARD_VIN_CHANNEL, &raw[POWER_ADC_VIN]) && board_adc_read(BOARD_LEFT_CURRENT_CHANNEL, &raw[POWER_ADC_LEFT]) && board_adc_read(BOARD_RIGHT_CURRENT_CHANNEL, &raw[POWER_ADC_RIGHT]);
 #if !MOPBOT_BOARD_D
-  valid = valid && board_adc_read(18U, &raw[3]);
+  valid = valid && board_adc_read(BOARD_PUMP_CURRENT_CHANNEL, &raw[POWER_ADC_PUMP]);
 #endif
   power_monitor_update(&state, raw, valid, uptime_ms());
   if (!valid)

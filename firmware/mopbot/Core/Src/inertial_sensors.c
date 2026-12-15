@@ -124,8 +124,7 @@ bool inertial_sensors_init(void)
   state.imu_online = configure_imu();
 #if !MOPBOT_BOARD_D
   state.mag_id_read = imu_i2c_read_detailed(0x30U, 0x2FU, &state.mag_id, 1U);
-  state.mag_online = state.mag_id_read.stage == IMU_I2C_READ_OK && state.mag_id == 0x30U &&
-                     mag_write(0x0AU, 0U) && mag_write(0x09U, 0x08U);
+  state.mag_online = state.mag_id_read.stage == IMU_I2C_READ_OK && state.mag_id == 0x30U && mag_write(0x0AU, 0U) && mag_write(0x09U, 0x08U);
   sensor_delay_ms(2U);
 #endif
   last_poll_ms = uptime_ms();

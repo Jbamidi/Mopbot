@@ -3,11 +3,17 @@
 #include <stddef.h>
 static bool pumping_allowed(const robot_state_t *robot, bool armed, const pump_feedback_t *feedback, uint32_t now_ms)
 {
-  if (robot == NULL || feedback == NULL || !armed || !robot_state_cleaning_allowed(robot) || !robot->cleaning_requested || !isfinite(robot->left_rpm) || !isfinite(robot->right_rpm) || robot->left_rpm <= 0.0f || robot->right_rpm <= 0.0f)
+  if (robot == NULL || feedback == NULL || !armed || !robot_state_cleaning_allowed(robot) || !robot->cleaning_requested)
   {
     return false;
   }
-  return feedback->valid && isfinite(feedback->left_rpm) && isfinite(feedback->right_rpm) && feedback->left_rpm >= 2.0f && feedback->right_rpm >= 2.0f && (uint32_t)(now_ms - feedback->sample_ms) <= PUMP_FEEDBACK_MAX_AGE_MS;
+  const bool forward_requested = isfinite(robot->left_rpm) && isfinite(robot->right_rpm) && robot->left_rpm > 0.0f && robot->right_rpm > 0.0f;
+  if (!forward_requested || !feedback->valid)
+  {
+    return false;
+  }
+  const bool moving_forward = isfinite(feedback->left_rpm) && isfinite(feedback->right_rpm) && feedback->left_rpm >= 2.0f && feedback->right_rpm >= 2.0f;
+  return moving_forward && (uint32_t)(now_ms - feedback->sample_ms) <= PUMP_FEEDBACK_MAX_AGE_MS;
 }
 void pump_controller_stop(pump_controller_t *pump)
 {

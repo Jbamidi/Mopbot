@@ -29,12 +29,23 @@ void manual_control_trip(manual_control_t *control, uint32_t now_ms)
     control->requested = 0;
 }
 
-void manual_control_command(manual_control_t *control, char command, bool blocked, uint32_t now_ms)
+char manual_command_lowercase(char command)
 {
     if (command >= 'A' && command <= 'Z')
     {
-        command = (char)(command + ('a' - 'A'));
+        return (char)(command + ('a' - 'A'));
     }
+    return command;
+}
+
+bool manual_command_is_direction(char command)
+{
+    return command == 'w' || command == 'a' || command == 's' || command == 'd';
+}
+
+void manual_control_command(manual_control_t *control, char command, bool blocked, uint32_t now_ms)
+{
+    command = manual_command_lowercase(command);
     if (command == ' ' || command == 'x')
     {
         stop(control, now_ms);
@@ -47,7 +58,7 @@ void manual_control_command(manual_control_t *control, char command, bool blocke
         }
         return;
     }
-    if (command != 'w' && command != 'a' && command != 's' && command != 'd')
+    if (!manual_command_is_direction(command))
     {
         manual_control_trip(control, now_ms);
         return;

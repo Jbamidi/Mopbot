@@ -4,11 +4,12 @@
 #include "stm32g0xx_ll_gpio.h"
 
 #define BUMPER_PINS (LL_GPIO_PIN_2 | LL_GPIO_PIN_3)
-#define ACTUATOR_ENABLE LL_GPIO_PIN_8
-#define PUMP_FAULT LL_GPIO_PIN_8
+#define ACTUATOR_ENABLE_PIN LL_GPIO_PIN_8
+#define PUMP_FAULT_PIN LL_GPIO_PIN_8
 #define SWITCH_DEBOUNCE_MS 20U
 #define DRIVER_WAKE_MS 5U
-#define TIMER_PERIOD 800U
+#define SYSTEM_CLOCK_HZ 16000000U
+#define PWM_PERIOD_TICKS 800U
 
 typedef enum
 {
@@ -34,14 +35,14 @@ static void configure_low_output(GPIO_TypeDef *port, uint32_t pin)
 
 static void stop_pump(void)
 {
-    LL_GPIO_ResetOutputPin(GPIOC, ACTUATOR_ENABLE);
+    LL_GPIO_ResetOutputPin(GPIOC, ACTUATOR_ENABLE_PIN);
     TIM1->CCR3 = 0U;
 }
 
 static void configure_pins(void)
 {
     LL_IOP_GRP1_EnableClock(LL_IOP_GRP1_PERIPH_GPIOA | LL_IOP_GRP1_PERIPH_GPIOC | LL_IOP_GRP1_PERIPH_GPIOD);
-    configure_low_output(GPIOC, ACTUATOR_ENABLE);
+    configure_low_output(GPIOC, ACTUATOR_ENABLE_PIN);
     LL_APB2_GRP1_EnableClock(LL_APB2_GRP1_PERIPH_SYSCFG);
     SYSCFG->CFGR1 |= SYSCFG_CFGR1_UCPD1_STROBE | SYSCFG_CFGR1_UCPD2_STROBE;
     configure_low_output(GPIOA, LL_GPIO_PIN_8);
@@ -53,15 +54,15 @@ static void configure_pins(void)
     LL_GPIO_SetPinPull(GPIOC, LL_GPIO_PIN_3, LL_GPIO_PULL_UP);
     LL_GPIO_SetPinMode(GPIOC, LL_GPIO_PIN_2, LL_GPIO_MODE_INPUT);
     LL_GPIO_SetPinMode(GPIOC, LL_GPIO_PIN_3, LL_GPIO_MODE_INPUT);
-    LL_GPIO_SetPinPull(GPIOD, PUMP_FAULT, LL_GPIO_PULL_NO);
-    LL_GPIO_SetPinMode(GPIOD, PUMP_FAULT, LL_GPIO_MODE_INPUT);
+    LL_GPIO_SetPinPull(GPIOD, PUMP_FAULT_PIN, LL_GPIO_PULL_NO);
+    LL_GPIO_SetPinMode(GPIOD, PUMP_FAULT_PIN, LL_GPIO_MODE_INPUT);
 }
 
 static void configure_pwm(void)
 {
     LL_APB2_GRP1_EnableClock(LL_APB2_GRP1_PERIPH_TIM1);
     TIM1->PSC = 0U;
-    TIM1->ARR = TIMER_PERIOD - 1U;
+    TIM1->ARR = PWM_PERIOD_TICKS - 1U;
     TIM1->CCR3 = 0U;
     TIM1->CCMR2 = TIM_CCMR2_OC3M_1 | TIM_CCMR2_OC3M_2;
     TIM1->EGR = TIM_EGR_UG;
@@ -88,7 +89,7 @@ int main(void)
 {
     configure_pins();
     SystemCoreClockUpdate();
-    if (SystemCoreClock != 16000000U || (RCC->CFGR & RCC_CFGR_PPRE) != 0U || SysTick_Config(SystemCoreClock / 1000U) != 0U)
+    if (SystemCoreClock != SYSTEM_CLOCK_HZ || (RCC->CFGR & RCC_CFGR_PPRE) != 0U || SysTick_Config(SystemCoreClock / 1000U) != 0U)
     {
         for (;;)
         {
@@ -113,34 +114,51 @@ int main(void)
             changed_ms = now;
         }
         const bool settled = (uint32_t)(now - changed_ms) >= SWITCH_DEBOUNCE_MS;
-        const bool driver_ok = LL_GPIO_IsInputPinSet(GPIOD, PUMP_FAULT) != 0U;
+        const bool driver_ok = LL_GPIO_IsInputPinSet(GPIOD, PUMP_FAULT_PIN) != 0U;
 
-        if (((state == WAKING || state == PUMPING) && !held) || (state == PUMPING && !driver_ok))
+        const bool button_released = !held && (state == WAKING || state == PUMPING);
+        const bool pump_fault = state == PUMPING && !driver_ok;
+        if (button_released || pump_fault)
         {
             stop_pump();
             state = WAIT_RELEASE;
         }
-        else if (state == WAIT_RELEASE && !held && settled)
+        else
         {
-            state = READY;
-        }
-        else if (state == READY && held && settled)
-        {
-            LL_GPIO_SetOutputPin(GPIOC, ACTUATOR_ENABLE);
-            wake_ms = now;
-            state = WAKING;
-        }
-        else if (state == WAKING && (uint32_t)(now - wake_ms) >= DRIVER_WAKE_MS)
-        {
-            if (driver_ok)
+            switch (state)
             {
-                TIM1->CCR3 = TIMER_PERIOD * MOPBOT_PUMP_DUTY_PERCENT / 100U;
-                state = PUMPING;
-            }
-            else
-            {
-                stop_pump();
-                state = WAIT_RELEASE;
+                case WAIT_RELEASE:
+                    if (!held && settled)
+                    {
+                        state = READY;
+                    }
+                    break;
+                case READY:
+                    if (held && settled)
+                    {
+                        LL_GPIO_SetOutputPin(GPIOC, ACTUATOR_ENABLE_PIN);
+                        wake_ms = now;
+                        state = WAKING;
+                    }
+                    break;
+                case WAKING:
+                    if ((uint32_t)(now - wake_ms) < DRIVER_WAKE_MS)
+                    {
+                        break;
+                    }
+                    if (driver_ok)
+                    {
+                        TIM1->CCR3 = PWM_PERIOD_TICKS * MOPBOT_PUMP_DUTY_PERCENT / 100U;
+                        state = PUMPING;
+                    }
+                    else
+                    {
+                        stop_pump();
+                        state = WAIT_RELEASE;
+                    }
+                    break;
+                case PUMPING:
+                    break;
             }
         }
 

@@ -11,6 +11,12 @@
 
 #define DEMO_BACKUP_MS 3500U
 #define DEMO_TURN_DISTANCE_MARGIN_MM 50U
+#define DEMO_PATH_CLEAR_MS 150U
+#define DEMO_DIRECTION_SETTLE_MS 150U
+#define DEMO_RECOVERY_TURN_MS 400U
+#define DEMO_ENCODER_MAX_AGE_MS 150U
+#define DEMO_ENCODER_RAMP_SETTLE_MS 250U
+#define DEMO_ENCODER_TIMEOUT_MS 650U
 
 static robot_state_t robot;
 static pump_controller_t pump;
@@ -31,6 +37,17 @@ typedef enum
   DEMO_RIGHT,
   DEMO_REVERSE
 } demo_motion_t;
+
+static const struct
+{
+  int32_t left;
+  int32_t right;
+} demo_pwm[] = {
+    [DEMO_FORWARD] = {20, 20},
+    [DEMO_LEFT] = {16, -16},
+    [DEMO_RIGHT] = {-16, 16},
+    [DEMO_REVERSE] = {-16, -16},
+};
 
 static demo_phase_t demo_phase;
 static demo_motion_t demo_motion;
@@ -58,9 +75,7 @@ static pump_feedback_t pump_feedback(void)
       .left_rpm = encoders.left.rpm,
       .right_rpm = encoders.right.rpm,
       .sample_ms = encoders.sample_ms,
-      .valid = encoders.left_status == ENCODER_OK && encoders.right_status == ENCODER_OK &&
-               encoders.left.elapsed_ms > 0U && encoders.left.elapsed_ms <= 150U &&
-               encoders.left.elapsed_ms == encoders.right.elapsed_ms};
+      .valid = encoders.left_status == ENCODER_OK && encoders.right_status == ENCODER_OK && encoders.left.elapsed_ms > 0U && encoders.left.elapsed_ms <= 150U && encoders.left.elapsed_ms == encoders.right.elapsed_ms};
   return feedback;
 }
 
@@ -98,8 +113,8 @@ static demo_motion_t choose_demo_motion(const proximity_t *sensors, uint32_t fau
   {
     return DEMO_FORWARD;
   }
-  const proximity_range_t *left = &sensors->ranges[0];
-  const proximity_range_t *right = &sensors->ranges[2];
+  const proximity_range_t *left = &sensors->ranges[TOF_LEFT];
+  const proximity_range_t *right = &sensors->ranges[TOF_RIGHT];
   if (left->blocked && !right->blocked)
   {
     return DEMO_RIGHT;
@@ -135,11 +150,14 @@ static void demo_check_motion(uint32_t now_ms)
 {
   const wheel_encoder_snapshot_t wheels = wheel_encoders_snapshot();
   const uint32_t sample_age_ms = now_ms - wheels.sample_ms;
-  const bool left_reverse = demo_motion == DEMO_RIGHT || demo_motion == DEMO_REVERSE;
-  const bool right_reverse = demo_motion == DEMO_LEFT || demo_motion == DEMO_REVERSE;
+  const bool left_reverse = demo_pwm[demo_motion].left < 0;
+  const bool right_reverse = demo_pwm[demo_motion].right < 0;
   const bool left_moving = wheels.left.delta_counts != 0 && (wheels.left.delta_counts < 0) == left_reverse;
   const bool right_moving = wheels.right.delta_counts != 0 && (wheels.right.delta_counts < 0) == right_reverse;
-  const bool moving = sample_age_ms <= 150U && (uint32_t)(now_ms - demo_phase_ms) >= sample_age_ms + 250U && wheels.left_status == ENCODER_OK && wheels.right_status == ENCODER_OK && left_moving && right_moving;
+  const bool sample_fresh = sample_age_ms <= DEMO_ENCODER_MAX_AGE_MS;
+  const bool sample_after_ramp = (uint32_t)(now_ms - demo_phase_ms) >= sample_age_ms + DEMO_ENCODER_RAMP_SETTLE_MS;
+  const bool encoders_ok = wheels.left_status == ENCODER_OK && wheels.right_status == ENCODER_OK;
+  const bool moving = sample_fresh && sample_after_ramp && encoders_ok && left_moving && right_moving;
   if (moving)
   {
     demo_feedback_ms = wheels.sample_ms;
@@ -151,7 +169,7 @@ static void demo_check_motion(uint32_t now_ms)
   else
   {
     (void)motor_output_set_pump(0U, now_ms);
-    if ((uint32_t)(now_ms - demo_feedback_ms) >= 650U)
+    if ((uint32_t)(now_ms - demo_feedback_ms) >= DEMO_ENCODER_TIMEOUT_MS)
     {
       robot_control_trip_fault(ROBOT_FAULT_ENCODER);
     }
@@ -195,23 +213,22 @@ static void demo_poll(uint32_t now_ms, uint32_t faults)
       demo_wait(now_ms);
       return;
     }
-    if (demo_motion == DEMO_REVERSE)
+    const uint32_t motion_ms = now_ms - demo_phase_ms;
+    if (demo_motion == DEMO_REVERSE && motion_ms >= DEMO_BACKUP_MS)
     {
-      if ((uint32_t)(now_ms - demo_phase_ms) >= DEMO_BACKUP_MS)
+      if (bumper_pressed)
       {
-        if (bumper_pressed)
-        {
-          robot_control_trip_fault(ROBOT_FAULT_BUMPER);
-        }
-        else
-        {
-          demo_wait(now_ms);
-        }
-        return;
+        robot_control_trip_fault(ROBOT_FAULT_BUMPER);
       }
+      else
+      {
+        demo_wait(now_ms);
+      }
+      return;
     }
-    else if (demo_motion != DEMO_FORWARD)
+    if (demo_motion == DEMO_LEFT || demo_motion == DEMO_RIGHT)
     {
+      const bool turn_complete = demo_recovery_turn == DEMO_NO_MOTION || motion_ms >= DEMO_RECOVERY_TURN_MS;
       if ((faults & ROBOT_FAULT_OBSTACLE) != 0U)
       {
         demo_path_clearing = false;
@@ -221,7 +238,7 @@ static void demo_poll(uint32_t now_ms, uint32_t faults)
         demo_path_clearing = true;
         demo_clear_ms = now_ms;
       }
-      else if ((uint32_t)(now_ms - demo_clear_ms) >= 150U && (demo_recovery_turn == DEMO_NO_MOTION || (uint32_t)(now_ms - demo_phase_ms) >= 400U))
+      else if ((uint32_t)(now_ms - demo_clear_ms) >= DEMO_PATH_CLEAR_MS && turn_complete)
       {
         demo_recovery_turn = DEMO_NO_MOTION;
         demo_wait(now_ms);
@@ -253,7 +270,7 @@ static void demo_poll(uint32_t now_ms, uint32_t faults)
       demo_motion = next;
       demo_phase_ms = now_ms;
     }
-    if ((uint32_t)(now_ms - demo_phase_ms) < 150U)
+    if ((uint32_t)(now_ms - demo_phase_ms) < DEMO_DIRECTION_SETTLE_MS)
     {
       return;
     }
@@ -272,28 +289,11 @@ static void demo_poll(uint32_t now_ms, uint32_t faults)
     demo_wait(now_ms);
     return;
   }
-  if ((uint32_t)(now_ms - demo_phase_ms) < 5U)
+  if ((uint32_t)(now_ms - demo_phase_ms) < MOTOR_DRIVER_WAKE_MS)
   {
     return;
   }
-  int32_t left = 20;
-  int32_t right = 20;
-  if (next == DEMO_LEFT)
-  {
-    left = 16;
-    right = -16;
-  }
-  else if (next == DEMO_RIGHT)
-  {
-    left = -16;
-    right = 16;
-  }
-  else if (next == DEMO_REVERSE)
-  {
-    left = -16;
-    right = -16;
-  }
-  if (!motor_output_run_pair(left, right, 300U, now_ms) || !robot_state_transition(&robot, ROBOT_DRIVING))
+  if (!motor_output_run_pair(demo_pwm[next].left, demo_pwm[next].right, MOTOR_PAIR_COMMAND_TIMEOUT_MS, now_ms) || !robot_state_transition(&robot, ROBOT_DRIVING))
   {
     robot_control_trip_fault(ROBOT_FAULT_CONTROL);
     return;

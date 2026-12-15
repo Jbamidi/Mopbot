@@ -32,6 +32,8 @@ typedef struct
     int32_t right;
 } manual_control_t;
 
+char manual_command_lowercase(char command);
+bool manual_command_is_direction(char command);
 void manual_control_init(manual_control_t *control, uint32_t now_ms);
 void manual_control_trip(manual_control_t *control, uint32_t now_ms);
 void manual_control_command(manual_control_t *control, char command, bool blocked, uint32_t now_ms);

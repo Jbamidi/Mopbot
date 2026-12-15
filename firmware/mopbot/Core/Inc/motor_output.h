@@ -4,6 +4,9 @@
 #include <stdbool.h>
 #include <stdint.h>
 
+#define MOTOR_DRIVER_WAKE_MS 5U
+#define MOTOR_PAIR_COMMAND_TIMEOUT_MS 300U
+
 typedef enum
 {
   MOTOR_LEFT,

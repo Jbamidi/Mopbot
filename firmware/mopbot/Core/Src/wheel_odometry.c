@@ -38,7 +38,11 @@ void wheel_odometry_update(const wheel_encoder_snapshot_t *feedback, uint32_t no
     has_sample = false;
     return;
   }
-  if (feedback->left_status != ENCODER_OK || feedback->right_status != ENCODER_OK || feedback->left.elapsed_ms == 0U || feedback->left.elapsed_ms > 250U || feedback->left.elapsed_ms != feedback->right.elapsed_ms || (uint32_t)(now_ms - feedback->sample_ms) > 250U)
+  const bool encoders_ok = feedback->left_status == ENCODER_OK && feedback->right_status == ENCODER_OK;
+  const uint32_t elapsed_ms = feedback->left.elapsed_ms;
+  const bool interval_valid = elapsed_ms > 0U && elapsed_ms <= 250U && elapsed_ms == feedback->right.elapsed_ms;
+  const bool sample_fresh = (uint32_t)(now_ms - feedback->sample_ms) <= 250U;
+  if (!encoders_ok || !interval_valid || !sample_fresh)
   {
     odometry_invalidate(&state);
     return;
@@ -53,7 +57,7 @@ void wheel_odometry_update(const wheel_encoder_snapshot_t *feedback, uint32_t no
   {
     return;
   }
-  if ((uint32_t)(feedback->sample_ms - sample_ms) != feedback->left.elapsed_ms)
+  if ((uint32_t)(feedback->sample_ms - sample_ms) != elapsed_ms)
   {
     odometry_invalidate(&state);
     return;

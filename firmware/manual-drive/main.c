@@ -4,8 +4,14 @@
 #include "stm32g0xx_ll_bus.h"
 #include "stm32g0xx_ll_gpio.h"
 
-#define TIMER_PERIOD 800U
+#define SYSTEM_CLOCK_HZ 16000000U
+#define UART_BAUD_RATE 115200U
+#define PWM_PERIOD_TICKS 800U
+#define ACTUATOR_ENABLE_PIN LL_GPIO_PIN_8
+#define LEFT_DIRECTION_PIN LL_GPIO_PIN_0
+#define RIGHT_DIRECTION_PIN LL_GPIO_PIN_1
 #define UART_ERRORS (USART_ISR_ORE | USART_ISR_FE | USART_ISR_NE | USART_ISR_PE)
+#define UART_READ_LIMIT 32U
 
 static volatile uint32_t milliseconds;
 static const char *serial_message;
@@ -16,7 +22,7 @@ void SysTick_Handler(void)
     milliseconds++;
 }
 
-static void low_output(GPIO_TypeDef *port, uint32_t pin)
+static void configure_low_output(GPIO_TypeDef *port, uint32_t pin)
 {
     LL_GPIO_ResetOutputPin(port, pin);
     LL_GPIO_SetPinPull(port, pin, LL_GPIO_PULL_NO);
@@ -24,7 +30,7 @@ static void low_output(GPIO_TypeDef *port, uint32_t pin)
     LL_GPIO_SetPinMode(port, pin, LL_GPIO_MODE_OUTPUT);
 }
 
-static void input(GPIO_TypeDef *port, uint32_t pin, uint32_t pull)
+static void configure_input(GPIO_TypeDef *port, uint32_t pin, uint32_t pull)
 {
     LL_GPIO_SetPinPull(port, pin, pull);
     LL_GPIO_SetPinMode(port, pin, LL_GPIO_MODE_INPUT);
@@ -34,20 +40,20 @@ static void configure_pins(void)
 {
     LL_IOP_GRP1_EnableClock(LL_IOP_GRP1_PERIPH_GPIOA | LL_IOP_GRP1_PERIPH_GPIOB | LL_IOP_GRP1_PERIPH_GPIOC |
                             LL_IOP_GRP1_PERIPH_GPIOD);
-    low_output(GPIOC, LL_GPIO_PIN_8);
-    low_output(GPIOA, LL_GPIO_PIN_8);
-    low_output(GPIOA, LL_GPIO_PIN_9);
-    low_output(GPIOA, LL_GPIO_PIN_10);
-    low_output(GPIOD, LL_GPIO_PIN_0);
-    low_output(GPIOD, LL_GPIO_PIN_1);
+    configure_low_output(GPIOC, ACTUATOR_ENABLE_PIN);
+    configure_low_output(GPIOA, LL_GPIO_PIN_8);
+    configure_low_output(GPIOA, LL_GPIO_PIN_9);
+    configure_low_output(GPIOA, LL_GPIO_PIN_10);
+    configure_low_output(GPIOD, LEFT_DIRECTION_PIN);
+    configure_low_output(GPIOD, RIGHT_DIRECTION_PIN);
     LL_APB2_GRP1_EnableClock(LL_APB2_GRP1_PERIPH_SYSCFG);
     SYSCFG->CFGR1 |= SYSCFG_CFGR1_UCPD1_STROBE | SYSCFG_CFGR1_UCPD2_STROBE;
-    input(GPIOC, LL_GPIO_PIN_2, LL_GPIO_PULL_UP);
-    input(GPIOC, LL_GPIO_PIN_3, LL_GPIO_PULL_UP);
-    input(GPIOD, LL_GPIO_PIN_9, LL_GPIO_PULL_UP);
-    input(GPIOB, LL_GPIO_PIN_13, LL_GPIO_PULL_NO);
-    input(GPIOD, LL_GPIO_PIN_4, LL_GPIO_PULL_NO);
-    input(GPIOD, LL_GPIO_PIN_8, LL_GPIO_PULL_NO);
+    configure_input(GPIOC, LL_GPIO_PIN_2, LL_GPIO_PULL_UP);
+    configure_input(GPIOC, LL_GPIO_PIN_3, LL_GPIO_PULL_UP);
+    configure_input(GPIOD, LL_GPIO_PIN_9, LL_GPIO_PULL_UP);
+    configure_input(GPIOB, LL_GPIO_PIN_13, LL_GPIO_PULL_NO);
+    configure_input(GPIOD, LL_GPIO_PIN_4, LL_GPIO_PULL_NO);
+    configure_input(GPIOD, LL_GPIO_PIN_8, LL_GPIO_PULL_NO);
 }
 
 static void configure_pwm(void)
@@ -57,7 +63,7 @@ static void configure_pwm(void)
     TIM1->CCER = 0U;
     TIM1->BDTR = 0U;
     TIM1->PSC = 0U;
-    TIM1->ARR = TIMER_PERIOD - 1U;
+    TIM1->ARR = PWM_PERIOD_TICKS - 1U;
     TIM1->CCR1 = 0U;
     TIM1->CCR2 = 0U;
     TIM1->CCR3 = 0U;
@@ -87,7 +93,7 @@ static void configure_uart(void)
     USART2->CR2 = 0U;
     USART2->CR3 = 0U;
     USART2->PRESC = 0U;
-    USART2->BRR = (16000000U + 57600U) / 115200U;
+    USART2->BRR = (SYSTEM_CLOCK_HZ + UART_BAUD_RATE / 2U) / UART_BAUD_RATE;
     USART2->ICR = USART_ICR_ORECF | USART_ICR_FECF | USART_ICR_NECF | USART_ICR_PECF;
     USART2->CR1 = USART_CR1_FIFOEN | USART_CR1_TE | USART_CR1_RE;
     USART2->CR1 |= USART_CR1_UE;
@@ -202,7 +208,7 @@ static void read_commands(manual_control_t *control, uint32_t now_ms)
     bool must_stop = false;
     uint32_t uart_errors = 0U;
     bool invalid_byte = false;
-    for (uint32_t i = 0U; i < 32U; i++)
+    for (uint32_t i = 0U; i < UART_READ_LIMIT; i++)
     {
         const uint32_t status = USART2->ISR;
         if ((status & UART_ERRORS) != 0U)
@@ -214,12 +220,8 @@ static void read_commands(manual_control_t *control, uint32_t now_ms)
         {
             break;
         }
-        char next = (char)(USART2->RDR & 0xFFU);
-        if (next >= 'A' && next <= 'Z')
-        {
-            next = (char)(next + ('a' - 'A'));
-        }
-        if (next == 'w' || next == 'a' || next == 's' || next == 'd')
+        const char next = manual_command_lowercase((char)(USART2->RDR & 0xFFU));
+        if (manual_command_is_direction(next))
         {
             command = next;
         }
@@ -273,42 +275,40 @@ static void apply_outputs(const manual_control_t *control)
 {
     if (control->phase == MANUAL_OFF)
     {
-        LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_8);
+        LL_GPIO_ResetOutputPin(GPIOC, ACTUATOR_ENABLE_PIN);
         TIM1->BDTR = 0U;
     }
-    uint32_t left_compare = 0U;
-    uint32_t right_compare = 0U;
+    uint32_t compare = 0U;
     if (control->phase == MANUAL_RUNNING)
     {
         if (control->left * MOPBOT_LEFT_FORWARD_SIGN > 0)
         {
-            LL_GPIO_SetOutputPin(GPIOD, LL_GPIO_PIN_0);
+            LL_GPIO_SetOutputPin(GPIOD, LEFT_DIRECTION_PIN);
         }
         else
         {
-            LL_GPIO_ResetOutputPin(GPIOD, LL_GPIO_PIN_0);
+            LL_GPIO_ResetOutputPin(GPIOD, LEFT_DIRECTION_PIN);
         }
         if (control->right * MOPBOT_RIGHT_FORWARD_SIGN > 0)
         {
-            LL_GPIO_SetOutputPin(GPIOD, LL_GPIO_PIN_1);
+            LL_GPIO_SetOutputPin(GPIOD, RIGHT_DIRECTION_PIN);
         }
         else
         {
-            LL_GPIO_ResetOutputPin(GPIOD, LL_GPIO_PIN_1);
+            LL_GPIO_ResetOutputPin(GPIOD, RIGHT_DIRECTION_PIN);
         }
-        left_compare = TIMER_PERIOD * MOPBOT_DRIVE_DUTY_PERCENT / 100U;
-        right_compare = left_compare;
+        compare = PWM_PERIOD_TICKS * MOPBOT_DRIVE_DUTY_PERCENT / 100U;
     }
-    if (TIM1->CCR1 != left_compare || TIM1->CCR2 != right_compare)
+    if (TIM1->CCR1 != compare || TIM1->CCR2 != compare)
     {
-        TIM1->CCR1 = left_compare;
-        TIM1->CCR2 = right_compare;
+        TIM1->CCR1 = compare;
+        TIM1->CCR2 = compare;
         TIM1->EGR = TIM_EGR_UG;
     }
     if (control->phase != MANUAL_OFF)
     {
         TIM1->BDTR = TIM_BDTR_MOE;
-        LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_8);
+        LL_GPIO_SetOutputPin(GPIOC, ACTUATOR_ENABLE_PIN);
     }
 }
 
@@ -328,7 +328,7 @@ int main(void)
 {
     configure_pins();
     SystemCoreClockUpdate();
-    if (SystemCoreClock != 16000000U || (RCC->CFGR & (RCC_CFGR_HPRE | RCC_CFGR_PPRE)) != 0U || SysTick_Config(SystemCoreClock / 1000U) != 0U)
+    if (SystemCoreClock != SYSTEM_CLOCK_HZ || (RCC->CFGR & (RCC_CFGR_HPRE | RCC_CFGR_PPRE)) != 0U || SysTick_Config(SystemCoreClock / 1000U) != 0U)
     {
         for (;;)
         {

@@ -39,8 +39,15 @@ static bool command_discard;
 static uint32_t last_reported_faults;
 static bool last_button_stop;
 static bool button_initialized;
-static bool demo_button_action;
+static bool demo_button_pending;
 static uint32_t button_press_ms;
+
+static void reset_command_parser(void)
+{
+  command_collecting = false;
+  command_discard = false;
+  command_length = 0U;
+}
 
 static void cancel_test_requests(void)
 {
@@ -311,20 +318,134 @@ static void report_robot_state(void)
 static void report_proximity(uint32_t now_ms)
 {
   const proximity_t sensors = proximity_sensors_snapshot();
+  const proximity_range_t *left = &sensors.ranges[TOF_LEFT];
+  const proximity_range_t *center = &sensors.ranges[TOF_CENTER];
+  const proximity_range_t *right = &sensors.ranges[TOF_RIGHT];
   char message[224];
   int length = snprintf(
       message, sizeof(message),
       "BUMPER L=%u R=%u TOF L=%u/%u C=%u/%u R=%u/%u mm/status VALID=%u,%u,%u NO_TARGET=%u,%u,%u BLOCKED=%u,%u,%u AGE=%lu,%lu,%lu ms FAULTS=0x%lx\r\n",
       (unsigned)sensors.bumper_pressed[0], (unsigned)sensors.bumper_pressed[1],
-      (unsigned)sensors.ranges[0].distance_mm, (unsigned)sensors.ranges[0].range_status,
-      (unsigned)sensors.ranges[1].distance_mm, (unsigned)sensors.ranges[1].range_status,
-      (unsigned)sensors.ranges[2].distance_mm, (unsigned)sensors.ranges[2].range_status,
-      (unsigned)sensors.ranges[0].valid, (unsigned)sensors.ranges[1].valid, (unsigned)sensors.ranges[2].valid,
-      (unsigned)sensors.ranges[0].no_target, (unsigned)sensors.ranges[1].no_target, (unsigned)sensors.ranges[2].no_target,
-      (unsigned)sensors.ranges[0].blocked, (unsigned)sensors.ranges[1].blocked, (unsigned)sensors.ranges[2].blocked,
-      (unsigned long)(now_ms - sensors.ranges[0].sample_ms),
-      (unsigned long)(now_ms - sensors.ranges[1].sample_ms),
-      (unsigned long)(now_ms - sensors.ranges[2].sample_ms), (unsigned long)proximity_sensors_faults(now_ms));
+      (unsigned)left->distance_mm, (unsigned)left->range_status,
+      (unsigned)center->distance_mm, (unsigned)center->range_status,
+      (unsigned)right->distance_mm, (unsigned)right->range_status,
+      (unsigned)left->valid, (unsigned)center->valid, (unsigned)right->valid,
+      (unsigned)left->no_target, (unsigned)center->no_target, (unsigned)right->no_target,
+      (unsigned)left->blocked, (unsigned)center->blocked, (unsigned)right->blocked,
+      (unsigned long)(now_ms - left->sample_ms),
+      (unsigned long)(now_ms - center->sample_ms),
+      (unsigned long)(now_ms - right->sample_ms), (unsigned long)proximity_sensors_faults(now_ms));
+  if (length > 0 && (size_t)length < sizeof(message))
+  {
+    (void)debug_uart_write(message);
+  }
+}
+
+static void report_cliffs(uint32_t now_ms)
+{
+  const cliff_t cliffs = cliff_sensors_snapshot();
+  char message[224];
+  int length = snprintf(
+      message, sizeof(message),
+      "CLIFF OFF=%u,%u ON=%u,%u CONTRAST=%u,%u BASE=%u,%u CAL=%u BUSY=%u N=%u VALID=%u DROP=%u,%u AGE=%lu FAULT=0x%lx\r\n",
+      (unsigned)cliffs.off[0], (unsigned)cliffs.off[1], (unsigned)cliffs.on[0], (unsigned)cliffs.on[1],
+      (unsigned)cliffs.contrast[0], (unsigned)cliffs.contrast[1], (unsigned)cliffs.baseline[0],
+      (unsigned)cliffs.baseline[1], (unsigned)cliffs.calibrated, (unsigned)cliffs.calibrating,
+      (unsigned)cliffs.samples, (unsigned)cliffs.valid, (unsigned)cliffs.detected[0],
+      (unsigned)cliffs.detected[1], (unsigned long)(now_ms - cliffs.sample_ms),
+      (unsigned long)cliff_sensors_faults(now_ms));
+  if (length > 0 && (size_t)length < sizeof(message))
+  {
+    (void)debug_uart_write(message);
+  }
+}
+
+static void report_inertial(uint32_t now_ms)
+{
+  const inertial_snapshot_t inertial = inertial_sensors_snapshot(now_ms);
+  char message[224];
+#if MOPBOT_BOARD_D
+  int length = snprintf(message, sizeof(message), "IMU ID=0x%x ON=%u VALID=%u ERR=%d ACC=%d,%d,%d GYR=%d,%d,%d AGE=%lu MAG=DISABLED\r\n", (unsigned)inertial.imu_id, (unsigned)inertial.imu_online, (unsigned)inertial.imu_valid, (int)inertial.imu_error, (int)inertial.acceleration[0], (int)inertial.acceleration[1], (int)inertial.acceleration[2], (int)inertial.gyroscope[0], (int)inertial.gyroscope[1], (int)inertial.gyroscope[2], (unsigned long)(now_ms - inertial.imu_ms));
+#else
+  int length = snprintf(
+      message, sizeof(message),
+      "IMU ID=0x%x ON=%u VALID=%u ERR=%d ACC=%d,%d,%d GYR=%d,%d,%d AGE=%lu MAG ID=0x%x ON=%u VALID=%u XYZ=%ld,%ld,%ld AGE=%lu ID_STAGE=%u I2C_ISR=0x%lx\r\n",
+      (unsigned)inertial.imu_id, (unsigned)inertial.imu_online, (unsigned)inertial.imu_valid,
+      (int)inertial.imu_error, (int)inertial.acceleration[0], (int)inertial.acceleration[1],
+      (int)inertial.acceleration[2], (int)inertial.gyroscope[0], (int)inertial.gyroscope[1],
+      (int)inertial.gyroscope[2], (unsigned long)(now_ms - inertial.imu_ms), (unsigned)inertial.mag_id,
+      (unsigned)inertial.mag_online, (unsigned)inertial.mag_valid, (long)inertial.magnetic[0],
+      (long)inertial.magnetic[1], (long)inertial.magnetic[2], (unsigned long)(now_ms - inertial.mag_ms),
+      (unsigned)inertial.mag_id_read.stage, (unsigned long)inertial.mag_id_read.isr);
+#endif
+  if (length > 0 && (size_t)length < sizeof(message))
+  {
+    (void)debug_uart_write(message);
+  }
+}
+
+static void report_power(uint32_t now_ms)
+{
+  const power_monitor_t power = power_sensors_snapshot();
+  char message[224];
+#if MOPBOT_BOARD_D
+  int length = snprintf(message, sizeof(message), "POWER VIN=%lumV WHEEL I=%lu,%lumA PUMP I=INVALID RAW=%u,%u,%u VDDA=%lu LIMIT=%lu..%lumV/%lu,%lumA VALID=%u AGE=%lu FAULT=0x%lx\r\n", (unsigned long)power.battery_mv, (unsigned long)power.current_ma[POWER_CURRENT_LEFT], (unsigned long)power.current_ma[POWER_CURRENT_RIGHT], (unsigned)power.raw[POWER_ADC_VIN], (unsigned)power.raw[POWER_ADC_LEFT], (unsigned)power.raw[POWER_ADC_RIGHT], (unsigned long)power.limits.reference_mv, (unsigned long)power.limits.minimum_mv, (unsigned long)power.limits.maximum_mv, (unsigned long)power.limits.left_limit_ma, (unsigned long)power.limits.right_limit_ma, (unsigned)power.valid, (unsigned long)(now_ms - power.sample_ms), (unsigned long)power_sensors_faults(now_ms));
+#else
+  int length = snprintf(
+      message, sizeof(message),
+      "POWER BAT=%lumV I=%lu,%lu,%lumA RAW=%u,%u,%u,%u VDDA=%lu LIMIT=%lu..%lumV/%lu,%lu,%lumA VALID=%u AGE=%lu FAULT=0x%lx\r\n",
+      (unsigned long)power.battery_mv, (unsigned long)power.current_ma[POWER_CURRENT_LEFT],
+      (unsigned long)power.current_ma[POWER_CURRENT_RIGHT], (unsigned long)power.current_ma[POWER_CURRENT_PUMP], (unsigned)power.raw[POWER_ADC_VIN],
+      (unsigned)power.raw[POWER_ADC_LEFT], (unsigned)power.raw[POWER_ADC_RIGHT], (unsigned)power.raw[POWER_ADC_PUMP],
+      (unsigned long)power.limits.reference_mv, (unsigned long)power.limits.minimum_mv,
+      (unsigned long)power.limits.maximum_mv, (unsigned long)power.limits.left_limit_ma,
+      (unsigned long)power.limits.right_limit_ma, (unsigned long)power.limits.pump_limit_ma,
+      (unsigned)power.valid, (unsigned long)(now_ms - power.sample_ms),
+      (unsigned long)power_sensors_faults(now_ms));
+#endif
+  if (length > 0 && (size_t)length < sizeof(message))
+  {
+    (void)debug_uart_write(message);
+  }
+}
+
+static void report_odometry(uint32_t now_ms)
+{
+  const wheel_odometry_snapshot_t pose = wheel_odometry_snapshot(now_ms);
+  if (fabsf(pose.pose.x_m) > 10000.0f || fabsf(pose.pose.y_m) > 10000.0f)
+  {
+    (void)debug_uart_write("ODOM OUT OF DISPLAY RANGE\r\n");
+    return;
+  }
+  char message[144];
+  int length = snprintf(message, sizeof(message),
+                        "ODOM CONFIG=%u VALID=%u X=%ldmm Y=%ldmm HEADING=%ldmrad AGE=%lu\r\n",
+                        (unsigned)pose.configured, (unsigned)pose.valid, (long)(pose.pose.x_m * 1000.0f),
+                        (long)(pose.pose.y_m * 1000.0f), (long)(pose.pose.heading_rad * 1000.0f),
+                        (unsigned long)(now_ms - pose.sample_ms));
+  if (length > 0 && (size_t)length < sizeof(message))
+  {
+    (void)debug_uart_write(message);
+  }
+}
+
+static void report_readiness(uint32_t now_ms)
+{
+  char message[160];
+#if !BOARD_HAS_CLIFF_SENSORS
+  int length = snprintf(message, sizeof(message), "READY ARMED=%u DRIVER=%u PROX=0x%lx CLIFF=DISABLED POWER=0x%lx BUTTON=%u FAULT=0x%lx DEMO=%u\r\n",
+                        (unsigned)robot_control_is_armed(), (unsigned)motor_output_fault_active(),
+                        (unsigned long)proximity_sensors_faults(now_ms), (unsigned long)power_sensors_faults(now_ms),
+                        (unsigned)operator_input_stop_active(), (unsigned long)robot_control_snapshot().faults, (unsigned)robot_control_demo_active());
+#else
+  int length =
+      snprintf(message, sizeof(message),
+               "READY ARMED=%u DRIVER=%u PROX=0x%lx CLIFF=0x%lx POWER=0x%lx BUTTON=%u FAULT=0x%lx\r\n",
+               (unsigned)robot_control_is_armed(), (unsigned)motor_output_fault_active(),
+               (unsigned long)proximity_sensors_faults(now_ms), (unsigned long)cliff_sensors_faults(now_ms),
+               (unsigned long)power_sensors_faults(now_ms), (unsigned)operator_input_stop_active(),
+               (unsigned long)robot_control_snapshot().faults);
+#endif
   if (length > 0 && (size_t)length < sizeof(message))
   {
     (void)debug_uart_write(message);
@@ -354,134 +475,129 @@ static void reject_buffered_command(void)
   (void)debug_uart_write("COMMAND REJECTED\r\n");
 }
 
+static void handle_buffered_command(uint32_t now_ms)
+{
+  command_buffer[command_length] = '\0';
+  int32_t values[6];
+  const char command_key = command_buffer[0];
+  if (MOPBOT_BOARD_D && (command_key == 'C' || command_key == 'G' || command_key == 'M' || command_key == 'B' || command_key == 'L' || command_key == 'R'))
+  {
+    (void)debug_uart_write("BOARD D: use :P L% R% ms; RPM control and odometry disabled\r\n");
+  }
+  else if (command_key == 'D')
+  {
+    const bool accepted = bringup_parse_values(command_buffer, 'D', values, 2U) && wheel_encoders_set_signs(values[0], values[1]);
+    if (accepted)
+    {
+      (void)wheel_odometry_reset();
+    }
+    reply(accepted, "ENCODER SIGNS SET; WAIT FOR TWO SAMPLES\r\n");
+  }
+  else if (command_key == 'C')
+  {
+    const bool parsed = bringup_parse_values(command_buffer, 'C', values, 2U);
+    const bool accepted = parsed && !speed_test_active && !robot_control_is_armed() && drive_test_configure_gains((float)values[0] / 1000.0f, (float)values[1] / 1000.0f);
+    if (accepted)
+    {
+      configured_kp = (float)values[0] / 1000.0f;
+      configured_ki = (float)values[1] / 1000.0f;
+    }
+    reply(accepted, "PI GAINS SET\r\n");
+  }
+  else if (command_key == 'P')
+  {
+    reply(bringup_parse_values(command_buffer, 'P', values, 3U) && robot_control_begin_drive_test(values[0], values[1], (uint32_t)values[2], now_ms),
+          "BOUNDED PAIR PWM ACCEPTED\r\n");
+  }
+  else if (command_key == 'E')
+  {
+    if (!bringup_parse_values(command_buffer, 'E', values, 6U))
+    {
+      reply(false, "");
+    }
+    else
+    {
+      const power_limits_t limits = {.minimum_mv = (uint32_t)values[0],
+                                     .maximum_mv = (uint32_t)values[1],
+                                     .left_limit_ma = (uint32_t)values[2],
+                                     .right_limit_ma = (uint32_t)values[3],
+                                     .pump_limit_ma = (uint32_t)values[4],
+                                     .reference_mv = (uint32_t)values[5]};
+      reply(power_sensors_configure(&limits), "POWER LIMITS SET; WAIT FOR FRESH SAMPLE\r\n");
+    }
+  }
+  else if (command_key == 'G')
+  {
+    reply(bringup_parse_values(command_buffer, 'G', values, 2U) && wheel_odometry_configure((uint32_t)values[0], (uint32_t)values[1]),
+          "GEOMETRY SET; POSE ZEROED\r\n");
+  }
+  else if (command_key == 'M')
+  {
+    const wheel_odometry_snapshot_t pose = wheel_odometry_snapshot(now_ms);
+    drive_wheel_request_t request;
+    const wheel_encoder_snapshot_t feedback = wheel_encoders_snapshot();
+    const bool parsed = bringup_parse_values(command_buffer, 'M', values, 2U);
+    const bool bounded = parsed && values[0] >= -100 && values[0] <= 100 && values[1] >= -1000 && values[1] <= 1000;
+    reply(bounded && pose.configured && differential_drive_wheel_request(&pose.geometry, (float)values[0] / 1000.0f, (float)values[1] / 1000.0f, &request) && drive_test_start(request.left_rpm, request.right_rpm, 1000U, &feedback, now_ms),
+          "BODY MOTION UP TO 1000ms\r\n");
+  }
+  else if (command_key == 'B')
+  {
+    motor_drive_command_t command;
+    const wheel_encoder_snapshot_t feedback = wheel_encoders_snapshot();
+    if (!motor_drive_command_parse(command_buffer, &command) || !drive_test_start((float)command.left_rpm, (float)command.right_rpm, 1000U, &feedback, now_ms))
+    {
+      (void)debug_uart_write("COMMAND REJECTED\r\n");
+    }
+    else
+    {
+      char message[80];
+      int length = snprintf(message, sizeof(message), "B L=%ld R=%ld RPM 1000ms\r\n",
+                            (long)command.left_rpm, (long)command.right_rpm);
+      if (length > 0 && (size_t)length < sizeof(message))
+      {
+        (void)debug_uart_write(message);
+      }
+    }
+  }
+  else
+  {
+    motor_speed_command_t command;
+    if (!motor_speed_command_parse(command_buffer, &command) || !start_speed_test(command.side, command.target_rpm, now_ms))
+    {
+      (void)debug_uart_write("COMMAND REJECTED\r\n");
+    }
+    else
+    {
+      char side;
+      if (command.side == MOTOR_LEFT)
+      {
+        side = 'L';
+      }
+      else
+      {
+        side = 'R';
+      }
+      char message[64];
+      int length = snprintf(message, sizeof(message), "%c +%lu RPM 1000ms\r\n", side,
+                            (unsigned long)command.target_rpm);
+      if (length > 0 && (size_t)length < sizeof(message))
+      {
+        (void)debug_uart_write(message);
+      }
+    }
+  }
+}
+
 static void receive_buffered_command(uint8_t byte, uint32_t now_ms)
 {
   if (byte == '\r' || byte == '\n')
   {
     if (!command_discard)
     {
-      command_buffer[command_length] = '\0';
-      int32_t values[6];
-      if (MOPBOT_BOARD_D && (command_buffer[0] == 'C' || command_buffer[0] == 'G' || command_buffer[0] == 'M' || command_buffer[0] == 'B' || command_buffer[0] == 'L' || command_buffer[0] == 'R'))
-      {
-        (void)debug_uart_write("BOARD D: use :P L% R% ms; RPM control and odometry disabled\r\n");
-      }
-      else if (command_buffer[0] == 'D')
-      {
-        const bool accepted = bringup_parse_values(command_buffer, 'D', values, 2U) &&
-                              wheel_encoders_set_signs(values[0], values[1]);
-        if (accepted)
-        {
-          (void)wheel_odometry_reset();
-        }
-        reply(accepted, "ENCODER SIGNS SET; WAIT FOR TWO SAMPLES\r\n");
-      }
-      else if (command_buffer[0] == 'C')
-      {
-        const bool parsed = bringup_parse_values(command_buffer, 'C', values, 2U);
-        const bool accepted =
-            parsed && !speed_test_active && !robot_control_is_armed() &&
-            drive_test_configure_gains((float)values[0] / 1000.0f, (float)values[1] / 1000.0f);
-        if (accepted)
-        {
-          configured_kp = (float)values[0] / 1000.0f;
-          configured_ki = (float)values[1] / 1000.0f;
-        }
-        reply(accepted, "PI GAINS SET\r\n");
-      }
-      else if (command_buffer[0] == 'P')
-      {
-        reply(bringup_parse_values(command_buffer, 'P', values, 3U) &&
-                  robot_control_begin_drive_test(values[0], values[1], (uint32_t)values[2], now_ms),
-              "BOUNDED PAIR PWM ACCEPTED\r\n");
-      }
-      else if (command_buffer[0] == 'E')
-      {
-        if (!bringup_parse_values(command_buffer, 'E', values, 6U))
-        {
-          reply(false, "");
-        }
-        else
-        {
-          const power_limits_t limits = {.minimum_mv = (uint32_t)values[0],
-                                         .maximum_mv = (uint32_t)values[1],
-                                         .left_limit_ma = (uint32_t)values[2],
-                                         .right_limit_ma = (uint32_t)values[3],
-                                         .pump_limit_ma = (uint32_t)values[4],
-                                         .reference_mv = (uint32_t)values[5]};
-          reply(power_sensors_configure(&limits), "POWER LIMITS SET; WAIT FOR FRESH SAMPLE\r\n");
-        }
-      }
-      else if (command_buffer[0] == 'G')
-      {
-        reply(bringup_parse_values(command_buffer, 'G', values, 2U) &&
-                  wheel_odometry_configure((uint32_t)values[0], (uint32_t)values[1]),
-              "GEOMETRY SET; POSE ZEROED\r\n");
-      }
-      else if (command_buffer[0] == 'M')
-      {
-        const wheel_odometry_snapshot_t pose = wheel_odometry_snapshot(now_ms);
-        drive_wheel_request_t request;
-        const wheel_encoder_snapshot_t feedback = wheel_encoders_snapshot();
-        const bool parsed = bringup_parse_values(command_buffer, 'M', values, 2U);
-        const bool bounded =
-            parsed && values[0] >= -100 && values[0] <= 100 && values[1] >= -1000 && values[1] <= 1000;
-        reply(bounded && pose.configured &&
-                  differential_drive_wheel_request(&pose.geometry, (float)values[0] / 1000.0f,
-                                                   (float)values[1] / 1000.0f, &request) &&
-                  drive_test_start(request.left_rpm, request.right_rpm, 1000U, &feedback, now_ms),
-              "BODY MOTION UP TO 1000ms\r\n");
-      }
-      else if (command_buffer[0] == 'B')
-      {
-        motor_drive_command_t command;
-        const wheel_encoder_snapshot_t feedback = wheel_encoders_snapshot();
-        if (!motor_drive_command_parse(command_buffer, &command) || !drive_test_start((float)command.left_rpm, (float)command.right_rpm, 1000U, &feedback, now_ms))
-        {
-          (void)debug_uart_write("COMMAND REJECTED\r\n");
-        }
-        else
-        {
-          char message[80];
-          int length = snprintf(message, sizeof(message), "B L=%ld R=%ld RPM 1000ms\r\n",
-                                (long)command.left_rpm, (long)command.right_rpm);
-          if (length > 0 && (size_t)length < sizeof(message))
-          {
-            (void)debug_uart_write(message);
-          }
-        }
-      }
-      else
-      {
-        motor_speed_command_t command;
-        if (!motor_speed_command_parse(command_buffer, &command) || !start_speed_test(command.side, command.target_rpm, now_ms))
-        {
-          (void)debug_uart_write("COMMAND REJECTED\r\n");
-        }
-        else
-        {
-          char side;
-          if (command.side == MOTOR_LEFT)
-          {
-            side = 'L';
-          }
-          else
-          {
-            side = 'R';
-          }
-          char message[64];
-          int length = snprintf(message, sizeof(message), "%c +%lu RPM 1000ms\r\n", side,
-                                (unsigned long)command.target_rpm);
-          if (length > 0 && (size_t)length < sizeof(message))
-          {
-            (void)debug_uart_write(message);
-          }
-        }
-      }
+      handle_buffered_command(now_ms);
     }
-    command_collecting = false;
-    command_discard = false;
-    command_length = 0U;
+    reset_command_parser();
     return;
   }
   if (command_discard)
@@ -502,53 +618,60 @@ static void receive_buffered_command(uint8_t byte, uint32_t now_ms)
   command_length++;
 }
 
+static bool handle_button_change(bool pressed, uint32_t now_ms)
+{
+  if (!button_initialized)
+  {
+    last_button_stop = pressed;
+    button_initialized = true;
+    return false;
+  }
+  if (pressed == last_button_stop)
+  {
+    return false;
+  }
+
+  last_button_stop = pressed;
+  const bool was_demo = robot_control_demo_active();
+  const bool demo_requested = !pressed && demo_button_pending && (uint32_t)(now_ms - button_press_ms) >= 40U;
+  demo_button_pending = MOPBOT_BOARD_D && pressed && !was_demo && !robot_control_is_armed();
+  button_press_ms = now_ms;
+  robot_control_stop();
+  cancel_test_requests();
+  debug_uart_discard_rx();
+  reset_command_parser();
+  if (demo_requested)
+  {
+    if (robot_control_snapshot().faults != 0U)
+    {
+      reply(clear_robot_fault(now_ms), "FAULT CLEARED; PRESS J17 TO START\r\n");
+    }
+    else
+    {
+      reply(robot_control_start_demo(now_ms), "DEMO STARTED\r\n");
+    }
+  }
+  else if (was_demo)
+  {
+    (void)debug_uart_write("DEMO STOPPED; J17\r\n");
+  }
+  return true;
+}
+
 void motor_test_poll(uint32_t now_ms)
 {
   const bool button_stop = operator_input_stop_active();
   if (debug_uart_take_stop())
   {
-    demo_button_action = false;
+    demo_button_pending = false;
     last_button_stop = button_stop;
     button_initialized = true;
     stop_speed_test("MOTOR STOPPED\r\n");
-    command_collecting = false;
-    command_discard = false;
-    command_length = 0U;
+    reset_command_parser();
     return;
   }
-  if (!button_initialized)
+  if (handle_button_change(button_stop, now_ms))
   {
-    last_button_stop = button_stop;
-    button_initialized = true;
-  }
-  else if (button_stop != last_button_stop)
-  {
-    last_button_stop = button_stop;
-    const bool was_demo = robot_control_demo_active();
-    const bool released = !button_stop && demo_button_action && (uint32_t)(now_ms - button_press_ms) >= 40U;
-    demo_button_action = MOPBOT_BOARD_D && button_stop && !was_demo && !robot_control_is_armed();
-    button_press_ms = now_ms;
-    robot_control_stop();
-    cancel_test_requests();
-    debug_uart_discard_rx();
-    command_collecting = false;
-    command_discard = false;
-    command_length = 0U;
-    if (released)
-    {
-      if (robot_control_snapshot().faults != 0U)
-      {
-        reply(clear_robot_fault(now_ms), "FAULT CLEARED; PRESS J17 TO START\r\n");
-      }
-      else
-      {
-        reply(robot_control_start_demo(now_ms), "DEMO STARTED\r\n");
-      }
-    }
-    else if (was_demo)
-    {
-      (void)debug_uart_write("DEMO STOPPED; J17\r\n");
-    }
     return;
   }
   const robot_state_t previous = robot_control_snapshot();
@@ -571,9 +694,7 @@ void motor_test_poll(uint32_t now_ms)
     if (current.faults != 0U)
     {
       debug_uart_discard_rx();
-      command_collecting = false;
-      command_discard = false;
-      command_length = 0U;
+      reset_command_parser();
       return;
     }
   }
@@ -603,7 +724,7 @@ void motor_test_poll(uint32_t now_ms)
   }
   if (command == 'S')
   {
-    demo_button_action = false;
+    demo_button_pending = false;
     stop_speed_test("MOTOR STOPPED\r\n");
     if (command_collecting)
     {
@@ -692,21 +813,7 @@ void motor_test_poll(uint32_t now_ms)
   }
   else if (command == 'J')
   {
-    const cliff_t cliffs = cliff_sensors_snapshot();
-    char message[224];
-    int length = snprintf(
-        message, sizeof(message),
-        "CLIFF OFF=%u,%u ON=%u,%u CONTRAST=%u,%u BASE=%u,%u CAL=%u BUSY=%u N=%u VALID=%u DROP=%u,%u AGE=%lu FAULT=0x%lx\r\n",
-        (unsigned)cliffs.off[0], (unsigned)cliffs.off[1], (unsigned)cliffs.on[0], (unsigned)cliffs.on[1],
-        (unsigned)cliffs.contrast[0], (unsigned)cliffs.contrast[1], (unsigned)cliffs.baseline[0],
-        (unsigned)cliffs.baseline[1], (unsigned)cliffs.calibrated, (unsigned)cliffs.calibrating,
-        (unsigned)cliffs.samples, (unsigned)cliffs.valid, (unsigned)cliffs.detected[0],
-        (unsigned)cliffs.detected[1], (unsigned long)(now_ms - cliffs.sample_ms),
-        (unsigned long)cliff_sensors_faults(now_ms));
-    if (length > 0 && (size_t)length < sizeof(message))
-    {
-      (void)debug_uart_write(message);
-    }
+    report_cliffs(now_ms);
   }
   else if (command == 'Y')
   {
@@ -714,69 +821,15 @@ void motor_test_poll(uint32_t now_ms)
   }
   else if (command == 'N')
   {
-    const inertial_snapshot_t inertial = inertial_sensors_snapshot(now_ms);
-    char message[224];
-#if MOPBOT_BOARD_D
-    int length = snprintf(message, sizeof(message), "IMU ID=0x%x ON=%u VALID=%u ERR=%d ACC=%d,%d,%d GYR=%d,%d,%d AGE=%lu MAG=DISABLED\r\n", (unsigned)inertial.imu_id, (unsigned)inertial.imu_online, (unsigned)inertial.imu_valid, (int)inertial.imu_error, (int)inertial.acceleration[0], (int)inertial.acceleration[1], (int)inertial.acceleration[2], (int)inertial.gyroscope[0], (int)inertial.gyroscope[1], (int)inertial.gyroscope[2], (unsigned long)(now_ms - inertial.imu_ms));
-#else
-    int length = snprintf(
-        message, sizeof(message),
-        "IMU ID=0x%x ON=%u VALID=%u ERR=%d ACC=%d,%d,%d GYR=%d,%d,%d AGE=%lu MAG ID=0x%x ON=%u VALID=%u XYZ=%ld,%ld,%ld AGE=%lu ID_STAGE=%u I2C_ISR=0x%lx\r\n",
-        (unsigned)inertial.imu_id, (unsigned)inertial.imu_online, (unsigned)inertial.imu_valid,
-        (int)inertial.imu_error, (int)inertial.acceleration[0], (int)inertial.acceleration[1],
-        (int)inertial.acceleration[2], (int)inertial.gyroscope[0], (int)inertial.gyroscope[1],
-        (int)inertial.gyroscope[2], (unsigned long)(now_ms - inertial.imu_ms), (unsigned)inertial.mag_id,
-        (unsigned)inertial.mag_online, (unsigned)inertial.mag_valid, (long)inertial.magnetic[0],
-        (long)inertial.magnetic[1], (long)inertial.magnetic[2], (unsigned long)(now_ms - inertial.mag_ms),
-        (unsigned)inertial.mag_id_read.stage, (unsigned long)inertial.mag_id_read.isr);
-#endif
-    if (length > 0 && (size_t)length < sizeof(message))
-    {
-      (void)debug_uart_write(message);
-    }
+    report_inertial(now_ms);
   }
   else if (command == 'W')
   {
-    const power_monitor_t power = power_sensors_snapshot();
-    char message[224];
-#if MOPBOT_BOARD_D
-    int length = snprintf(message, sizeof(message), "POWER VIN=%lumV WHEEL I=%lu,%lumA PUMP I=INVALID RAW=%u,%u,%u VDDA=%lu LIMIT=%lu..%lumV/%lu,%lumA VALID=%u AGE=%lu FAULT=0x%lx\r\n", (unsigned long)power.battery_mv, (unsigned long)power.current_ma[0], (unsigned long)power.current_ma[1], (unsigned)power.raw[0], (unsigned)power.raw[1], (unsigned)power.raw[2], (unsigned long)power.limits.reference_mv, (unsigned long)power.limits.minimum_mv, (unsigned long)power.limits.maximum_mv, (unsigned long)power.limits.left_limit_ma, (unsigned long)power.limits.right_limit_ma, (unsigned)power.valid, (unsigned long)(now_ms - power.sample_ms), (unsigned long)power_sensors_faults(now_ms));
-#else
-    int length = snprintf(
-        message, sizeof(message),
-        "POWER BAT=%lumV I=%lu,%lu,%lumA RAW=%u,%u,%u,%u VDDA=%lu LIMIT=%lu..%lumV/%lu,%lu,%lumA VALID=%u AGE=%lu FAULT=0x%lx\r\n",
-        (unsigned long)power.battery_mv, (unsigned long)power.current_ma[0],
-        (unsigned long)power.current_ma[1], (unsigned long)power.current_ma[2], (unsigned)power.raw[0],
-        (unsigned)power.raw[1], (unsigned)power.raw[2], (unsigned)power.raw[3],
-        (unsigned long)power.limits.reference_mv, (unsigned long)power.limits.minimum_mv,
-        (unsigned long)power.limits.maximum_mv, (unsigned long)power.limits.left_limit_ma,
-        (unsigned long)power.limits.right_limit_ma, (unsigned long)power.limits.pump_limit_ma,
-        (unsigned)power.valid, (unsigned long)(now_ms - power.sample_ms),
-        (unsigned long)power_sensors_faults(now_ms));
-#endif
-    if (length > 0 && (size_t)length < sizeof(message))
-    {
-      (void)debug_uart_write(message);
-    }
+    report_power(now_ms);
   }
   else if (command == 'O')
   {
-    const wheel_odometry_snapshot_t pose = wheel_odometry_snapshot(now_ms);
-    if (fabsf(pose.pose.x_m) > 10000.0f || fabsf(pose.pose.y_m) > 10000.0f)
-    {
-      (void)debug_uart_write("ODOM OUT OF DISPLAY RANGE\r\n");
-      return;
-    }
-    char message[144];
-    int length = snprintf(message, sizeof(message),
-                          "ODOM CONFIG=%u VALID=%u X=%ldmm Y=%ldmm HEADING=%ldmrad AGE=%lu\r\n",
-                          (unsigned)pose.configured, (unsigned)pose.valid, (long)(pose.pose.x_m * 1000.0f),
-                          (long)(pose.pose.y_m * 1000.0f), (long)(pose.pose.heading_rad * 1000.0f),
-                          (unsigned long)(now_ms - pose.sample_ms));
-    if (length > 0 && (size_t)length < sizeof(message))
-    {
-      (void)debug_uart_write(message);
-    }
+    report_odometry(now_ms);
   }
   else if (command == 'Z')
   {
@@ -784,25 +837,7 @@ void motor_test_poll(uint32_t now_ms)
   }
   else if (command == 'F')
   {
-    char message[160];
-#if !BOARD_HAS_CLIFF_SENSORS
-    int length = snprintf(message, sizeof(message), "READY ARMED=%u DRIVER=%u PROX=0x%lx CLIFF=DISABLED POWER=0x%lx BUTTON=%u FAULT=0x%lx DEMO=%u\r\n",
-                          (unsigned)robot_control_is_armed(), (unsigned)motor_output_fault_active(),
-                          (unsigned long)proximity_sensors_faults(now_ms), (unsigned long)power_sensors_faults(now_ms),
-                          (unsigned)operator_input_stop_active(), (unsigned long)robot_control_snapshot().faults, (unsigned)robot_control_demo_active());
-#else
-    int length =
-        snprintf(message, sizeof(message),
-                 "READY ARMED=%u DRIVER=%u PROX=0x%lx CLIFF=0x%lx POWER=0x%lx BUTTON=%u FAULT=0x%lx\r\n",
-                 (unsigned)robot_control_is_armed(), (unsigned)motor_output_fault_active(),
-                 (unsigned long)proximity_sensors_faults(now_ms), (unsigned long)cliff_sensors_faults(now_ms),
-                 (unsigned long)power_sensors_faults(now_ms), (unsigned)operator_input_stop_active(),
-                 (unsigned long)robot_control_snapshot().faults);
-#endif
-    if (length > 0 && (size_t)length < sizeof(message))
-    {
-      (void)debug_uart_write(message);
-    }
+    report_readiness(now_ms);
   }
   else if (command == 'H')
   {

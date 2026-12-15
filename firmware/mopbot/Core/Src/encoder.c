@@ -19,10 +19,7 @@ encoder_status_t encoder_init(encoder_t *encoder, uint32_t counts_per_wheel_revo
   {
     return ENCODER_OK;
   }
-  else
-  {
-    return ENCODER_NOT_CONFIGURED;
-  }
+  return ENCODER_NOT_CONFIGURED;
 }
 
 encoder_status_t encoder_update(encoder_t *encoder, uint32_t count, uint32_t now_ms, encoder_measurement_t *measurement)
@@ -57,15 +54,16 @@ encoder_status_t encoder_update(encoder_t *encoder, uint32_t count, uint32_t now
     return ENCODER_INVALID_SAMPLE;
   }
   const uint64_t modulus = UINT64_C(1) << encoder->counter_bits;
+  const uint64_t half_range = modulus / 2U;
   const uint64_t raw_delta = ((uint64_t)count + modulus - encoder->previous_count) % modulus;
   encoder->previous_count = count;
   encoder->previous_time_ms = now_ms;
-  if (raw_delta == modulus / 2U)
+  if (raw_delta == half_range)
   {
     return ENCODER_AMBIGUOUS_DELTA;
   }
   int64_t delta = (int64_t)raw_delta;
-  if (raw_delta > modulus / 2U)
+  if (raw_delta > half_range)
   {
     delta -= (int64_t)modulus;
   }

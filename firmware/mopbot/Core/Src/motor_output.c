@@ -7,6 +7,10 @@
 #include "stm32g0xx_ll_rcc.h"
 #include "board_hardware.h"
 
+#define MOTOR_ARM_TIMEOUT_MS 10000U
+#define MOTOR_PWM_PERIOD_TICKS 800U
+#define MOTOR_RAMP_MS 200U
+
 static bool initialized;
 static bool armed;
 static bool running;
@@ -75,7 +79,7 @@ bool motor_output_init(void)
   TIM1->BDTR = 0U;
   TIM1->CCER = 0U;
   TIM1->PSC = 0U;
-  TIM1->ARR = 799U;
+  TIM1->ARR = MOTOR_PWM_PERIOD_TICKS - 1U;
   TIM1->CCR1 = 0U;
   TIM1->CCR2 = 0U;
   TIM1->CCR3 = 0U;
@@ -104,7 +108,7 @@ bool motor_output_init(void)
 bool motor_output_fault_active(void)
 {
 #if MOPBOT_BOARD_D
-  if (!armed || (uint32_t)(uptime_ms() - armed_ms) < 5U)
+  if (!armed || (uint32_t)(uptime_ms() - armed_ms) < MOTOR_DRIVER_WAKE_MS)
   {
     return false;
   }
@@ -152,7 +156,7 @@ bool motor_output_arm(uint32_t now_ms)
   TIM1->BDTR |= TIM_BDTR_MOE;
   LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_8);
   armed_ms = now_ms;
-  arm_deadline_ms = now_ms + 10000U;
+  arm_deadline_ms = now_ms + MOTOR_ARM_TIMEOUT_MS;
   armed = true;
   return true;
 }
@@ -171,7 +175,7 @@ static void apply_wheel_output(motor_side_t side, int32_t signed_percent, bool e
   uint32_t compare = 0U;
   if (energized)
   {
-    compare = (magnitude * 800U) / 100U;
+    compare = (magnitude * MOTOR_PWM_PERIOD_TICKS) / 100U;
   }
   uint32_t direction_pin;
   int32_t electrical_percent = signed_percent;
@@ -229,12 +233,12 @@ static void start_ramp(int32_t left, int32_t right, uint32_t now_ms)
 static void poll_ramp(uint32_t now_ms)
 {
   uint32_t elapsed = now_ms - ramp_started_ms;
-  if (elapsed > 200U)
+  if (elapsed > MOTOR_RAMP_MS)
   {
-    elapsed = 200U;
+    elapsed = MOTOR_RAMP_MS;
   }
-  const uint32_t step_left = (uint32_t)ramp_left * 8U * elapsed / 200U;
-  const uint32_t step_right = (uint32_t)ramp_right * 8U * elapsed / 200U;
+  const uint32_t step_left = (uint32_t)ramp_left * (MOTOR_PWM_PERIOD_TICKS / 100U) * elapsed / MOTOR_RAMP_MS;
+  const uint32_t step_right = (uint32_t)ramp_right * (MOTOR_PWM_PERIOD_TICKS / 100U) * elapsed / MOTOR_RAMP_MS;
   if (TIM1->CCR1 != step_left || TIM1->CCR2 != step_right)
   {
     TIM1->CCR1 = step_left;
@@ -264,6 +268,11 @@ static bool direction_matches(int32_t previous, int32_t percent)
 {
   const int32_t next = requested_direction(percent);
   return previous == 0 || next == 0 || previous == next;
+}
+
+static bool pwm_in_range(int32_t percent)
+{
+  return percent >= -MOTOR_MAX_PERCENT && percent <= MOTOR_MAX_PERCENT;
 }
 
 static void apply_pair(int32_t left_percent, int32_t right_percent)
@@ -297,11 +306,11 @@ bool motor_output_run_pair(int32_t left_percent, int32_t right_percent, uint32_t
     motor_output_stop();
     return false;
   }
-  if ((uint32_t)(now_ms - armed_ms) < 5U || (uint32_t)(now_ms - armed_ms) >= 10000U)
+  if ((uint32_t)(now_ms - armed_ms) < MOTOR_DRIVER_WAKE_MS || (uint32_t)(now_ms - armed_ms) >= MOTOR_ARM_TIMEOUT_MS)
   {
     return false;
   }
-  if (left_percent < -MOTOR_MAX_PERCENT || left_percent > MOTOR_MAX_PERCENT || right_percent < -MOTOR_MAX_PERCENT || right_percent > MOTOR_MAX_PERCENT || duration_ms == 0U || duration_ms > 1000U)
+  if (!pwm_in_range(left_percent) || !pwm_in_range(right_percent) || duration_ms == 0U || duration_ms > 1000U)
   {
     return false;
   }
@@ -329,8 +338,8 @@ bool motor_output_refresh_pair(uint32_t now_ms)
   {
     return false;
   }
-  stop_ms = now_ms + 300U;
-  arm_deadline_ms = now_ms + 10000U;
+  stop_ms = now_ms + MOTOR_PAIR_COMMAND_TIMEOUT_MS;
+  arm_deadline_ms = now_ms + MOTOR_ARM_TIMEOUT_MS;
   return true;
 }
 
@@ -345,7 +354,7 @@ bool motor_output_set_pair(int32_t left_percent, int32_t right_percent, uint32_t
   {
     return false;
   }
-  if (!paired || left_percent < -MOTOR_MAX_PERCENT || left_percent > MOTOR_MAX_PERCENT || right_percent < -MOTOR_MAX_PERCENT || right_percent > MOTOR_MAX_PERCENT || !direction_matches(left_direction, left_percent) || !direction_matches(right_direction, right_percent))
+  if (!paired || !pwm_in_range(left_percent) || !pwm_in_range(right_percent) || !direction_matches(left_direction, left_percent) || !direction_matches(right_direction, right_percent))
   {
     motor_output_stop();
     return false;
@@ -369,11 +378,11 @@ bool motor_output_run(motor_side_t side, int32_t signed_percent, uint32_t durati
     motor_output_stop();
     return false;
   }
-  if ((uint32_t)(now_ms - armed_ms) < 5U || (uint32_t)(now_ms - armed_ms) >= 10000U)
+  if ((uint32_t)(now_ms - armed_ms) < MOTOR_DRIVER_WAKE_MS || (uint32_t)(now_ms - armed_ms) >= MOTOR_ARM_TIMEOUT_MS)
   {
     return false;
   }
-  if ((side != MOTOR_LEFT && side != MOTOR_RIGHT) || signed_percent < -MOTOR_MAX_PERCENT || signed_percent > MOTOR_MAX_PERCENT || duration_ms == 0U || duration_ms > 1000U)
+  if ((side != MOTOR_LEFT && side != MOTOR_RIGHT) || !pwm_in_range(signed_percent) || duration_ms == 0U || duration_ms > 1000U)
   {
     return false;
   }
@@ -408,7 +417,7 @@ bool motor_output_set_percent(int32_t signed_percent, uint32_t now_ms)
   {
     return false;
   }
-  if (paired || signed_percent < -MOTOR_MAX_PERCENT || signed_percent > MOTOR_MAX_PERCENT || (signed_percent > 0 && !active_forward) || (signed_percent < 0 && active_forward))
+  if (paired || !pwm_in_range(signed_percent) || (signed_percent > 0 && !active_forward) || (signed_percent < 0 && active_forward))
   {
     motor_output_stop();
     return false;
@@ -446,7 +455,7 @@ bool motor_output_set_pump(uint32_t percent, uint32_t now_ms)
     }
     return false;
   }
-  const uint32_t compare = percent * 800U / 100U;
+  const uint32_t compare = percent * MOTOR_PWM_PERIOD_TICKS / 100U;
   if (TIM1->CCR3 != compare)
   {
     TIM1->CCR3 = compare;

@@ -13,7 +13,14 @@ static uint32_t last_update_ms;
 
 static bool feedback_valid(const wheel_encoder_snapshot_t *feedback, uint32_t now_ms)
 {
-  return feedback != NULL && feedback->left_status == ENCODER_OK && feedback->right_status == ENCODER_OK && isfinite(feedback->left.rpm) && isfinite(feedback->right.rpm) && feedback->left.elapsed_ms > 0U && feedback->left.elapsed_ms <= 250U && feedback->left.elapsed_ms == feedback->right.elapsed_ms && (uint32_t)(now_ms - feedback->sample_ms) <= 250U;
+  if (feedback == NULL || feedback->left_status != ENCODER_OK || feedback->right_status != ENCODER_OK)
+  {
+    return false;
+  }
+  const uint32_t elapsed_ms = feedback->left.elapsed_ms;
+  const bool interval_valid = elapsed_ms > 0U && elapsed_ms <= 250U && elapsed_ms == feedback->right.elapsed_ms;
+  const bool sample_fresh = (uint32_t)(now_ms - feedback->sample_ms) <= 250U;
+  return interval_valid && sample_fresh && isfinite(feedback->left.rpm) && isfinite(feedback->right.rpm);
 }
 
 void drive_test_cancel(void)
@@ -52,7 +59,12 @@ bool drive_test_configure_gains(float kp, float ki)
 
 bool drive_test_start(float left_rpm, float right_rpm, uint32_t duration_ms, const wheel_encoder_snapshot_t *feedback, uint32_t now_ms)
 {
-  if (active || !isfinite(left_rpm) || !isfinite(right_rpm) || fabsf(left_rpm) > ROBOT_MAX_REQUEST_RPM || fabsf(right_rpm) > ROBOT_MAX_REQUEST_RPM || (left_rpm == 0.0f && right_rpm == 0.0f) || duration_ms == 0U || duration_ms > 1000U || !feedback_valid(feedback, now_ms))
+  if (active || duration_ms == 0U || duration_ms > 1000U)
+  {
+    return false;
+  }
+  const bool speed_valid = isfinite(left_rpm) && isfinite(right_rpm) && fabsf(left_rpm) <= ROBOT_MAX_REQUEST_RPM && fabsf(right_rpm) <= ROBOT_MAX_REQUEST_RPM;
+  if (!speed_valid || (left_rpm == 0.0f && right_rpm == 0.0f) || !feedback_valid(feedback, now_ms))
   {
     return false;
   }
@@ -100,10 +112,7 @@ static int32_t rounded_percent(float percent)
   {
     return (int32_t)(percent + 0.5f);
   }
-  else
-  {
-    return (int32_t)(percent - 0.5f);
-  }
+  return (int32_t)(percent - 0.5f);
 }
 
 void drive_test_update(const wheel_encoder_snapshot_t *feedback, uint32_t now_ms)
@@ -118,16 +127,15 @@ void drive_test_update(const wheel_encoder_snapshot_t *feedback, uint32_t now_ms
     fail_test(ROBOT_FAULT_ENCODER);
     return;
   }
-  if ((uint32_t)(feedback->sample_ms - started_ms) > INT32_MAX)
-  {
-    return;
-  }
-  if ((uint32_t)(feedback->sample_ms - started_ms) < feedback->left.elapsed_ms)
+  const uint32_t sample_offset_ms = feedback->sample_ms - started_ms;
+  if (sample_offset_ms > INT32_MAX || sample_offset_ms < feedback->left.elapsed_ms)
   {
     return;
   }
   robot_state_t robot = robot_control_snapshot();
-  if ((robot.left_rpm > 0.0f && feedback->left.rpm < -1.0f) || (robot.left_rpm < 0.0f && feedback->left.rpm > 1.0f) || (robot.right_rpm > 0.0f && feedback->right.rpm < -1.0f) || (robot.right_rpm < 0.0f && feedback->right.rpm > 1.0f))
+  const bool left_reversed = (robot.left_rpm > 0.0f && feedback->left.rpm < -1.0f) || (robot.left_rpm < 0.0f && feedback->left.rpm > 1.0f);
+  const bool right_reversed = (robot.right_rpm > 0.0f && feedback->right.rpm < -1.0f) || (robot.right_rpm < 0.0f && feedback->right.rpm > 1.0f);
+  if (left_reversed || right_reversed)
   {
     fail_test(ROBOT_FAULT_ENCODER);
     return;

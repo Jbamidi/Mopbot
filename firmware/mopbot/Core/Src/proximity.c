@@ -49,7 +49,7 @@ void proximity_update_bumpers(proximity_t *state, bool left_pressed, bool right_
 
 void proximity_update_range(proximity_t *state, uint32_t sensor, uint16_t distance_mm, uint8_t range_status, bool valid, uint32_t now_ms)
 {
-  if (state == NULL || sensor >= 3U)
+  if (state == NULL || sensor >= TOF_COUNT)
   {
     return;
   }
@@ -75,7 +75,7 @@ void proximity_update_range(proximity_t *state, uint32_t sensor, uint16_t distan
 
 void proximity_update_vl53(proximity_t *state, uint32_t sensor, uint16_t raw_mm, uint8_t raw_status, uint16_t distance_mm, uint8_t range_status, uint32_t signal_rate, uint32_t now_ms)
 {
-  if (state == NULL || sensor >= 3U)
+  if (state == NULL || sensor >= TOF_COUNT)
   {
     return;
   }
@@ -107,7 +107,7 @@ uint32_t proximity_faults(const proximity_t *state, uint32_t now_ms)
   {
     faults |= ROBOT_FAULT_BUMPER;
   }
-  for (uint32_t i = 0U; i < 3U; i++)
+  for (uint32_t i = 0U; i < TOF_COUNT; i++)
   {
     const proximity_range_t *range = &state->ranges[i];
     if (!range->valid || (uint32_t)(now_ms - range->sample_ms) > PROXIMITY_MAX_AGE_MS)

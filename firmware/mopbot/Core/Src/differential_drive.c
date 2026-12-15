@@ -10,7 +10,18 @@ bool differential_drive_geometry_valid(const drive_geometry_t *geometry)
   {
     return false;
   }
-  return isfinite(geometry->wheel_radius_m) && geometry->wheel_radius_m > 0.0f && isfinite(two_pi * geometry->wheel_radius_m) && isfinite(geometry->track_width_m) && geometry->track_width_m * 0.5f > 0.0f && isfinite(geometry->max_wheel_rpm) && geometry->max_wheel_rpm > 0.0f;
+  const float radius = geometry->wheel_radius_m;
+  const float track_width = geometry->track_width_m;
+  const float max_rpm = geometry->max_wheel_rpm;
+  if (!isfinite(radius) || radius <= 0.0f || !isfinite(two_pi * radius))
+  {
+    return false;
+  }
+  if (!isfinite(track_width) || track_width * 0.5f <= 0.0f)
+  {
+    return false;
+  }
+  return isfinite(max_rpm) && max_rpm > 0.0f;
 }
 
 bool differential_drive_wheel_request(const drive_geometry_t *geometry, float linear_mps, float angular_radps, drive_wheel_request_t *request)
@@ -36,10 +47,12 @@ bool differential_drive_wheel_request(const drive_geometry_t *geometry, float li
   {
     return false;
   }
-  float peak = fabsf(left_rpm);
-  if (fabsf(right_rpm) > peak)
+  const float left_speed = fabsf(left_rpm);
+  const float right_speed = fabsf(right_rpm);
+  float peak = left_speed;
+  if (right_speed > peak)
   {
-    peak = fabsf(right_rpm);
+    peak = right_speed;
   }
   bool limited = false;
   if (peak > geometry->max_wheel_rpm)

@@ -11,11 +11,13 @@ static bool configuration_valid(const navigation_config_t *config)
   {
     return false;
   }
-  if (!isfinite(config->max_linear_mps) || !isfinite(config->max_angular_radps) || !isfinite(config->distance_gain) || !isfinite(config->heading_gain) || !isfinite(config->position_tolerance_m) || !isfinite(config->alignment_tolerance_rad) || !isfinite(config->realign_threshold_rad))
-  {
-    return false;
-  }
-  return config->max_linear_mps > 0.0f && config->max_angular_radps > 0.0f && config->distance_gain > 0.0f && config->heading_gain > 0.0f && config->position_tolerance_m > 0.0f && config->alignment_tolerance_rad > 0.0f && config->realign_threshold_rad > config->alignment_tolerance_rad && config->realign_threshold_rad <= pi * 0.5f && config->goal_timeout_ms > 0U && config->goal_timeout_ms <= INT32_MAX && config->max_update_gap_ms > 0U && config->max_update_gap_ms <= config->goal_timeout_ms;
+  const bool speed_limits_valid = isfinite(config->max_linear_mps) && isfinite(config->max_angular_radps) && config->max_linear_mps > 0.0f && config->max_angular_radps > 0.0f;
+  const bool gains_valid = isfinite(config->distance_gain) && isfinite(config->heading_gain) && config->distance_gain > 0.0f && config->heading_gain > 0.0f;
+  const float align = config->alignment_tolerance_rad;
+  const float realign = config->realign_threshold_rad;
+  const bool tolerances_valid = isfinite(config->position_tolerance_m) && config->position_tolerance_m > 0.0f && isfinite(align) && isfinite(realign) && align > 0.0f && realign > align && realign <= pi * 0.5f;
+  const bool timing_valid = config->goal_timeout_ms > 0U && config->goal_timeout_ms <= INT32_MAX && config->max_update_gap_ms > 0U && config->max_update_gap_ms <= config->goal_timeout_ms;
+  return speed_limits_valid && gains_valid && tolerances_valid && timing_valid;
 }
 
 static navigation_status_t finish(navigation_t *navigation, navigation_status_t status)
@@ -140,11 +142,12 @@ navigation_status_t navigation_update(navigation_t *navigation, const navigation
   {
     heading_error += two_pi;
   }
-  if (navigation->status == NAVIGATION_TURNING && fabsf(heading_error) <= navigation->config.alignment_tolerance_rad)
+  const float heading_offset = fabsf(heading_error);
+  if (navigation->status == NAVIGATION_TURNING && heading_offset <= navigation->config.alignment_tolerance_rad)
   {
     navigation->status = NAVIGATION_DRIVING;
   }
-  else if (navigation->status == NAVIGATION_DRIVING && fabsf(heading_error) >= navigation->config.realign_threshold_rad)
+  else if (navigation->status == NAVIGATION_DRIVING && heading_offset >= navigation->config.realign_threshold_rad)
   {
     navigation->status = NAVIGATION_TURNING;
   }

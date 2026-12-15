@@ -10,8 +10,8 @@
 #include "stm32g0xx_ll_gpio.h"
 
 static proximity_t state;
-static VL53L0X_Dev_t devices[3];
-static bool online[3];
+static VL53L0X_Dev_t devices[TOF_COUNT];
+static bool online[TOF_COUNT];
 static bool initialized;
 #if MOPBOT_BOARD_D
 static uint32_t last_recovery_ms;
@@ -21,7 +21,11 @@ static uint32_t measurement_started_ms;
 #endif
 static uint32_t current_sensor;
 static uint32_t last_poll_ms;
-static const uint32_t shutdown_pins[3] = {LL_GPIO_PIN_9, LL_GPIO_PIN_10, LL_GPIO_PIN_11};
+static const uint32_t shutdown_pins[TOF_COUNT] = {
+    [TOF_LEFT] = LL_GPIO_PIN_9,
+    [TOF_CENTER] = LL_GPIO_PIN_10,
+    [TOF_RIGHT] = LL_GPIO_PIN_11,
+};
 
 static void read_bumpers(uint32_t now_ms)
 {
@@ -101,10 +105,10 @@ bool proximity_sensors_retry(void)
 #if !MOPBOT_BOARD_D
   measurement_active = false;
 #endif
-  current_sensor = 0U;
+  current_sensor = TOF_LEFT;
   LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_9 | LL_GPIO_PIN_10 | LL_GPIO_PIN_11);
   sensor_delay_ms(2U);
-  for (uint32_t i = 0U; i < 3U; i++)
+  for (uint32_t i = 0U; i < TOF_COUNT; i++)
   {
     online[i] = false;
     proximity_update_range(&state, i, 0U, 255U, false, uptime_ms());
@@ -115,7 +119,7 @@ bool proximity_sensors_retry(void)
     return false;
   }
   bool all_online = true;
-  for (uint32_t i = 0U; i < 3U; i++)
+  for (uint32_t i = 0U; i < TOF_COUNT; i++)
   {
     LL_GPIO_SetOutputPin(GPIOC, shutdown_pins[i]);
     sensor_delay_ms(5U);
@@ -130,7 +134,7 @@ bool proximity_sensors_retry(void)
   last_poll_ms = uptime_ms() - 10U;
 #if MOPBOT_BOARD_D
   last_recovery_ms = uptime_ms();
-  for (uint32_t i = 0U; i < 3U; i++)
+  for (uint32_t i = 0U; i < TOF_COUNT; i++)
   {
     state.ranges[i].sample_ms = last_recovery_ms;
   }
@@ -157,7 +161,7 @@ bool proximity_sensors_init(void)
 #endif
     LL_GPIO_SetPinMode(GPIOC, pin, LL_GPIO_MODE_INPUT);
   }
-  for (uint32_t i = 0U; i < 3U; i++)
+  for (uint32_t i = 0U; i < TOF_COUNT; i++)
   {
     LL_GPIO_ResetOutputPin(GPIOC, shutdown_pins[i]);
     LL_GPIO_SetPinOutputType(GPIOC, shutdown_pins[i], LL_GPIO_OUTPUT_OPENDRAIN);
@@ -171,7 +175,7 @@ bool proximity_sensors_init(void)
 
 static void advance_sensor(void)
 {
-  current_sensor = (current_sensor + 1U) % 3U;
+  current_sensor = (current_sensor + 1U) % TOF_COUNT;
 #if !MOPBOT_BOARD_D
   measurement_active = false;
 #endif
@@ -202,7 +206,7 @@ void proximity_sensors_poll(uint32_t now_ms)
   }
   last_poll_ms = now_ms;
 #if MOPBOT_BOARD_D
-  if ((!online[0] || !online[1] || !online[2]) && !motor_output_is_armed() && (uint32_t)(now_ms - last_recovery_ms) >= 2000U)
+  if ((!online[TOF_LEFT] || !online[TOF_CENTER] || !online[TOF_RIGHT]) && !motor_output_is_armed() && (uint32_t)(now_ms - last_recovery_ms) >= 2000U)
   {
     last_recovery_ms = now_ms;
     (void)proximity_sensors_retry();

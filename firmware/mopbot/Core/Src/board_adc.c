@@ -74,7 +74,7 @@ bool board_adc_init(void)
 }
 bool board_adc_read(uint32_t channel, uint16_t *value)
 {
-  if (!ready || value == NULL || (channel != BOARD_CLIFF_LEFT_CHANNEL && channel != BOARD_CLIFF_RIGHT_CHANNEL && channel != BOARD_LEFT_CURRENT_CHANNEL && channel != 16U && channel != 17U && channel != 18U))
+  if (!ready || value == NULL || (channel != BOARD_CLIFF_LEFT_CHANNEL && channel != BOARD_CLIFF_RIGHT_CHANNEL && channel != BOARD_LEFT_CURRENT_CHANNEL && channel != BOARD_VIN_CHANNEL && channel != BOARD_RIGHT_CURRENT_CHANNEL && channel != BOARD_PUMP_CURRENT_CHANNEL))
   {
     return false;
   }

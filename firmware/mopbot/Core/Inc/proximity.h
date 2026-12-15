@@ -16,6 +16,14 @@
 #endif
 #define BUMPER_RELEASE_MS 20U
 
+enum
+{
+  TOF_LEFT,
+  TOF_CENTER,
+  TOF_RIGHT,
+  TOF_COUNT
+};
+
 typedef struct
 {
   uint16_t distance_mm;
@@ -31,7 +39,7 @@ typedef struct
   bool bumper_pressed[2];
   bool bumper_releasing[2];
   uint32_t release_since_ms[2];
-  proximity_range_t ranges[3];
+  proximity_range_t ranges[TOF_COUNT];
 } proximity_t;
 
 void proximity_init(proximity_t *state);
