@@ -10,6 +10,8 @@ Mopbot drives across a floor, wets it with a peristaltic pump, drags a mop pad b
 
 *Left to right: side view, front with the three distance sensors, and rear with the pump, water tank and mop pad.*
 
+📄 **[Read the final report (PDF)](docs/report/Mopbot_ECE395_Final_Report.pdf)** for the full design, schematics, test results and lessons learned.
+
 ## Contents
 
 - [How it works](#how-it-works)
