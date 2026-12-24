@@ -122,6 +122,7 @@ The robot is assembled, and the cleaning demo ran on it in our final lab session
 | Subsystem | Status |
 |---|---|
 | Power, microcontroller, UART | ✅ Working |
+| Battery operation | ✅ Working |
 | Distance sensors (all three together) | ✅ Working |
 | Bumpers and start button | ✅ Working |
 | Wheel motors and drivers | ✅ Working |
@@ -131,9 +132,8 @@ The robot is assembled, and the cleaning demo ran on it in our final lab session
 | Cliff sensors | ⚠️ Passed bench tests, but not fitted to the final robot |
 | Pump current sensing | ❌ Reads a constant value |
 | Magnetometer | ❌ Stopped responding; disabled in firmware |
-| Battery operation | ⬜ Not tested; all testing used a 12 V bench supply |
 
-**Next steps:** fix the open hardware faults, test on battery power, refit the cliff sensors, and add a hardware emergency stop in the next board revision.
+**Next steps:** fix the open hardware faults, refit the cliff sensors, and add a hardware emergency stop in the next board revision.
 
 ## Repository layout
 
